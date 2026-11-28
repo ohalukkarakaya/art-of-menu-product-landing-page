@@ -1,9 +1,9 @@
 {
   "key": "delivery-returns",
-  "version": "1.1",
+  "version": "1.2",
   "locale": "de",
   "title": "Liefer- und Erstattungsbedingungen",
-  "effective": "2026-11-24",
+  "effective": "2026-11-27",
   "summary": "Art of Menu ist ein digitaler Abonnementdienst. Es gibt keine physische Lieferung und keinen Versand; der Dienst wird in Ihrem Konto freigeschaltet, sobald die Zahlung bestätigt ist.",
   "sections": [
     {
@@ -11,7 +11,10 @@
       "heading": "1. Art des Dienstes",
       "blocks": [
         {
-          "p": "Art of Menu ist eine Cloud-Software, die die Göktigin Bilişim Teknoloji Ltd. Şti. (das „Unternehmen“) Restaurants, Cafés, Bars und ähnlichen Betrieben im Abonnement zur Verfügung stellt. Erworben wird das Recht, das gewählte Paket für die gewählte Filiale während einer bestimmten Laufzeit (monatlich oder jährlich) zu nutzen. Physische Waren werden nicht verkauft."
+          "p": "Art of Menu ist eine Cloud-Software, die die Göktigin Bilişim Teknoloji Ltd. Şti. (das „Unternehmen“) Restaurants, Cafés, Bars und ähnlichen Betrieben im Abonnement zur Verfügung stellt. Erworben wird das Recht, das gewählte Paket während einer bestimmten Laufzeit (monatlich oder jährlich) zu nutzen: Das Hauptabonnement umfasst die erste Filiale des Betriebs und bestimmt das Paket aller Filialen; jedes Zusatzfilial-Abonnement fügt eine weitere Filiale mit diesem Paket hinzu. Physische Waren werden nicht verkauft."
+        },
+        {
+          "p": "Diese Bedingungen gelten für neue Kunden ab ihrer Annahme; für Kunden, die bereits vor dieser Fassung ein Abonnement hatten, gelten sie 30 Tage nach ihrer Mitteilung an den Kunden."
         }
       ]
     },
@@ -22,7 +25,7 @@
         {
           "ul": [
             "**Lieferweg:** Der Dienst wird elektronisch über das Panel unter [app.artofmenu.com](https://app.artofmenu.com) bereitgestellt. Es gibt keinen Versand, keinen Kurier und keine physische Zustellung; Liefergebühren fallen nicht an.",
-            "**Lieferzeit:** Sobald die Zahlung bestätigt ist, wird das gewählte Paket für die betreffende Filiale freigeschaltet. Die Zahlungsbestätigung und die Rechnung werden an die im Konto hinterlegte E-Mail-Adresse gesendet.",
+            "**Lieferzeit:** Sobald die Zahlung bestätigt ist, wird das erworbene Abonnement (Hauptabonnement oder Zusatzfilial-Abonnement) freigeschaltet. Die Zahlungsbestätigung und die Rechnung werden an die im Konto hinterlegte E-Mail-Adresse gesendet.",
             "**Empfänger:** Der Dienst wird dem Art of Menu-Konto des Betriebs zugeordnet, der die Zahlung geleistet hat.",
             "**Störungen:** Wird das Paket trotz erfolgter Zahlung nicht freigeschaltet, wenden Sie sich bitte an [hello@goktigin.com](mailto:hello@goktigin.com) oder +90 554 238 70 07. Das Problem wird spätestens innerhalb von 1 Werktag behoben; andernfalls wird die Zahlung erstattet."
           ]
@@ -47,10 +50,12 @@
       "blocks": [
         {
           "ul": [
-            "Das Abonnement kann jederzeit im Panel über die Ansicht **Abonnement** gekündigt werden.",
+            "Das Hauptabonnement und jedes Zusatzfilial-Abonnement können jederzeit gesondert im Panel über die Ansicht **Abonnement** gekündigt werden, ein Zusatzfilial-Abonnement etwa bei Schließung der Filiale.",
             "Die Kündigung wird zum Ende der bezahlten Laufzeit wirksam; bis dahin kann der Dienst weiter genutzt werden, und für die nächste Laufzeit wird kein Entgelt berechnet.",
             "Eine Kündigung kann vor Ablauf der Laufzeit zurückgenommen werden.",
-            "Ein Wechsel in ein niedrigeres Paket wird ebenfalls zum Ende der Laufzeit wirksam."
+            "Zusatzfilial-Abonnements können ohne Hauptabonnement nicht fortbestehen. Die Kündigung des Hauptabonnements führt auch zur Kündigung aller Zusatzfilial-Abonnements, die sich dann nicht verlängern. Mit dem Ende der bezahlten Laufzeit des Hauptabonnements endet der Dienst auch in allen Zusatzfilialen; eine über diesen Zeitpunkt hinaus im Voraus bezahlte Restlaufzeit eines Zusatzfilial-Abonnements wird nicht erstattet und verfällt. Die 30-Tage-Zufriedenheitsgarantie in Abschnitt 5 bleibt hiervon unberührt.",
+            "Ein Wechsel in ein niedrigeres Paket erfolgt im Hauptabonnement, gilt für alle Filialen und wird ebenfalls zum Ende der Laufzeit des Hauptabonnements wirksam.",
+            "Ist das Hauptabonnement monatlich, können Zusatzfilial-Abonnements nur monatlich sein; ist es jährlich, kann ein Zusatzfilial-Abonnement monatlich oder jährlich sein. Wechselt das Hauptabonnement von jährlicher auf monatliche Laufzeit, werden jährliche Zusatzfilial-Abonnements zu ihrer jeweils nächsten Verlängerung auf monatliche Laufzeit umgestellt."
           ]
         }
       ]
@@ -67,7 +72,7 @@
             "bei mehrfacher Abbuchung oder Abbuchung eines falschen Betrags für dieselbe Laufzeit: der gesamte zu viel abgebuchte Betrag;",
             "wenn der Dienst trotz erfolgter Zahlung nicht innerhalb der in Abschnitt 2 genannten Frist freigeschaltet werden konnte: der gesamte gezahlte Betrag;",
             "wenn das Unternehmen den Vertrag ohne Verschulden des Käufers beendet: das Entgelt für die bezahlte, nicht genutzte Zeit;",
-            "die Erstattung wird innerhalb von 30 Tagen nach der ersten Zahlung des ersten kostenpflichtigen Abonnements des Betriebs verlangt (30-Tage-Zufriedenheitsgarantie): die gesamte erste Zahlung; das Abonnement endet. Die Garantie gilt einmal pro Betrieb und nur für die erste Zahlung; Verlängerungen, zusätzliche Filialen und Paket-Upgrades sind nicht erfasst;",
+            "der Betrieb ist nicht zufrieden und verlangt innerhalb von 30 Tagen nach seiner ersten Zahlung eine Erstattung (30-Tage-Zufriedenheitsgarantie): alle in diesem 30-Tage-Zeitraum geleisteten Zahlungen in voller Höhe (einschließlich Hauptabonnement, Zusatzfilial-Abonnements und Paket-Upgrades); die Abonnements enden. Die Garantie gilt einmal pro Betrieb und erfasst keine Zahlungen, die später als 30 Tage nach der ersten Zahlung geleistet werden;",
             "sonstige Fälle, in denen zwingende Rechtsvorschriften eine Erstattung vorschreiben."
           ]
         },

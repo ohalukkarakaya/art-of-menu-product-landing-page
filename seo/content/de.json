@@ -12,8 +12,8 @@
     "relatedTitle": "Weiterlesen",
     "allPages": "Alle Seiten",
     "plansTitle": "Pakete",
-    "plansLead": "Ein Preis pro Filiale und Monat. Bei jährlicher Zahlung bekommen Sie zwölf Monate zum Preis von zehn.",
-    "perBranch": "pro Filiale",
+    "plansLead": "Ein Preis pro Betrieb und Monat: Ihr Paket umfasst die erste Filiale, jede weitere kommt zum Preis des Menu-Pakets hinzu. Bei jährlicher Zahlung bekommen Sie zwölf Monate zum Preis von zehn.",
+    "perBranch": "pro Betrieb",
     "from": "ab",
     "footerTagline": "QR-Code-Speisekarte, Bestellen am Tisch und smarte Preise für Cafés, Restaurants, Bars und Bäckereien.",
     "languages": "Sprachen",
@@ -97,11 +97,11 @@
     "qr-menu": {
       "slug": "qr-code-speisekarte",
       "title": "QR-Code-Speisekarte für die Gastronomie | ArtOfMenu",
-      "description": "Gäste scannen, die Karte öffnet sich in ihrer Sprache, mit Fotos und Allergenen. Sie ändern Inhalte, der QR-Code bleibt. Ab 9 € pro Filiale.",
+      "description": "Gäste scannen, die Karte öffnet sich in ihrer Sprache, mit Fotos und Allergenen. Sie ändern Inhalte, der QR-Code bleibt. Ab 9 € im Monat.",
       "eyebrow": "Speisekarte per QR-Code",
       "h1": "Die QR-Code-Speisekarte für Café, Restaurant und Bar",
       "lead": "Eine QR-Code-Speisekarte ist Ihre Karte auf dem Handy des Gastes: Er scannt den Code am Tisch und sieht sofort Gerichte, Preise, Fotos und Allergene. Mit ArtOfMenu öffnet sie sich in der Sprache seines Telefons, und Sie ändern Inhalte, ohne je einen neuen Code zu drucken.",
-      "answer": "Eine QR-Code-Speisekarte ist eine digitale Speisekarte, die Gäste über einen QR-Code am Tisch auf dem eigenen Smartphone öffnen. ArtOfMenu ist eine solche Speisekarte für Cafés, Restaurants, Bars und Bäckereien. Sie öffnet sich automatisch in der Sprache des Gastes, zeigt Produktfotos und Allergene und lässt sich jederzeit ändern, während der gedruckte Code derselbe bleibt. Das Menu-Paket kostet 9 € pro Filiale und Monat.",
+      "answer": "Eine QR-Code-Speisekarte ist eine digitale Speisekarte, die Gäste über einen QR-Code am Tisch auf dem eigenen Smartphone öffnen. ArtOfMenu ist eine solche Speisekarte für Cafés, Restaurants, Bars und Bäckereien. Sie öffnet sich automatisch in der Sprache des Gastes, zeigt Produktfotos und Allergene und lässt sich jederzeit ändern, während der gedruckte Code derselbe bleibt. Das Menu-Paket kostet 9 € im Monat.",
       "sections": [
         {
           "h2": "So funktioniert eine QR-Code-Speisekarte",
@@ -134,7 +134,7 @@
         {
           "h2": "Drei Pakete auf demselben Code",
           "body": [
-            "Menu bringt für 9 € pro Filiale und Monat die digitale Speisekarte mit Fotos, Allergenen, Sprachen, Größen und Menüs, eigener Domain und PDF-Karte. Order ergänzt für 29 € das Bestellen am Tisch, einen Live-Bildschirm für die Bedienung und das Rufen von Bedienung, Wasser oder Rechnung.",
+            "Menu bringt für 9 € im Monat die digitale Speisekarte mit Fotos, Allergenen, Sprachen, Größen und Menüs, eigener Domain und PDF-Karte. Order ergänzt für 29 € das Bestellen am Tisch, einen Live-Bildschirm für die Bedienung und das Rufen von Bedienung, Wasser oder Rechnung.",
             "Smart setzt für 59 € jeden Abend die Preise für den nächsten Tag innerhalb Ihrer Grenzen, schlägt passende Ergänzungen vor, führt den Bestand nach Rezeptur und liefert Verkaufsberichte. Der QR-Code auf dem Tisch bleibt in jedem Paket derselbe."
           ]
         },
@@ -190,11 +190,11 @@
     "pricing": {
       "slug": "qr-code-speisekarte-preise",
       "title": "QR-Code-Speisekarte Preise: ab 9 € im Monat | ArtOfMenu",
-      "description": "Was kostet eine digitale Speisekarte? Menu 9 €, Order 29 €, Smart 59 € pro Filiale und Monat. Bei jährlicher Zahlung zahlen Sie 10 statt 12 Monate.",
+      "description": "Was kostet eine digitale Speisekarte? Menu 9 €, Order 29 €, Smart 59 € im Monat, weitere Filialen zum Menu-Preis. Bei jährlicher Zahlung zahlen Sie 10 statt 12 Monate.",
       "eyebrow": "Preise und Pakete",
       "h1": "Was kostet eine QR-Code-Speisekarte?",
-      "lead": "Bei ArtOfMenu kostet die QR-Code-Speisekarte 9 € pro Filiale und Monat, mit Bestellen am Tisch 29 € und mit smarten Tagespreisen 59 €. Bei jährlicher Zahlung bekommen Sie zwölf Monate zum Preis von zehn.",
-      "answer": "Was eine QR-Code-Speisekarte kostet, hängt vor allem davon ab, was sie können soll: nur zeigen, auch Bestellungen annehmen oder zusätzlich Preise und Bestand steuern. ArtOfMenu bietet dafür drei Pakete pro Filiale an. Menu kostet 9 €, Order 29 € und Smart 59 € im Monat. Wer jährlich zahlt, zahlt zehn Monatspreise für zwölf Monate.",
+      "lead": "Bei ArtOfMenu kostet die QR-Code-Speisekarte 9 € im Monat, mit Bestellen am Tisch 29 € und mit smarten Tagespreisen 59 €. Das gilt für die erste Filiale, jede weitere kostet den Menu-Preis. Bei jährlicher Zahlung bekommen Sie zwölf Monate zum Preis von zehn.",
+      "answer": "Was eine QR-Code-Speisekarte kostet, hängt vor allem davon ab, was sie können soll: nur zeigen, auch Bestellungen annehmen oder zusätzlich Preise und Bestand steuern. ArtOfMenu bietet dafür drei Pakete pro Betrieb an. Menu kostet 9 €, Order 29 € und Smart 59 € im Monat, die erste Filiale ist enthalten. Jede weitere Filiale kostet den Menu-Preis von 9 € im Monat und nutzt dasselbe Paket. Wer jährlich zahlt, zahlt zehn Monatspreise für zwölf Monate.",
       "sections": [
         {
           "h2": "Wovon der Preis einer digitalen Speisekarte abhängt",
@@ -206,7 +206,7 @@
         {
           "h2": "Die drei Pakete im Überblick",
           "body": [
-            "Alle Preise gelten pro Filiale und Monat."
+            "Alle Preise gelten pro Monat und umfassen die erste Filiale. Jede weitere Filiale kostet 9 € im Monat, egal welches Paket Sie nutzen."
           ],
           "bullets": [
             "Menu, 9 €: QR-Code-Speisekarte mit Fotos, Allergenen, mehreren Sprachen, Größen und Menüs, eigener Domain und PDF-Karte.",
@@ -217,7 +217,7 @@
         {
           "h2": "Jährlich zahlen: zwölf Monate für zehn",
           "body": [
-            "Wer sich für ein Jahr entscheidet, zahlt zehn Monatspreise. Für Menu sind das 90 € im Jahr, für Order 290 € und für Smart 590 €, jeweils pro Filiale.",
+            "Wer sich für ein Jahr entscheidet, zahlt zehn Monatspreise. Für Menu sind das 90 € im Jahr, für Order 290 € und für Smart 590 €. Eine weitere Filiale kostet 9 € im Monat oder 90 € im Jahr: Ist Ihr Hauptabonnement monatlich, laufen weitere Filialen monatlich; ist es jährlich, kann jede monatlich oder jährlich laufen.",
             "Monatlich zu zahlen passt, solange Sie sehen möchten, wie Ihre Gäste die Karte annehmen. Jährlich lohnt sich, sobald feststeht, dass die Karte bleibt."
           ]
         },
@@ -231,7 +231,7 @@
         {
           "h2": "Kündigen und wechseln",
           "body": [
-            "Sie kündigen jederzeit im Panel und nutzen ArtOfMenu bis zum Ende des bezahlten Zeitraums weiter. Wechseln Sie in ein kleineres Paket, bleiben Ihre Daten erhalten, und Gerichte und Fotos müssen Sie nicht neu anlegen."
+            "Sie kündigen jederzeit im Panel und nutzen ArtOfMenu bis zum Ende des bezahlten Zeitraums weiter. Ein Paketwechsel gilt für alle Filialen, dabei ändert sich nur der Preis Ihres Hauptabos. Wechseln Sie in ein kleineres Paket, bleiben Ihre Daten erhalten, und Gerichte und Fotos müssen Sie nicht neu anlegen."
           ]
         }
       ],
@@ -245,15 +245,15 @@
       "faq": [
         {
           "q": "Gibt es eine Testphase?",
-          "a": "Nein. ArtOfMenu hat keine Testphase und kein Paket ohne Gebühr. Das kleinste Paket, Menu, kostet 9 € pro Filiale und Monat, und der erste Zeitraum wird mit Beginn des Abos berechnet. Da Sie jederzeit im Panel kündigen können und bis zum Ende des bezahlten Zeitraums weiter nutzen, bleibt das Risiko überschaubar."
+          "a": "Nein. ArtOfMenu hat keine Testphase und kein Paket ohne Gebühr. Das kleinste Paket, Menu, kostet 9 € im Monat, und der erste Zeitraum wird mit Beginn des Abos berechnet. Da Sie jederzeit im Panel kündigen können und bis zum Ende des bezahlten Zeitraums weiter nutzen, bleibt das Risiko überschaubar."
         },
         {
           "q": "Was kostet ArtOfMenu bei mehreren Filialen?",
-          "a": "Jede Filiale wird einzeln berechnet. Drei Cafés im Menu-Paket kosten also 27 € im Monat, bei jährlicher Zahlung 270 € im Jahr. Mit dem Order-Paket wären es für dieselben drei Cafés 87 € im Monat."
+          "a": "Ihr Paket umfasst die erste Filiale. Jede weitere Filiale ist ein eigenes Zusatzabo zum Preis des Menu-Pakets, also 9 € im Monat oder 90 € im Jahr. Ist Ihr Hauptabonnement monatlich, laufen weitere Filialen monatlich; ist es jährlich, kann jede monatlich oder jährlich laufen. Alle Filialen nutzen die Funktionen Ihres Pakets. Drei Cafés im Order-Paket kosten also 29 € + 2 × 9 € = 47 € im Monat. Schließt eine Filiale, kündigen Sie nur ihr Zusatzabo."
         },
         {
           "q": "Welches Paket brauche ich für Bestellungen am Tisch?",
-          "a": "Bestellen am Tisch gibt es ab dem Order-Paket für 29 € pro Filiale und Monat. Gäste senden ihre Bestellung aus der Karte, und die Bedienung sieht sie sofort auf dem Handy, mit Benachrichtigung."
+          "a": "Bestellen am Tisch gibt es ab dem Order-Paket für 29 € im Monat. Gäste senden ihre Bestellung aus der Karte, und die Bedienung sieht sie sofort auf dem Handy, mit Benachrichtigung."
         },
         {
           "q": "Was passiert mit meinen Daten, wenn ich das Paket verkleinere?",
@@ -344,7 +344,7 @@
         },
         {
           "q": "Was kostet eine digitale Speisekarte fürs Restaurant?",
-          "a": "Die Speisekarte allein kostet im Menu-Paket 9 € pro Filiale und Monat. Mit Bestellen am Tisch sind es 29 €, mit smarten Tagespreisen und Bestand nach Rezeptur 59 €. Bei jährlicher Zahlung zahlen Sie zehn Monate für zwölf."
+          "a": "Die Speisekarte allein kostet im Menu-Paket 9 € im Monat. Mit Bestellen am Tisch sind es 29 €, mit smarten Tagespreisen und Bestand nach Rezeptur 59 €. Bei jährlicher Zahlung zahlen Sie zehn Monate für zwölf."
         }
       ],
       "cta": {
@@ -422,11 +422,11 @@
         },
         {
           "q": "Lohnt sich eine digitale Speisekarte für ein kleines Café?",
-          "a": "Das hängt davon ab, wie oft sich Ihre Karte ändert. Wer regelmäßig Kuchen, Saisongetränke oder Preise wechselt, spart sich Nachdrucke. Das Menu-Paket kostet 9 € pro Filiale und Monat, bei jährlicher Zahlung 90 € im Jahr."
+          "a": "Das hängt davon ab, wie oft sich Ihre Karte ändert. Wer regelmäßig Kuchen, Saisongetränke oder Preise wechselt, spart sich Nachdrucke. Das Menu-Paket kostet 9 € im Monat, bei jährlicher Zahlung 90 € im Jahr."
         },
         {
           "q": "Können Gäste vom Tisch aus bestellen?",
-          "a": "Ja, ab dem Order-Paket für 29 € pro Filiale und Monat. Die Bestellung geht direkt an das Handy der Bedienung, mit Benachrichtigung. Bezahlt wird weiterhin wie gewohnt an Ihrer Kasse, denn ArtOfMenu ist kein Zahlungsterminal."
+          "a": "Ja, ab dem Order-Paket für 29 € im Monat. Die Bestellung geht direkt an das Handy der Bedienung, mit Benachrichtigung. Bezahlt wird weiterhin wie gewohnt an Ihrer Kasse, denn ArtOfMenu ist kein Zahlungsterminal."
         }
       ],
       "cta": {
@@ -502,7 +502,7 @@
         },
         {
           "q": "Passt das auch für eine kleine Kneipe?",
-          "a": "Ja. Für eine Kneipe mit Bier vom Fass und ein paar Longdrinks reicht oft das Menu-Paket für 9 € pro Filiale und Monat. Bestellungen vom Tisch kommen mit dem Order-Paket für 29 € dazu."
+          "a": "Ja. Für eine Kneipe mit Bier vom Fass und ein paar Longdrinks reicht oft das Menu-Paket für 9 € im Monat. Bestellungen vom Tisch kommen mit dem Order-Paket für 29 € dazu."
         }
       ],
       "cta": {
@@ -592,7 +592,7 @@
         },
         {
           "q": "Kann die Karte unter meiner eigenen Domain laufen?",
-          "a": "Ja, schon im Menu-Paket für 9 € pro Filiale und Monat. Die Speisekarte öffnet sich unter der Domain Ihres Betriebs, zum Beispiel karte.ihr-cafe.de. Für den Gast ist sie damit erkennbar ein Teil Ihres Auftritts."
+          "a": "Ja, schon im Menu-Paket für 9 € im Monat. Die Speisekarte öffnet sich unter der Domain Ihres Betriebs, zum Beispiel karte.ihr-cafe.de. Für den Gast ist sie damit erkennbar ein Teil Ihres Auftritts."
         }
       ],
       "cta": {
@@ -680,7 +680,7 @@
         },
         {
           "q": "Welches Paket brauche ich für eine intelligente Speisekarte?",
-          "a": "Tägliche smarte Preise, „Passt gut zu“, Bestand nach Rezeptur und Verkaufsberichte gehören zum Smart-Paket für 59 € pro Filiale und Monat. Bei jährlicher Zahlung sind es 590 € im Jahr."
+          "a": "Tägliche smarte Preise, „Passt gut zu“, Bestand nach Rezeptur und Verkaufsberichte gehören zum Smart-Paket für 59 € im Monat. Bei jährlicher Zahlung sind es 590 € im Jahr."
         }
       ],
       "cta": {
@@ -700,7 +700,7 @@
       "description": "Gäste bestellen aus der digitalen Speisekarte, die Bedienung sieht es sofort auf dem Handy. Wie Bestellen am Tisch funktioniert und für wen es passt.",
       "eyebrow": "Bestellen am Tisch",
       "h1": "Bestellen am Tisch: die digitale Speisekarte mit Bestellfunktion",
-      "lead": "Beim Bestellen am Tisch wählt der Gast Speisen und Getränke direkt in der digitalen Speisekarte und schickt die Bestellung ab, und die Bedienung sieht sie im selben Moment auf ihrem Handy. Bei ArtOfMenu gehört das zum Order-Paket für 29 € pro Filiale und Monat.",
+      "lead": "Beim Bestellen am Tisch wählt der Gast Speisen und Getränke direkt in der digitalen Speisekarte und schickt die Bestellung ab, und die Bedienung sieht sie im selben Moment auf ihrem Handy. Bei ArtOfMenu gehört das zum Order-Paket für 29 € im Monat.",
       "answer": "Bestellen am Tisch bedeutet, dass Gäste ihre Bestellung selbst über eine digitale Speisekarte aufgeben, meist nach dem Scan eines QR-Codes. Bei ArtOfMenu landet sie sofort auf dem Live-Bildschirm der Bedienung, mit Benachrichtigung aufs Handy. Gäste können außerdem die Bedienung rufen, Wasser oder die Rechnung anfordern. Ein Kassensystem oder Zahlungsterminal ersetzt ArtOfMenu nicht.",
       "steps": {
         "h2": "So läuft eine Bestellung ab",
@@ -777,7 +777,7 @@
         },
         {
           "q": "Was kostet Bestellen am Tisch?",
-          "a": "Bestellen am Tisch ist im Order-Paket enthalten und kostet 29 € pro Filiale und Monat, bei jährlicher Zahlung 290 € im Jahr. Dazu gehört alles aus dem Menu-Paket, von Fotos über Allergene bis zu mehreren Sprachen."
+          "a": "Bestellen am Tisch ist im Order-Paket enthalten und kostet 29 € im Monat, bei jährlicher Zahlung 290 € im Jahr. Dazu gehört alles aus dem Menu-Paket, von Fotos über Allergene bis zu mehreren Sprachen."
         },
         {
           "q": "Verliert mein Service dadurch den Kontakt zum Gast?",
@@ -868,7 +868,7 @@
         },
         {
           "q": "Was kostet eine mehrsprachige Speisekarte?",
-          "a": "Mehrere Sprachen sind schon im Menu-Paket für 9 € pro Filiale und Monat enthalten, zusammen mit Fotos, Allergenen, eigener Domain und PDF-Karte. Bei jährlicher Zahlung sind es 90 € im Jahr, ohne Aufpreis pro Sprache."
+          "a": "Mehrere Sprachen sind schon im Menu-Paket für 9 € im Monat enthalten, zusammen mit Fotos, Allergenen, eigener Domain und PDF-Karte. Bei jährlicher Zahlung sind es 90 € im Jahr, ohne Aufpreis pro Sprache."
         }
       ],
       "cta": {
@@ -1086,7 +1086,7 @@
         },
         {
           "q": "Was kostet ArtOfMenu für eine Bar?",
-          "a": "Die digitale Getränkekarte kostet im Menu-Paket 9 € pro Filiale und Monat. Bestellen am Tisch kommt mit Order für 29 € dazu, Bestand nach Rezeptur und „Passt gut zu“ mit Smart für 59 €."
+          "a": "Die digitale Getränkekarte kostet im Menu-Paket 9 € im Monat. Bestellen am Tisch kommt mit Order für 29 € dazu, Bestand nach Rezeptur und „Passt gut zu“ mit Smart für 59 €."
         }
       ],
       "cta": {
@@ -1192,7 +1192,7 @@
         },
         {
           "q": "Passt ArtOfMenu auch für eine Bäckerei mit Café?",
-          "a": "Ja. Gäste öffnen die Karte per QR-Code am Tisch oder in der Schlange, und im Smart-Paket markiert der Bestand nach Rezeptur Gebäck automatisch als ausverkauft, wenn eine Zutat fehlt. Die Pakete kosten 9 €, 29 € oder 59 € pro Filiale und Monat."
+          "a": "Ja. Gäste öffnen die Karte per QR-Code am Tisch oder in der Schlange, und im Smart-Paket markiert der Bestand nach Rezeptur Gebäck automatisch als ausverkauft, wenn eine Zutat fehlt. Die Pakete kosten 9 €, 29 € oder 59 € im Monat."
         }
       ],
       "cta": {
@@ -1480,7 +1480,7 @@
         },
         {
           "q": "Markiert ArtOfMenu Gerichte automatisch als ausverkauft?",
-          "a": "Ja, mit dem Bestand nach Rezeptur im Smart-Paket. Ist eine Zutat aufgebraucht, erscheint jedes Gericht, das sie enthält, automatisch als ausverkauft. Das Smart-Paket kostet 59 € pro Filiale und Monat."
+          "a": "Ja, mit dem Bestand nach Rezeptur im Smart-Paket. Ist eine Zutat aufgebraucht, erscheint jedes Gericht, das sie enthält, automatisch als ausverkauft. Das Smart-Paket kostet 59 € im Monat."
         }
       ],
       "cta": {
@@ -1598,7 +1598,7 @@
         },
         {
           "q": "Was brauche ich, um eine QR-Code-Speisekarte zu starten?",
-          "a": "Ihre aktuelle Speisekarte als PDF oder auf Papier, ein Smartphone für Fotos und einen Drucker oder eine Druckerei für QR-Codes und Tischaufsteller. Bei ArtOfMenu kommt ein Paket ab 9 € pro Filiale und Monat dazu."
+          "a": "Ihre aktuelle Speisekarte als PDF oder auf Papier, ein Smartphone für Fotos und einen Drucker oder eine Druckerei für QR-Codes und Tischaufsteller. Bei ArtOfMenu kommt ein Paket ab 9 € im Monat dazu."
         }
       ],
       "cta": {

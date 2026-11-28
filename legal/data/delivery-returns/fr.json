@@ -1,9 +1,9 @@
 {
   "key": "delivery-returns",
-  "version": "1.1",
+  "version": "1.2",
   "locale": "fr",
   "title": "Conditions de livraison et de remboursement",
-  "effective": "2026-11-24",
+  "effective": "2026-11-27",
   "summary": "Art of Menu est un service d'abonnement numérique. Il n'y a ni livraison physique ni expédition ; le service est activé dans votre compte dès la confirmation du paiement.",
   "sections": [
     {
@@ -11,7 +11,10 @@
       "heading": "1. Nature du service",
       "blocks": [
         {
-          "p": "Art of Menu est un logiciel en nuage que Göktigin Bilişim Teknoloji Ltd. Şti. (la « Société ») fournit sur abonnement aux restaurants, cafés, bars et établissements similaires. Ce qui est acheté est le droit d'utiliser la formule choisie pour l'établissement choisi pendant une période déterminée (mensuelle ou annuelle). Aucun produit physique n'est vendu."
+          "p": "Art of Menu est un logiciel en nuage que Göktigin Bilişim Teknoloji Ltd. Şti. (la « Société ») fournit sur abonnement aux restaurants, cafés, bars et établissements similaires. Ce qui est acheté est le droit d'utiliser la formule choisie pendant une période déterminée (mensuelle ou annuelle) : l'abonnement principal couvre la première succursale de l'entreprise et détermine la formule de toutes ses succursales, et chaque abonnement de succursale supplémentaire ajoute une succursale avec cette formule. Aucun produit physique n'est vendu."
+        },
+        {
+          "p": "Les présentes conditions s'appliquent aux nouveaux clients dès leur acceptation ; pour les clients qui détenaient un abonnement avant la présente version, elles s'appliquent 30 jours après leur notification au client."
         }
       ]
     },
@@ -22,8 +25,8 @@
         {
           "ul": [
             "**Mode de livraison :** le service est fourni par voie électronique via le panneau accessible sur [app.artofmenu.com](https://app.artofmenu.com). Il n'y a ni transporteur, ni coursier, ni envoi physique, et aucuns frais de livraison ne sont facturés.",
-            "**Délai de livraison :** la formule choisie est activée pour l'établissement concerné dès la confirmation du paiement. La confirmation de paiement et la facture sont envoyées à l'adresse e-mail enregistrée sur le compte.",
-            "**Destinataire :** le service est rattaché au compte Art of Menu de l'établissement qui a effectué le paiement.",
+            "**Délai de livraison :** l'abonnement acheté (abonnement principal ou abonnement de succursale supplémentaire) est activé dès la confirmation du paiement. La confirmation de paiement et la facture sont envoyées à l'adresse e-mail enregistrée sur le compte.",
+            "**Destinataire :** le service est rattaché au compte Art of Menu de l'entreprise qui a effectué le paiement.",
             "**Incident :** si la formule n'est pas activée alors que le paiement a été reçu, vous pouvez contacter [hello@goktigin.com](mailto:hello@goktigin.com) ou le +90 554 238 70 07. Le problème est résolu dans un délai maximal de 1 jour ouvrable ; à défaut, le paiement est remboursé."
           ]
         }
@@ -47,10 +50,12 @@
       "blocks": [
         {
           "ul": [
-            "L'abonnement peut être résilié à tout moment depuis l'écran **Abonnement** du panneau.",
+            "L'abonnement principal et chaque abonnement de succursale supplémentaire peuvent être résiliés séparément à tout moment depuis l'écran **Abonnement** du panneau, par exemple un abonnement de succursale supplémentaire en cas de fermeture de la succursale.",
             "La résiliation prend effet à la fin de la période payée ; le service reste utilisable jusqu'à cette date et aucun prix n'est prélevé pour la période suivante.",
             "Une résiliation peut être annulée avant la fin de la période.",
-            "Le passage à une formule inférieure prend également effet à la fin de la période."
+            "Les abonnements de succursale supplémentaire ne peuvent subsister sans l'abonnement principal. La résiliation de l'abonnement principal entraîne la résiliation de tous les abonnements de succursale supplémentaire, qui ne sont pas renouvelés. Lorsque la période payée de l'abonnement principal prend fin, le service cesse également pour toutes les succursales supplémentaires ; la durée prépayée restant à courir sur un abonnement de succursale supplémentaire après cette date n'est pas remboursée et est perdue. Cette règle est sans incidence sur la garantie de satisfaction de 30 jours prévue à la section 5.",
+            "Le passage à une formule inférieure s'effectue dans l'abonnement principal, s'applique à toutes les succursales et prend également effet à la fin de la période de l'abonnement principal.",
+            "Si l'abonnement principal est mensuel, les abonnements de succursale supplémentaire ne peuvent être que mensuels ; s'il est annuel, un abonnement de succursale supplémentaire peut être mensuel ou annuel. Si l'abonnement principal passe d'une périodicité annuelle à une périodicité mensuelle, les abonnements de succursale supplémentaire annuels deviennent mensuels à leur propre renouvellement suivant."
           ]
         }
       ]
@@ -67,7 +72,7 @@
             "prélèvements multiples ou d'un montant erroné pour la même période : la totalité du montant perçu en trop ;",
             "service non activé dans le délai indiqué à la section 2 alors que le paiement a été reçu : la totalité du montant payé ;",
             "résiliation du contrat par la Société sans faute de l'acheteur : le prix correspondant à la période payée et non utilisée ;",
-            "le remboursement est demandé dans les 30 jours suivant le premier paiement du premier abonnement payant de l'établissement (garantie de satisfaction de 30 jours) : l'intégralité du premier paiement, et l'abonnement prend fin. La garantie s'applique une seule fois par établissement et uniquement au premier paiement ; elle ne couvre ni les renouvellements, ni les succursales supplémentaires, ni les passages à une formule supérieure ;",
+            "l'entreprise n'est pas satisfaite et demande un remboursement dans les 30 jours suivant son premier paiement (garantie de satisfaction de 30 jours) : l'intégralité des paiements effectués au cours de cette période de 30 jours (y compris l'abonnement principal, les abonnements de succursale supplémentaire et les passages à une formule supérieure), et les abonnements prennent fin. La garantie s'applique une seule fois par entreprise et ne couvre pas les paiements effectués plus de 30 jours après le premier paiement ;",
             "autres cas dans lesquels la législation impérative impose un remboursement."
           ]
         },

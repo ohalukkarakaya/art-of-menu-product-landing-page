@@ -3,7 +3,7 @@
   "ui": {
     "langName": "Türkçe",
     "home": "Ana sayfa",
-    "notify": "Hemen başla",
+    "notify": "Hemen başlayın",
     "pricing": "Fiyatlar",
     "soon": "Şimdi yayında",
     "answerLabel": "Kısaca",
@@ -12,8 +12,8 @@
     "relatedTitle": "İlgili sayfalar",
     "allPages": "Tüm sayfalar",
     "plansTitle": "Paketler",
-    "plansLead": "Fiyatlar şube başına ve aylıktır. Yıllık ödemede 12 ay, 10 ay fiyatına gelir.",
-    "perBranch": "şube başına",
+    "plansLead": "Fiyatlar işletme başına ve aylıktır: seçtiğiniz paket ilk şubeyi kapsar, her ek şube Menu paketi fiyatına eklenir. Yıllık ödemede 12 ay, 10 ay fiyatına gelir.",
+    "perBranch": "işletme başına",
     "from": "başlayan fiyatlarla",
     "footerTagline": "Kafe, restoran, bar ve pastaneler için QR menü, masadan sipariş ve akıllı fiyatlandırma.",
     "languages": "Diller",
@@ -173,7 +173,7 @@
         },
         {
           "q": "Birden fazla şubem var, nasıl ücretlendirilir?",
-          "a": "Fiyatlar şube başınadır ve her şube ayrı ücretlendirilir. İki şubede Menu paketi kullanırsanız aylık 798 ₺, üç şubede 1.197 ₺ ödersiniz. Yıllık ödemede her şube için 12 ay, 10 ay fiyatına gelir; Menu paketinde bu, şube başına yılda 3.990 ₺ eder."
+          "a": "Seçtiğiniz paket ilk şubenizi kapsar. Her ek şube, Menu paketi fiyatına ayrı bir ek şube aboneliğidir: aylık 399 ₺ ya da yıllık 3.990 ₺. Ana abonelik aylıksa ek şubeler aylık, yıllıksa aylık ya da yıllık olabilir. Ek şubeler ana paketinizin bütün özelliklerini kullanır. Örneğin Order paketinde iki şube aylık 999 ₺ + 399 ₺, üç şube 999 ₺ + 798 ₺ tutar. Bir şube kapanırsa yalnızca onun aboneliğini iptal edersiniz."
         }
       ],
       "cta": {
@@ -191,11 +191,11 @@
     "pricing": {
       "slug": "qr-menu-fiyatlari",
       "title": "QR Menü Fiyatları: Uygun Fiyatlı Paketler | ArtOfMenu",
-      "description": "Uygun fiyatlı QR menü: ArtOfMenu şube başına aylık 399 ₺'den başlar. Paketlerde ne var, yıllık ödemede ne kadar tutar, baskıyla dürüst bir kıyas.",
+      "description": "Uygun fiyatlı QR menü: ArtOfMenu aylık 399 ₺'den başlar, ek şubeler Menu fiyatına. Paketlerde ne var, yıllık ödemede ne kadar tutar, baskıyla dürüst bir kıyas.",
       "eyebrow": "Fiyatlar",
-      "h1": "QR menü fiyatları: uygun fiyatlı, şube başına net paketler",
-      "lead": "ArtOfMenu'de QR menü şube başına aylık 399 ₺'dir; masadan sipariş isterseniz 999 ₺, akıllı fiyatlandırma isterseniz 1.999 ₺. Yıllık ödemede 12 ay, 10 ay fiyatına gelir.",
-      "answer": "QR menü fiyatı çoğunlukla üç şeye bağlıdır: şube sayısı, menünün yalnızca ürünleri gösterip göstermediği ya da sipariş de aldığı, ve fiyatlandırma ya da stok gibi ek özellikler. ArtOfMenu'de Menu paketi şube başına aylık 399 ₺, Order 999 ₺, Smart 1.999 ₺'dir. Yıllık ödemede 12 ay, 10 ay fiyatına gelir; Menu için bu yılda 3.990 ₺ eder.",
+      "h1": "QR menü fiyatları: uygun fiyatlı, işletme başına net paketler",
+      "lead": "ArtOfMenu'de QR menü aylık 399 ₺'dir; masadan sipariş isterseniz 999 ₺, akıllı fiyatlandırma isterseniz 1.999 ₺. Bu fiyat ilk şubeyi kapsar, her ek şube Menu fiyatına eklenir. Yıllık ödemede 12 ay, 10 ay fiyatına gelir.",
+      "answer": "QR menü fiyatı çoğunlukla üç şeye bağlıdır: şube sayısı, menünün yalnızca ürünleri gösterip göstermediği ya da sipariş de aldığı, ve fiyatlandırma ya da stok gibi ek özellikler. ArtOfMenu'de Menu paketi aylık 399 ₺, Order 999 ₺, Smart 1.999 ₺'dir ve bu fiyat ilk şubeyi kapsar; her ek şube Menu fiyatına, aylık 399 ₺'ye eklenir. Yıllık ödemede 12 ay, 10 ay fiyatına gelir; Menu için bu yılda 3.990 ₺ eder.",
       "sections": [
         {
           "h2": "QR menü fiyatını ne belirler?",
@@ -222,12 +222,13 @@
         {
           "h2": "Yıllık ödeme ne kadar tutar?",
           "body": [
-            "Yıllık ödemede 12 ayı 10 ay fiyatına alırsınız, yani iki aylık tutarı ödemezsiniz. Şube başına rakamlar:"
+            "Yıllık ödemede 12 ayı 10 ay fiyatına alırsınız, yani iki aylık tutarı ödemezsiniz. Rakamlar:"
           ],
           "bullets": [
             "Menu: yıllık 3.990 ₺ (aylık ödemeyle 12 ayda 4.788 ₺)",
             "Order: yıllık 9.990 ₺ (aylık ödemeyle 12 ayda 11.988 ₺)",
-            "Smart: yıllık 19.990 ₺ (aylık ödemeyle 12 ayda 23.988 ₺)"
+            "Smart: yıllık 19.990 ₺ (aylık ödemeyle 12 ayda 23.988 ₺)",
+            "Her ek şube: yıllık 3.990 ₺ ya da aylık 399 ₺; ana abonelik aylıksa ek şubeler aylık, yıllıksa aylık ya da yıllık olabilir"
           ]
         },
         {
@@ -256,7 +257,7 @@
       "faq": [
         {
           "q": "QR menü fiyatları ne kadar?",
-          "a": "Fiyatlar firmaya ve özelliklere göre değişir. ArtOfMenu'de şube başına aylık Menu 399 ₺, Order 999 ₺, Smart 1.999 ₺'dir. Yıllık ödemede 12 ay, 10 ay fiyatına gelir; örneğin Menu yılda 3.990 ₺ tutar."
+          "a": "Fiyatlar firmaya ve özelliklere göre değişir. ArtOfMenu'de aylık Menu 399 ₺, Order 999 ₺, Smart 1.999 ₺'dir; bu fiyat ilk şubeyi kapsar, her ek şube aylık 399 ₺'dir. Yıllık ödemede 12 ay, 10 ay fiyatına gelir; örneğin Menu yılda 3.990 ₺ tutar."
         },
         {
           "q": "Deneme süresi ya da ödeme gerektirmeyen bir paket var mı?",
@@ -264,11 +265,15 @@
         },
         {
           "q": "Fiyat değiştirdiğimde ek ücret ödüyor muyum?",
-          "a": "Hayır. Ürün eklemek, fiyat değiştirmek ve fotoğraf güncellemek paketin içindedir ve bunları istediğiniz kadar, kendiniz yaparsınız. Masadaki QR kod değişmediği için yeniden baskı masrafı da çıkmaz. Ödediğiniz tek tutar, seçtiğiniz paketin şube başına aylık ya da yıllık fiyatıdır."
+          "a": "Hayır. Ürün eklemek, fiyat değiştirmek ve fotoğraf güncellemek paketin içindedir ve bunları istediğiniz kadar, kendiniz yaparsınız. Masadaki QR kod değişmediği için yeniden baskı masrafı da çıkmaz. Ödediğiniz tutar yalnızca seçtiğiniz paketin aylık ya da yıllık fiyatı, ek şubeniz varsa her biri için de Menu paketi fiyatıdır."
+        },
+        {
+          "q": "Birden fazla şubem var, nasıl ücretlendirilir?",
+          "a": "Seçtiğiniz paket ilk şubenizi kapsar. Her ek şube, Menu paketi fiyatına ayrı bir ek şube aboneliğidir: aylık 399 ₺ ya da yıllık 3.990 ₺. Ana abonelik aylıksa ek şubeler aylık, yıllıksa aylık ya da yıllık olabilir. Ek şubeler ana paketinizin bütün özelliklerini kullanır. Örneğin Order paketinde iki şube aylık 999 ₺ + 399 ₺, üç şube 999 ₺ + 798 ₺ tutar. Bir şube kapanırsa yalnızca onun aboneliğini iptal edersiniz."
         },
         {
           "q": "Paketimi sonradan değiştirebilir miyim?",
-          "a": "Evet. İhtiyacınız büyüdüğünde, örneğin masadan sipariş almaya karar verdiğinizde üst pakete geçebilirsiniz. Daha küçük bir pakete geçtiğinizde verileriniz silinmez; Smart'tan Menu'ya dönseniz bile menünüz, fotoğraflarınız ve geçmiş verileriniz yerinde kalır."
+          "a": "Evet. İhtiyacınız büyüdüğünde, örneğin masadan sipariş almaya karar verdiğinizde üst pakete geçebilirsiniz. Paket değişikliği bütün şubelerinize uygulanır; yalnızca ana aboneliğinizin fiyatı değişir. Daha küçük bir pakete geçtiğinizde verileriniz silinmez; Smart'tan Menu'ya dönseniz bile menünüz, fotoğraflarınız ve geçmiş verileriniz yerinde kalır."
         },
         {
           "q": "QR menü standı ve baskı fiyata dahil mi?",
@@ -357,7 +362,7 @@
         },
         {
           "q": "Restoran QR menü fiyatı ne kadar?",
-          "a": "ArtOfMenu'de fiyat şube başınadır: Menu aylık 399 ₺, masadan siparişli Order 999 ₺, akıllı fiyatlandırmalı Smart 1.999 ₺. Yıllık ödemede 12 ay, 10 ay fiyatına gelir. Kurulum için ayrı bir cihaz almanız gerekmez; baskıyı ve standı siz yaptırırsınız."
+          "a": "ArtOfMenu'de fiyat işletme başınadır: Menu aylık 399 ₺, masadan siparişli Order 999 ₺, akıllı fiyatlandırmalı Smart 1.999 ₺; her ek şube Menu fiyatına eklenir. Yıllık ödemede 12 ay, 10 ay fiyatına gelir. Kurulum için ayrı bir cihaz almanız gerekmez; baskıyı ve standı siz yaptırırsınız."
         }
       ],
       "cta": {
@@ -442,7 +447,7 @@
         },
         {
           "q": "Küçük bir kafe için hangi paket yeterli?",
-          "a": "Tek şubeli, siparişi tezgâhta alan bir kafe için Menu paketi (şube başına aylık 399 ₺) menüyü, fotoğrafları, alerjenleri, dilleri, boyları ve set menüleri kapsar. Kahve yanına tatlı önerisi ve reçeteye bağlı stok istiyorsanız Smart'a bakın."
+          "a": "Tek şubeli, siparişi tezgâhta alan bir kafe için Menu paketi (aylık 399 ₺) menüyü, fotoğrafları, alerjenleri, dilleri, boyları ve set menüleri kapsar. Kahve yanına tatlı önerisi ve reçeteye bağlı stok istiyorsanız Smart'a bakın."
         }
       ],
       "cta": {
@@ -525,7 +530,7 @@
         },
         {
           "q": "Bar için hangi paket uygun?",
-          "a": "Menüyü dijitale taşımak yeterliyse Menu (aylık 399 ₺). Yeni turların ve garson çağrılarının masadan gelmesini istiyorsanız Order (999 ₺). Kokteyl reçetesine bağlı stok ve satış raporları için Smart (1.999 ₺). Fiyatlar şube başınadır."
+          "a": "Menüyü dijitale taşımak yeterliyse Menu (aylık 399 ₺). Yeni turların ve garson çağrılarının masadan gelmesini istiyorsanız Order (999 ₺). Kokteyl reçetesine bağlı stok ve satış raporları için Smart (1.999 ₺). Fiyat ilk şubeyi kapsar; her ek şube Menu fiyatına (aylık 399 ₺) eklenir."
         }
       ],
       "cta": {
@@ -727,7 +732,7 @@
         },
         {
           "q": "Akıllı özellikler hangi pakette?",
-          "a": "“Yanında iyi gider” önerileri, günlük akıllı fiyatlandırma, özel günler takvimi, reçeteye bağlı stok ve satış raporları Smart paketindedir. Smart şube başına aylık 1.999 ₺, yıllık ödemede 19.990 ₺'dir ve masadan sipariş ile garson çağırma dahil Order paketindeki her şeyi içerir."
+          "a": "“Yanında iyi gider” önerileri, günlük akıllı fiyatlandırma, özel günler takvimi, reçeteye bağlı stok ve satış raporları Smart paketindedir. Smart aylık 1.999 ₺, yıllık ödemede 19.990 ₺'dir (ek şubeler Menu fiyatına) ve masadan sipariş ile garson çağırma dahil Order paketindeki her şeyi içerir."
         }
       ],
       "cta": {
@@ -817,7 +822,7 @@
         },
         {
           "q": "Restoran sipariş sistemi fiyatları ne kadar?",
-          "a": "ArtOfMenu'de masadan sipariş Order paketiyle başlar: şube başına aylık 999 ₺, yıllık ödemede 9.990 ₺; garson çağırma da bu pakettedir. “Yanında iyi gider” önerileri, akıllı fiyatlandırma ve reçeteye bağlı stok isterseniz Smart paketi aylık 1.999 ₺'dir."
+          "a": "ArtOfMenu'de masadan sipariş Order paketiyle başlar: aylık 999 ₺, yıllık ödemede 9.990 ₺; garson çağırma da bu pakettedir. “Yanında iyi gider” önerileri, akıllı fiyatlandırma ve reçeteye bağlı stok isterseniz Smart paketi aylık 1.999 ₺'dir."
         },
         {
           "q": "Misafir menüden ödeme yapabilir mi?",
@@ -913,7 +918,7 @@
         },
         {
           "q": "Turistik bölgedeki bir işletme için hangi paket uygun?",
-          "a": "Çok dilli menü bütün paketlerde var; Menu paketi şube başına aylık 399 ₺'dir. Yoğun sezonda garson yetişmiyorsa Order paketiyle misafir siparişini kendi dilindeki menüden gönderir, garson da telefonunda anında görür."
+          "a": "Çok dilli menü bütün paketlerde var; Menu paketi aylık 399 ₺'dir. Yoğun sezonda garson yetişmiyorsa Order paketiyle misafir siparişini kendi dilindeki menüden gönderir, garson da telefonunda anında görür."
         },
         {
           "q": "Yabancı misafirin interneti yoksa menü açılır mı?",

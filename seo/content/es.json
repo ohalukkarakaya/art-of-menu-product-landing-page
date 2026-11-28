@@ -3,7 +3,7 @@
   "ui": {
     "langName": "Español",
     "home": "Inicio",
-    "notify": "Empieza ahora",
+    "notify": "Empiece ahora",
     "pricing": "Precios",
     "soon": "Ya disponible",
     "answerLabel": "En resumen",
@@ -12,8 +12,8 @@
     "relatedTitle": "Páginas relacionadas",
     "allPages": "Todas las páginas",
     "plansTitle": "Planes",
-    "plansLead": "Precio por local y mes. Con el pago anual pagas 10 meses y usas 12.",
-    "perBranch": "por local",
+    "plansLead": "Precio por negocio y mes: su plan incluye el primer local y cada local adicional se suma al precio del plan Menu. Con el pago anual paga 10 meses y usa 12.",
+    "perBranch": "por negocio",
     "from": "desde",
     "footerTagline": "Carta QR, pedidos desde la mesa y precios inteligentes para cafeterías, restaurantes, bares y pastelerías.",
     "languages": "Idiomas",
@@ -37,11 +37,11 @@
       },
       "pricing": {
         "t": "Precios inteligentes diarios",
-        "d": "Cada noche fija los precios de mañana dentro del mínimo y el máximo que tú decides."
+        "d": "Cada noche fija los precios de mañana dentro del mínimo y el máximo que usted decide."
       },
       "pdf": {
-        "t": "Tu carta en PDF, online hoy",
-        "d": "Sube el PDF que ya tienes y el QR del local lo abre el mismo día, en cualquier plan. La carta en vivo la montas cuando quieras."
+        "t": "Su carta en PDF, online hoy",
+        "d": "Suba el PDF que ya tiene y el QR del local lo abre el mismo día, en cualquier plan. La carta en vivo la monta cuando quiera."
       },
       "stock": {
         "t": "Stock por receta",
@@ -49,14 +49,14 @@
       },
       "reports": {
         "t": "Informes de ventas",
-        "d": "En el plan Smart, ves qué platos se venden y cuáles apenas salen, local por local."
+        "d": "En el plan Smart, usted ve qué platos se venden y cuáles apenas salen, local por local."
       },
       "domain": {
-        "t": "Tu propio dominio",
-        "d": "La carta se abre en el dominio de tu local, con tu nombre en la dirección."
+        "t": "Su propio dominio",
+        "d": "La carta se abre en el dominio de su local, con su nombre en la dirección."
       },
       "global": {
-        "t": "216 países, tu moneda",
+        "t": "216 países, su moneda",
         "d": "Moneda, impuestos y redondeo de precios ajustados al país de cada local."
       }
     },
@@ -66,7 +66,7 @@
         "items": [
           "Carta QR con fotos y alérgenos",
           "Idioma automático según el móvil",
-          "Tu propio dominio",
+          "Su propio dominio",
           "Subida de carta en PDF",
           "Menús y tamaños"
         ]
@@ -95,18 +95,18 @@
   "pages": {
     "qr-menu": {
       "slug": "carta-qr",
-      "title": "Carta QR y menú QR para tu local | ArtOfMenu",
-      "description": "Qué es una carta QR, qué hace la de ArtOfMenu y para qué locales sirve: idiomas, alérgenos, pedidos desde la mesa y precio por local.",
+      "title": "Carta QR y menú QR para su local | ArtOfMenu",
+      "description": "Qué es una carta QR, qué hace la de ArtOfMenu y para qué locales sirve: idiomas, alérgenos, pedidos desde la mesa y precio por negocio.",
       "eyebrow": "Carta QR",
       "h1": "Carta QR para restaurantes, bares y cafeterías",
-      "lead": "Una carta QR es la carta de tu local en el móvil del cliente: escanea el código de la mesa y la ve al momento, con fotos, precios y alérgenos. ArtOfMenu le suma el idioma automático, los pedidos desde la mesa y una carta que se ordena sola según el día.",
+      "lead": "Una carta QR es la carta de su local en el móvil del cliente: escanea el código de la mesa y la ve al momento, con fotos, precios y alérgenos. ArtOfMenu le suma el idioma automático, los pedidos desde la mesa y una carta que se ordena sola según el día.",
       "answer": "Una carta QR, o menú QR, es una carta digital que el cliente abre escaneando con el móvil un código impreso en la mesa. ArtOfMenu es un servicio de carta QR para cafeterías, restaurantes, bares y pastelerías: muestra cada plato con foto y alérgenos en el idioma del teléfono del cliente, y el dueño cambia la carta cuando quiere sin reimprimir el código.",
       "sections": [
         {
           "h2": "Qué es una carta QR y cómo la usa el cliente",
           "body": [
             "El cliente se sienta, apunta la cámara al código de la mesa y la carta se abre en su pantalla. Ve las secciones, toca un plato y aparecen la foto, la descripción, el precio y los alérgenos. Si viene de Lyon, la lee en francés.",
-            "Para ti, lo que cambia es la gestión. El código impreso no cambia nunca. Cambias la carta que hay detrás, sea un precio o el plato del día, y todas las mesas lo ven."
+            "Para usted, lo que cambia es la gestión. El código impreso no cambia nunca. Usted cambia la carta que hay detrás, sea un precio o el plato del día, y todas las mesas lo ven."
           ]
         },
         {
@@ -117,8 +117,8 @@
           "bullets": [
             "Fotos de producto e información de alérgenos en cada plato.",
             "La carta se abre en el idioma del móvil del cliente.",
-            "Pones online el PDF de tu carta el mismo día, o montas la carta en vivo plato a plato.",
-            "La carta se abre en el dominio propio de tu local.",
+            "Pone online el PDF de su carta el mismo día, o monta la carta en vivo plato a plato.",
+            "La carta se abre en el dominio propio de su local.",
             "Moneda, impuestos y redondeo de precios configurados para 216 países.",
             "Tamaños, menús del día y combinados, platos agotados y horario de apertura.",
             "Con el plan Order, el cliente pide desde la mesa y el camarero lo recibe en su móvil."
@@ -134,13 +134,13 @@
           "h2": "Menú QR y carta impresa: cómo conviven",
           "body": [
             "Hay clientes que no quieren sacar el móvil o que se han quedado sin batería. Conviene tener siempre una carta impresa, con precios y alérgenos, para quien la pida. La carta QR lleva el peso del servicio diario y la impresa queda como respaldo.",
-            "Al cambiar un precio, reimprimes esa copia cuando te venga bien, no todas las cartas de la sala."
+            "Al cambiar un precio, reimprime esa copia cuando le venga bien, no todas las cartas de la sala."
           ]
         },
         {
           "h2": "Lo que ArtOfMenu no hace",
           "body": [
-            "La carta usa un diseño limpio con tus fotos y tu marca; ArtOfMenu no ofrece plantillas de temas ni servicio de diseño, y tampoco admite tu propio HTML o CSS. ArtOfMenu no es un TPV ni un datáfono, así que el cobro sigue en tu caja. Y no hay plan gratuito ni periodo de prueba."
+            "La carta usa un diseño limpio con sus fotos y su marca; ArtOfMenu no ofrece plantillas de temas ni servicio de diseño, y tampoco admite su propio HTML o CSS. ArtOfMenu no es un TPV ni un datáfono, así que el cobro sigue en su caja. Y no hay plan gratuito ni periodo de prueba."
           ]
         }
       ],
@@ -159,7 +159,7 @@
         },
         {
           "q": "¿Puedo cambiar precios sin imprimir un QR nuevo?",
-          "a": "Sí. El código de la mesa no cambia nunca. Cambias la carta en ArtOfMenu y en el siguiente escaneo el cliente ya ve el precio nuevo, el plato del día o el postre que has quitado."
+          "a": "Sí. El código de la mesa no cambia nunca. Usted cambia la carta en ArtOfMenu y en el siguiente escaneo el cliente ya ve el precio nuevo, el plato del día o el postre que ha quitado."
         },
         {
           "q": "¿Una carta QR sirve para informar de los alérgenos?",
@@ -171,12 +171,12 @@
         },
         {
           "q": "¿Puedo empezar a usar ArtOfMenu hoy?",
-          "a": "Sí, ArtOfMenu ya está disponible. Te registras en el panel (app.artofmenu.com), creas tu carta e imprimes el código QR para las mesas. El primer periodo se cobra al empezar la suscripción y puedes cancelar cuando quieras desde el panel."
+          "a": "Sí, ArtOfMenu ya está disponible. Se registra en el panel (app.artofmenu.com), crea su carta e imprime el código QR para las mesas. El primer periodo se cobra al empezar la suscripción y puede cancelar cuando quiera desde el panel."
         }
       ],
       "cta": {
-        "h2": "Tu carta QR, lista hoy",
-        "lead": "Regístrate en el panel, crea tu carta e imprime el código QR de tus mesas."
+        "h2": "Su carta QR, lista hoy",
+        "lead": "Regístrese en el panel, cree su carta e imprima el código QR de sus mesas."
       },
       "related": [
         "restaurant",
@@ -189,11 +189,11 @@
     "pricing": {
       "slug": "precio-menu-qr",
       "title": "Precio de un menú QR: planes desde 9 € | ArtOfMenu",
-      "description": "Cuánto cuesta una carta QR: qué incluye cada plan de ArtOfMenu, por qué se paga por local y cuánto ahorras con el pago anual.",
+      "description": "Cuánto cuesta una carta QR: qué incluye cada plan de ArtOfMenu, cuánto cuesta cada local adicional y cuánto ahorra con el pago anual.",
       "eyebrow": "Precios",
       "h1": "¿Cuánto cuesta un menú QR?",
-      "lead": "Con ArtOfMenu, un menú QR cuesta 9 € al mes por local con el plan Menu, 29 € con Order y 59 € con Smart. Si pagas el año entero, pagas 10 meses y usas 12.",
-      "answer": "El precio de un menú QR depende de lo que haga además de mostrar la carta: pedidos desde la mesa, control de stock o precios que se ajustan cada día suben el coste. ArtOfMenu cobra por local y mes: 9 € el plan Menu, 29 € el plan Order y 59 € el plan Smart. El pago anual equivale a 10 meses por 12.",
+      "lead": "Con ArtOfMenu, un menú QR cuesta 9 € al mes con el plan Menu, 29 € con Order y 59 € con Smart. Ese precio incluye su primer local, y cada local adicional se suma al precio del plan Menu. Si paga el año entero, paga 10 meses y usa 12.",
+      "answer": "El precio de un menú QR depende de lo que haga además de mostrar la carta: pedidos desde la mesa, control de stock o precios que se ajustan cada día suben el coste. ArtOfMenu cobra por negocio y mes: 9 € el plan Menu, 29 € el plan Order y 59 € el plan Smart, con el primer local incluido. Cada local adicional cuesta lo mismo que el plan Menu, 9 € al mes, y funciona con su mismo plan. El pago anual equivale a 10 meses por 12.",
       "sections": [
         {
           "h2": "Qué hace que una carta QR cueste más o menos",
@@ -204,36 +204,36 @@
             "Si el cliente solo consulta o también pide desde la mesa.",
             "Si el camarero recibe los pedidos en su móvil.",
             "Si hay control de stock por receta e informes de ventas.",
-            "Si los precios son fijos o se ajustan cada día dentro de tus límites.",
-            "Cuántos locales tienes, porque el precio es por local."
+            "Si los precios son fijos o se ajustan cada día dentro de sus límites.",
+            "Cuántos locales tiene: su plan incluye el primero y cada local adicional se paga al precio del plan Menu."
           ]
         },
         {
           "h2": "Qué incluye cada plan",
           "body": [
-            "Menu (9 € al mes) es la carta QR completa: fotos, alérgenos, idioma automático, tu propio dominio, subida de carta en PDF, tamaños y menús. Es suficiente si tus camareros toman nota como siempre y solo quieres dejar de reimprimir cartas.",
+            "Menu (9 € al mes) es la carta QR completa: fotos, alérgenos, idioma automático, su propio dominio, subida de carta en PDF, tamaños y menús. Es suficiente si sus camareros toman nota como siempre y solo quiere dejar de reimprimir cartas.",
             "Order (29 € al mes) añade pedidos desde la mesa, la pantalla y los avisos del camarero en su móvil, y las llamadas para pedir camarero, agua o la cuenta. Tiene sentido cuando la sala se llena y los camareros no llegan a todas las mesas.",
             "Smart (59 € al mes) suma los precios inteligentes diarios con calendario de fechas especiales, el orden de la carta en directo con la sugerencia “Va bien con”, el stock por receta y los informes de ventas."
           ]
         },
         {
-          "h2": "Pago anual: cuánto ahorras",
+          "h2": "Pago anual: cuánto ahorra",
           "body": [
-            "Con el pago anual, el año te cuesta lo mismo que 10 meses. En números: Menu pasa de 108 € a 90 € al año, Order de 348 € a 290 € y Smart de 708 € a 590 €, siempre por local.",
-            "Si tienes una terraza de temporada que abre solo en verano, quizá te compense el pago mensual. Si abres todo el año, el anual te ahorra dos meses."
+            "Con el pago anual, el año le cuesta lo mismo que 10 meses. En números: Menu pasa de 108 € a 90 € al año, Order de 348 € a 290 € y Smart de 708 € a 590 €. Cada local adicional cuesta 9 € al mes o 90 € al año: si la suscripción principal es mensual, los locales adicionales son mensuales; si es anual, cada uno puede ser mensual o anual.",
+            "Si tiene una terraza de temporada que abre solo en verano, quizá le compense el pago mensual. Si abre todo el año, el anual le ahorra dos meses."
           ]
         },
         {
-          "h2": "Imprimir cartas o pagar un software: haz tus cuentas",
+          "h2": "Imprimir cartas o pagar un software: haga sus cuentas",
           "body": [
-            "La comparación honesta depende de tu local. Apunta cuántas veces reimprimiste la carta el último año: por una subida de precios, por los platos de temporada, por una errata o porque las cartas se estropean con el uso. Multiplica por lo que te cobra tu imprenta y compáralo con 108 € al año del plan Menu.",
-            "Si tu carta casi no cambia y apenas recibes turistas, una carta impresa puede bastarte. Si cambias precios a menudo, tienes clientes de otros países o quieres probar qué sitio de la carta vende más un plato, la carta QR te da cosas que el papel no puede dar."
+            "La comparación honesta depende de su local. Apunte cuántas veces reimprimió la carta el último año: por una subida de precios, por los platos de temporada, por una errata o porque las cartas se estropean con el uso. Multiplique por lo que le cobra su imprenta y compárelo con 108 € al año del plan Menu.",
+            "Si su carta casi no cambia y apenas recibe turistas, una carta impresa puede bastarle. Si cambia precios a menudo, tiene clientes de otros países o quiere probar qué sitio de la carta vende más un plato, la carta QR le da cosas que el papel no puede dar."
           ]
         },
         {
-          "h2": "Cancelar, cambiar de plan y tus datos",
+          "h2": "Cancelar, cambiar de plan y sus datos",
           "body": [
-            "Cancelas en un solo paso y sigues usando el servicio hasta que termine el periodo que has pagado. Si pasas a un plan más pequeño, tus datos se quedan donde estaban. Y los precios de tu local nunca se comparten con otros negocios."
+            "Cancela en un solo paso y sigue usando el servicio hasta que termine el periodo que ha pagado. Un cambio de plan se aplica a todos sus locales y solo cambia el precio de su suscripción principal. Si pasa a un plan más pequeño, sus datos se quedan donde estaban. Y los precios de su local nunca se comparten con otros negocios."
           ]
         }
       ],
@@ -247,15 +247,15 @@
       "faq": [
         {
           "q": "¿Hay un plan gratuito o un periodo de prueba?",
-          "a": "No. ArtOfMenu no tiene plan gratuito ni periodo de prueba: el primer periodo se cobra al empezar la suscripción. El plan más sencillo, Menu, cuesta 9 € al mes por local, o 90 € al año con el pago anual, e incluye ya la carta QR completa con fotos, alérgenos e idiomas."
+          "a": "No. ArtOfMenu no tiene plan gratuito ni periodo de prueba: el primer periodo se cobra al empezar la suscripción. El plan más sencillo, Menu, cuesta 9 € al mes, o 90 € al año con el pago anual, e incluye ya la carta QR completa con fotos, alérgenos e idiomas."
         },
         {
-          "q": "¿El precio es por local o por cuenta?",
-          "a": "Por local. Si tienes dos cafeterías, cada una tiene su propio plan, y cada local puede tener un plan distinto según lo que necesite: por ejemplo, Menu en la pequeña y Order en la que tiene terraza."
+          "q": "¿El precio es por local o por negocio?",
+          "a": "Por negocio, más el precio del plan Menu por cada local adicional. Su plan incluye el primer local. Cada local adicional es una suscripción propia de 9 € al mes o 90 € al año y tiene todas las funciones de su plan: si la suscripción principal es mensual, los locales adicionales son mensuales; si es anual, cada uno puede ser mensual o anual. Así, dos cafeterías con el plan Order cuestan 29 € + 9 € al mes. Si cierra un local, cancela solo la suscripción de ese local."
         },
         {
           "q": "¿Hay permanencia?",
-          "a": "No hay que esperar a ninguna fecha para irte. Cancelas en un solo paso y sigues usando ArtOfMenu hasta el final del periodo que ya has pagado, sea un mes o un año completo."
+          "a": "No hay que esperar a ninguna fecha para irse. Cancela en un solo paso y sigue usando ArtOfMenu hasta el final del periodo que ya ha pagado, sea un mes o un año completo."
         },
         {
           "q": "¿Qué plan me conviene si solo quiero la carta?",
@@ -263,12 +263,12 @@
         },
         {
           "q": "¿Qué pasa con mis datos si bajo de plan?",
-          "a": "Se mantienen. Al pasar a un plan más pequeño dejas de usar las funciones que solo tiene el plan anterior, pero tu carta, tus platos y tus datos siguen ahí, sin que tengas que volver a subirlos."
+          "a": "Se mantienen. Al pasar a un plan más pequeño deja de usar las funciones que solo tiene el plan anterior, pero su carta, sus platos y sus datos siguen ahí, sin que tenga que volver a subirlos."
         }
       ],
       "cta": {
-        "h2": "Elige plan y empieza hoy",
-        "lead": "Regístrate en el panel, elige el plan que te encaja y publica tu carta."
+        "h2": "Elija plan y empiece hoy",
+        "lead": "Regístrese en el panel, elija el plan que le encaje y publique su carta."
       },
       "related": [
         "qr-menu",
@@ -290,7 +290,7 @@
           "h2": "Una carta larga que se lee bien en el móvil",
           "body": [
             "Una carta de restaurante puede tener cuarenta o cincuenta referencias. En papel, eso son varias páginas. En el móvil, el cliente va por secciones: entrantes, arroces, carnes, pescados, postres, vinos. Toca un plato y ve la foto y la descripción completa, sin que la página se llene de texto.",
-            "Cuando cambias la carta por temporada, quitas los platos de verano y subes los de invierno. El QR de la mesa sigue siendo el mismo."
+            "Cuando cambia la carta por temporada, quita los platos de verano y sube los de invierno. El QR de la mesa sigue siendo el mismo."
           ]
         },
         {
@@ -304,20 +304,20 @@
           "h2": "Mesas con clientes de otros países",
           "body": [
             "Una pareja alemana en la mesa 6 abre la carta y la lee en alemán, porque la carta toma el idioma de su teléfono. No hace falta una carta en inglés para cada mesa ni que el camarero traduzca la diferencia entre secreto y presa.",
-            "Los precios salen en la moneda de tu local, con el formato de impuestos y el redondeo de tu país."
+            "Los precios salen en la moneda de su local, con el formato de impuestos y el redondeo de su país."
           ]
         },
         {
           "h2": "Pedidos desde la mesa en el menú del día",
           "body": [
             "A las dos y media, con la sala llena, cada minuto que una mesa espera para pedir es un minuto que la mesa siguiente espera para sentarse. Con el plan Order, el cliente elige y envía el pedido desde la carta. El camarero lo ve al momento en su móvil y lo pasa a cocina.",
-            "Desde la mesa también se puede llamar al camarero, pedir agua o pedir la cuenta. El camarero sigue en la sala; lo que desaparece es la espera para que te vean levantar la mano."
+            "Desde la mesa también se puede llamar al camarero, pedir agua o pedir la cuenta. El camarero sigue en la sala; lo que desaparece es esperar con la mano levantada a que alguien la vea."
           ]
         },
         {
           "h2": "Saber qué platos funcionan",
           "body": [
-            "En el plan Smart, los informes de ventas muestran qué platos salen y cuáles apenas se piden, y la carta se ordena sola según las ventas, lo que miran los clientes, la hora y el tiempo. Si un plato no arranca, prueba otra foto o un sitio mejor en la carta y compara los pedidos unas semanas después."
+            "En el plan Smart, los informes de ventas muestran qué platos salen y cuáles apenas se piden, y la carta se ordena sola según las ventas, lo que miran los clientes, la hora y el tiempo. Si un plato no arranca, pruebe otra foto o un sitio mejor en la carta y compare los pedidos unas semanas después."
           ]
         }
       ],
@@ -331,7 +331,7 @@
       "faq": [
         {
           "q": "¿Puedo poner el menú del día en la carta QR?",
-          "a": "Sí. Actualizas la carta cada vez que cambias los platos del día y el cliente los ve en el siguiente escaneo. El código de la mesa no cambia, así que no hay que imprimir nada nuevo cada mañana."
+          "a": "Sí. Actualiza la carta cada vez que cambia los platos del día y el cliente los ve en el siguiente escaneo. El código de la mesa no cambia, así que no hay que imprimir nada nuevo cada mañana."
         },
         {
           "q": "¿Cómo se muestran los alérgenos?",
@@ -339,11 +339,11 @@
         },
         {
           "q": "¿Sustituye al TPV del restaurante?",
-          "a": "No. ArtOfMenu recibe los pedidos de las mesas y avisa al camarero, pero no es un TPV ni un datáfono y no cobra. La cuenta se sigue cobrando en tu caja, con tu sistema de siempre."
+          "a": "No. ArtOfMenu recibe los pedidos de las mesas y avisa al camarero, pero no es un TPV ni un datáfono y no cobra. La cuenta se sigue cobrando en su caja, con su sistema de siempre."
         },
         {
           "q": "¿Sirve si tengo varios restaurantes?",
-          "a": "Sí. El precio es por local y cada restaurante tiene su propia carta, su moneda y su configuración de impuestos y redondeo, también si están en países distintos. Cada uno puede tener el plan que le encaje."
+          "a": "Sí. Cada restaurante tiene su propia carta, su moneda y su configuración de impuestos y redondeo, también si están en países distintos. Su plan incluye el primer local; cada restaurante adicional cuesta lo mismo que el plan Menu y tiene todas las funciones de su plan."
         },
         {
           "q": "¿Mis clientes tienen que dar sus datos?",
@@ -351,8 +351,8 @@
         }
       ],
       "cta": {
-        "h2": "La carta de tu restaurante, en cada móvil",
-        "lead": "Regístrate en el panel y ten tu carta lista antes del próximo servicio."
+        "h2": "La carta de su restaurante, en cada móvil",
+        "lead": "Regístrese en el panel y tenga su carta lista antes del próximo servicio."
       },
       "related": [
         "ordering",
@@ -373,15 +373,15 @@
         {
           "h2": "La hora del desayuno sin colas en la barra",
           "body": [
-            "Entre las ocho y las diez, la barra decide cuánto vendes. Si el cliente de la mesa tiene que esperar a que alguien le tome nota, se toma el café y se va sin la tostada. Con el plan Order, pide desde la carta y el pedido llega al móvil del camarero en ese mismo momento.",
+            "Entre las ocho y las diez, la barra decide cuánto vende. Si el cliente de la mesa tiene que esperar a que alguien le tome nota, se toma el café y se va sin la tostada. Con el plan Order, pide desde la carta y el pedido llega al móvil del camarero en ese mismo momento.",
             "Quien prefiere pedir en la barra lo sigue haciendo. Lo que cambia es que las mesas dejan de competir con la cola."
           ]
         },
         {
           "h2": "Bebidas de temporada sin reimprimir",
           "body": [
-            "La horchata en julio, el chocolate a la taza en enero, el café con hielo cuando aprieta el calor. En papel, cada cambio de temporada es una carta nueva. En la carta QR, añades la bebida, le pones foto y la quitas cuando acaba la temporada.",
-            "Lo mismo pasa con un bizcocho que solo haces los fines de semana o con la nueva leche vegetal que acabas de incorporar."
+            "La horchata en julio, el chocolate a la taza en enero, el café con hielo cuando aprieta el calor. En papel, cada cambio de temporada es una carta nueva. En la carta QR, añade la bebida, le pone foto y la quita cuando acaba la temporada.",
+            "Lo mismo pasa con un bizcocho que solo hace los fines de semana o con la nueva leche vegetal que acaba de incorporar."
           ]
         },
         {
@@ -393,14 +393,14 @@
         {
           "h2": "Un dulce con el café",
           "body": [
-            "Con el plan Smart, cuando el cliente añade un capuchino, la carta le muestra el producto que más se pide con el capuchino en tu cafetería. Puede ser el croissant o puede ser la tarta de queso. Lo decide lo que se pide en tu local.",
+            "Con el plan Smart, cuando el cliente añade un capuchino, la carta le muestra el producto que más se pide con el capuchino en su cafetería. Puede ser el croissant o puede ser la tarta de queso. Lo decide lo que se pide en su local.",
             "Es la pregunta que haría un buen camarero, “¿te pongo algo para acompañar?”, en el momento justo y sin insistir."
           ]
         },
         {
           "h2": "Un QR en la barra y otro en cada mesa",
           "body": [
-            "Si tienes clientes que piden para llevar, pon un código junto a la caja para que miren la carta mientras esperan. Es la misma carta que ven las mesas, así que un cambio de precio aparece en todas partes. Con el plan Order, además, las mesas piden sin pasar por la cola."
+            "Si tiene clientes que piden para llevar, ponga un código junto a la caja para que miren la carta mientras esperan. Es la misma carta que ven las mesas, así que un cambio de precio aparece en todas partes. Con el plan Order, además, las mesas piden sin pasar por la cola."
           ]
         }
       ],
@@ -414,24 +414,24 @@
       "faq": [
         {
           "q": "¿Sirve para una cafetería pequeña con barra y pocas mesas?",
-          "a": "Sí. El plan Menu, a 9 € al mes, cubre la carta QR con fotos, alérgenos e idiomas. Si no necesitas pedidos desde la mesa, no tienes por qué pagarlos."
+          "a": "Sí. El plan Menu, a 9 € al mes, cubre la carta QR con fotos, alérgenos e idiomas. Si no necesita pedidos desde la mesa, no tiene por qué pagarlos."
         },
         {
           "q": "¿Cambian los precios cuando hace frío?",
-          "a": "No. Durante el día el tiempo solo cambia el orden de la carta. Con el plan Smart, los precios del día siguiente se fijan por la noche, dentro del mínimo y el máximo que tú decides."
+          "a": "No. Durante el día el tiempo solo cambia el orden de la carta. Con el plan Smart, los precios del día siguiente se fijan por la noche, dentro del mínimo y el máximo que usted decide."
         },
         {
           "q": "¿Qué pasa cuando se me acaba la leche de avena?",
-          "a": "Con el stock por receta del plan Smart, cuando un ingrediente se agota, todos los productos que lo llevan aparecen como agotados por sí solos. El cliente no pide algo que no puedes servir."
+          "a": "Con el stock por receta del plan Smart, cuando un ingrediente se agota, todos los productos que lo llevan aparecen como agotados por sí solos. El cliente no pide algo que usted no puede servir."
         },
         {
           "q": "¿Vale también para una pastelería?",
-          "a": "Sí. ArtOfMenu está pensado para cafeterías, restaurantes, bares y pastelerías. Puedes mostrar tartas y bollería con foto y alérgenos en las mesas y junto al mostrador, con el mismo código QR."
+          "a": "Sí. ArtOfMenu está pensado para cafeterías, restaurantes, bares y pastelerías. Puede mostrar tartas y bollería con foto y alérgenos en las mesas y junto al mostrador, con el mismo código QR."
         }
       ],
       "cta": {
         "h2": "Una carta que sabe qué tiempo hace",
-        "lead": "Regístrate en el panel y añade hoy las bebidas de esta temporada."
+        "lead": "Regístrese en el panel y añada hoy las bebidas de esta temporada."
       },
       "related": [
         "cafe-sales",
@@ -453,7 +453,7 @@
           "h2": "Tapas y raciones con foto",
           "body": [
             "En un bar de tapas, la pizarra cambia cada día y no todo el mundo sabe qué es un zarangollo o una gilda. En la carta QR, cada tapa lleva su foto, su descripción y sus alérgenos. El cliente de fuera la lee en su idioma y el de siempre ve de un vistazo qué hay hoy.",
-            "Cuando cambias la tapa del día, la cambias en la carta. El QR de la barra y de las mesas sigue igual."
+            "Cuando cambia la tapa del día, la cambia en la carta. El QR de la barra y de las mesas sigue igual."
           ]
         },
         {
@@ -472,7 +472,7 @@
         {
           "h2": "Cuando se acaba una ginebra",
           "body": [
-            "Con el stock por receta del plan Smart, cuando una botella se termina, todas las copas que la llevan aparecen como agotadas en la carta. Nadie pide un gin tonic que no puedes servir y el camarero no tiene que volver a la mesa a decir que no queda.",
+            "Con el stock por receta del plan Smart, cuando una botella se termina, todas las copas que la llevan aparecen como agotadas en la carta. Nadie pide un gin tonic que usted no puede servir y el camarero no tiene que volver a la mesa a decir que no queda.",
             "Además, los productos que están a punto de acabarse bajan en la carta para que no sean lo primero que se ve."
           ]
         },
@@ -497,11 +497,11 @@
         },
         {
           "q": "¿Se puede cobrar con ArtOfMenu?",
-          "a": "No. ArtOfMenu no es un TPV ni un datáfono. El cliente puede pedir la cuenta desde la carta y el aviso llega al camarero, pero el cobro sigue haciéndose en tu caja, como hasta ahora."
+          "a": "No. ArtOfMenu no es un TPV ni un datáfono. El cliente puede pedir la cuenta desde la carta y el aviso llega al camarero, pero el cobro sigue haciéndose en su caja, como hasta ahora."
         },
         {
           "q": "¿Suben los precios de las copas por la noche?",
-          "a": "No. Con el plan Smart, los precios cambian como mucho una vez al día, antes de abrir, y siempre dentro del mínimo y el máximo que tú pones. Durante la noche el precio no se mueve."
+          "a": "No. Con el plan Smart, los precios cambian como mucho una vez al día, antes de abrir, y siempre dentro del mínimo y el máximo que usted pone. Durante la noche el precio no se mueve."
         },
         {
           "q": "¿Funciona en la terraza?",
@@ -509,12 +509,12 @@
         },
         {
           "q": "¿Qué plan necesito para que los clientes pidan desde la mesa?",
-          "a": "El plan Order, a 29 € al mes por local, incluye los pedidos desde la mesa y los avisos al camarero. El stock por receta y los informes de ventas están en el plan Smart, a 59 € al mes."
+          "a": "El plan Order, a 29 € al mes, incluye los pedidos desde la mesa y los avisos al camarero. El stock por receta y los informes de ventas están en el plan Smart, a 59 € al mes."
         }
       ],
       "cta": {
         "h2": "Que la próxima ronda llegue antes",
-        "lead": "Regístrate en el panel y ten la carta en tus mesas esta misma noche."
+        "lead": "Regístrese en el panel y tenga la carta en sus mesas esta misma noche."
       },
       "related": [
         "bar-sales",
@@ -525,11 +525,11 @@
     },
     "design": {
       "slug": "diseno-carta-qr",
-      "title": "Diseño de carta QR elegante y con tu marca | ArtOfMenu",
-      "description": "Cómo se ve una carta QR bien hecha: fotos, tipografía, orden y tu propio dominio. Y lo que ArtOfMenu no ofrece: plantillas ni servicio de diseño.",
+      "title": "Diseño de carta QR elegante y con su marca | ArtOfMenu",
+      "description": "Cómo se ve una carta QR bien hecha: fotos, tipografía, orden y su propio dominio. Y lo que ArtOfMenu no ofrece: plantillas ni servicio de diseño.",
       "eyebrow": "Diseño",
-      "h1": "Diseño de carta QR: limpia, elegante y con tu marca",
-      "lead": "Una carta QR bonita se reconoce por tres cosas: buenas fotos, letra fácil de leer y un orden que lleva al cliente hasta el plato sin perderse. En ArtOfMenu el diseño es un formato limpio y único, al que tú pones tus fotos y tu marca.",
+      "h1": "Diseño de carta QR: limpia, elegante y con su marca",
+      "lead": "Una carta QR bonita se reconoce por tres cosas: buenas fotos, letra fácil de leer y un orden que lleva al cliente hasta el plato sin perderse. En ArtOfMenu el diseño es un formato limpio y único, al que usted pone sus fotos y su marca.",
       "answer": "El diseño de una carta QR es la forma en que se presentan los platos en el móvil: fotos, tipografía, espacios y orden de las secciones. ArtOfMenu usa un único diseño limpio, pensado para leerse bien en cualquier teléfono, que se completa con las fotos y la marca de cada local. No ofrece plantillas, temas ni servicio de diseño.",
       "sections": [
         {
@@ -540,36 +540,36 @@
           ]
         },
         {
-          "h2": "Tus fotos hacen la mitad del trabajo",
+          "h2": "Sus fotos hacen la mitad del trabajo",
           "body": [
             "La foto es lo primero que mira el cliente. No hace falta un fotógrafo profesional, pero sí cierta constancia."
           ],
           "bullets": [
-            "Usa luz natural, de lado, cerca de una ventana.",
-            "Haz todas las fotos desde el mismo ángulo y con el mismo tipo de fondo.",
-            "Fotografía el plato como lo sirves, con su vajilla y su ración real.",
+            "Use luz natural, de lado, cerca de una ventana.",
+            "Haga todas las fotos desde el mismo ángulo y con el mismo tipo de fondo.",
+            "Fotografíe el plato como lo sirve, con su vajilla y su ración real.",
             "Mejor una foto buena que tres regulares del mismo plato.",
-            "Repite la foto cuando cambies la presentación."
+            "Repita la foto cuando cambie la presentación."
           ]
         },
         {
-          "h2": "Tu marca y tu propio dominio",
+          "h2": "Su marca y su propio dominio",
           "body": [
-            "La carta se abre en el dominio de tu local, así que el cliente ve tu nombre en la dirección y no el de una plataforma. Junto con tus fotos y tu marca, eso hace que la carta se sienta tuya.",
-            "Si ya tienes una carta en PDF con un diseño que te gusta, puedes subirla y publicarla el mismo día."
+            "La carta se abre en el dominio de su local, así que el cliente ve su nombre en la dirección y no el de una plataforma. Junto con sus fotos y su marca, eso hace que la carta se sienta suya.",
+            "Si ya tiene una carta en PDF con un diseño que le gusta, puede subirla y publicarla el mismo día."
           ]
         },
         {
           "h2": "Por qué el diseño influye en lo que se pide",
           "body": [
-            "Un cliente decide entre lo que ve con claridad. Si un plato está escondido al final de una lista larga o no tiene foto, pasa desapercibido aunque sea de los platos que más te gustan. Si la descripción explica qué lleva y cómo se hace, el cliente se anima a probar algo que no conoce.",
-            "Compruébalo con tus propios pedidos: cambia la foto o la posición de un plato y compara cuánto se pide durante unas semanas. En el plan Smart, los informes de ventas te dan esas cifras plato a plato. Si un plato sigue sin salir con buena foto y buen sitio, el problema suele ser el precio o la descripción."
+            "Un cliente decide entre lo que ve con claridad. Si un plato está escondido al final de una lista larga o no tiene foto, pasa desapercibido aunque sea de los platos que más le gustan. Si la descripción explica qué lleva y cómo se hace, el cliente se anima a probar algo que no conoce.",
+            "Compruébelo con sus propios pedidos: cambie la foto o la posición de un plato y compare cuánto se pide durante unas semanas. En el plan Smart, los informes de ventas le dan esas cifras plato a plato. Si un plato sigue sin salir con buena foto y buen sitio, el problema suele ser el precio o la descripción."
           ]
         },
         {
-          "h2": "Lo que no vas a encontrar",
+          "h2": "Lo que no va a encontrar",
           "body": [
-            "En ArtOfMenu no hay plantillas ni temas para elegir, ni servicio de diseño, ni opción de subir tu propio HTML o CSS. Lo hemos decidido así a propósito: un solo diseño cuidado, igual de legible en todos los locales, en el que lo que cambia es tu comida, tus fotos y tu nombre."
+            "En ArtOfMenu no hay plantillas ni temas para elegir, ni servicio de diseño, ni opción de subir su propio HTML o CSS. Lo hemos decidido así a propósito: un solo diseño cuidado, igual de legible en todos los locales, en el que lo que cambia es su comida, sus fotos y su nombre."
           ]
         }
       ],
@@ -586,24 +586,24 @@
         },
         {
           "q": "¿Me diseñáis la carta?",
-          "a": "No ofrecemos servicio de diseño. Tú subes tus platos con sus fotos y la carta se presenta con el diseño limpio de ArtOfMenu, pensado para leerse bien en cualquier móvil. Si prefieres empezar con el PDF de tu carta actual, el QR abre ese PDF tal cual."
+          "a": "No ofrecemos servicio de diseño. Usted sube sus platos con sus fotos y la carta se presenta con el diseño limpio de ArtOfMenu, pensado para leerse bien en cualquier móvil. Si prefiere empezar con el PDF de su carta actual, el QR abre ese PDF tal cual."
         },
         {
           "q": "¿Puedo usar mi propio HTML o CSS?",
-          "a": "No. El diseño es el mismo para todos los locales para que la carta se lea bien en cualquier móvil, con poca luz o a pleno sol, y en cualquier idioma. Lo que personalizas son las fotos, los textos y la marca."
+          "a": "No. El diseño es el mismo para todos los locales para que la carta se lea bien en cualquier móvil, con poca luz o a pleno sol, y en cualquier idioma. Lo que usted personaliza son las fotos, los textos y la marca."
         },
         {
           "q": "¿La carta aparece con el nombre de mi local en la dirección?",
-          "a": "Sí. La carta se abre en el dominio propio de tu local, también en el plan Menu, así que el cliente ve tu nombre en la barra de direcciones del móvil y no el de una plataforma."
+          "a": "Sí. La carta se abre en el dominio propio de su local, también en el plan Menu, así que el cliente ve su nombre en la barra de direcciones del móvil y no el de una plataforma."
         },
         {
           "q": "¿Qué hago para que las fotos se vean bien?",
-          "a": "Luz natural de lado, el mismo ángulo y el mismo fondo en todos los platos, y la ración real como la sirves. La coherencia entre fotos pesa más que una cámara cara."
+          "a": "Luz natural de lado, el mismo ángulo y el mismo fondo en todos los platos, y la ración real como la sirve. La coherencia entre fotos pesa más que una cámara cara."
         }
       ],
       "cta": {
-        "h2": "Tus platos, bien presentados",
-        "lead": "Regístrate en el panel y empieza a subir tus fotos y tu carta."
+        "h2": "Sus platos, bien presentados",
+        "lead": "Regístrese en el panel y empiece a subir sus fotos y su carta."
       },
       "related": [
         "qr-menu",
@@ -615,17 +615,17 @@
     "smart": {
       "slug": "menu-qr-inteligente",
       "title": "Menú QR inteligente | ArtOfMenu",
-      "description": "Qué hace un menú QR inteligente: orden según el tiempo, la sugerencia “Va bien con” y precios diarios dentro de tus límites. Explicado sin humo.",
+      "description": "Qué hace un menú QR inteligente: orden según el tiempo, la sugerencia “Va bien con” y precios diarios dentro de sus límites. Explicado sin humo.",
       "eyebrow": "Smart",
       "h1": "Menú QR inteligente: qué significa en la práctica",
-      "lead": "Un menú QR inteligente cambia lo que enseña según el día: el orden con el tiempo, la sugerencia según lo que pide cada cliente y, si tú quieres, el precio de mañana dentro de los límites que pones. En ArtOfMenu son tres funciones concretas.",
+      "lead": "Un menú QR inteligente cambia lo que enseña según el día: el orden con el tiempo, la sugerencia según lo que pide cada cliente y, si usted quiere, el precio de mañana dentro de los límites que pone. En ArtOfMenu son tres funciones concretas.",
       "answer": "Un menú QR inteligente es una carta digital que se adapta al contexto del local. En el plan Smart de ArtOfMenu eso significa tres cosas: reordena la carta según el tiempo, sugiere el producto que más se pide con cada plato en ese local y fija cada noche los precios del día siguiente dentro del mínimo y el máximo que decide el dueño.",
       "sections": [
         {
           "h2": "Qué significa “inteligente” en una carta",
           "body": [
             "La palabra se usa mucho y suele decir poco. En ArtOfMenu, inteligente quiere decir que la carta toma algunas decisiones pequeñas que antes no tomaba nadie, porque nadie tenía tiempo de reordenar la carta cada vez que empezaba a llover.",
-            "Tú decides los límites. La carta trabaja dentro de ellos."
+            "Usted decide los límites. La carta trabaja dentro de ellos."
           ]
         },
         {
@@ -637,20 +637,20 @@
         {
           "h2": "“Va bien con”: la sugerencia de un buen camarero",
           "body": [
-            "Cuando un cliente añade un plato, la carta le muestra el producto que más se pide junto a ese plato en tu local. En un restaurante puede ser el vino que suele acompañar al arroz. En una cafetería, la tostada que se pide con el café con leche.",
-            "La sugerencia sale de lo que pasa en ese local concreto. Si tienes dos locales, cada uno tiene sus propias combinaciones."
+            "Cuando un cliente añade un plato, la carta le muestra el producto que más se pide junto a ese plato en su local. En un restaurante puede ser el vino que suele acompañar al arroz. En una cafetería, la tostada que se pide con el café con leche.",
+            "La sugerencia sale de lo que pasa en ese local concreto. Si tiene dos locales, cada uno tiene sus propias combinaciones."
           ]
         },
         {
-          "h2": "Precios del día, dentro de tus límites",
+          "h2": "Precios del día, dentro de sus límites",
           "body": [
-            "Cada noche, ArtOfMenu mira la ubicación del local, la previsión del tiempo, los festivos y fechas especiales y la demanda esperada de cada producto. También aprende de coeficientes de comportamiento anonimizados de negocios parecidos, nunca de sus precios. Con eso fija los precios de mañana, siempre entre el mínimo y el máximo que has puesto tú para cada producto.",
-            "Eliges cómo funciona: apruebas cada precio, lo dejas en automático o lo apagas y trabajas con tus precios base. Si un precio no se aprueba, se usa el precio base."
+            "Cada noche, ArtOfMenu mira la ubicación del local, la previsión del tiempo, los festivos y fechas especiales y la demanda esperada de cada producto. También aprende de coeficientes de comportamiento anonimizados de negocios parecidos, nunca de sus precios. Con eso fija los precios de mañana, siempre entre el mínimo y el máximo que ha puesto usted para cada producto.",
+            "Usted elige cómo funciona: aprueba cada precio, lo deja en automático o lo apaga y trabaja con sus precios base. Si un precio no se aprueba, se usa el precio base."
           ],
           "bullets": [
             "Los precios cambian como mucho una vez al día, antes de abrir.",
             "Nunca cambian durante el servicio.",
-            "Tus precios no se comparten con ningún otro negocio."
+            "Sus precios no se comparten con ningún otro negocio."
           ]
         },
         {
@@ -674,7 +674,7 @@
         },
         {
           "q": "¿Puedo aprobar cada precio antes de que se aplique?",
-          "a": "Sí. Hay tres modos: aprobar cada precio uno a uno, dejarlo en automático o apagarlo y trabajar con tus precios base. Si un precio propuesto no se aprueba, ese día se usa el precio base del producto."
+          "a": "Sí. Hay tres modos: aprobar cada precio uno a uno, dejarlo en automático o apagarlo y trabajar con sus precios base. Si un precio propuesto no se aprueba, ese día se usa el precio base del producto."
         },
         {
           "q": "¿De dónde salen los datos para fijar los precios?",
@@ -686,12 +686,12 @@
         },
         {
           "q": "¿Qué plan incluye todo esto?",
-          "a": "Los precios inteligentes diarios, el orden de la carta según el tiempo, la sugerencia “Va bien con”, el stock por receta y los informes de ventas están en el plan Smart, a 59 € al mes por local, o 590 € al año con el pago anual."
+          "a": "Los precios inteligentes diarios, el orden de la carta según el tiempo, la sugerencia “Va bien con”, el stock por receta y los informes de ventas están en el plan Smart, a 59 € al mes, o 590 € al año con el pago anual."
         }
       ],
       "cta": {
-        "h2": "Una carta que piensa un poco por ti",
-        "lead": "Regístrate en el panel y elige el plan Smart."
+        "h2": "Una carta que piensa un poco por usted",
+        "lead": "Regístrese en el panel y elija el plan Smart."
       },
       "related": [
         "pricing",
@@ -706,13 +706,13 @@
       "description": "Cómo funciona un sistema de pedidos desde la mesa: el cliente pide en la carta QR, el camarero lo ve en su móvil. Qué incluye y qué no sustituye.",
       "eyebrow": "Pedidos",
       "h1": "Sistema de pedidos desde la mesa",
-      "lead": "Con un sistema de pedidos desde la mesa, el cliente elige en la carta QR, envía el pedido y el camarero lo recibe al instante en su móvil. En ArtOfMenu viene en el plan Order, a 29 € al mes por local.",
+      "lead": "Con un sistema de pedidos desde la mesa, el cliente elige en la carta QR, envía el pedido y el camarero lo recibe al instante en su móvil. En ArtOfMenu viene en el plan Order, a 29 € al mes.",
       "answer": "Un sistema de pedidos desde la mesa permite al cliente pedir desde la carta digital que abre con el QR de su mesa, sin esperar a que le tomen nota. En ArtOfMenu el pedido llega al momento a la pantalla del camarero en su móvil, con aviso, y el cliente también puede llamarle, pedir agua o pedir la cuenta. No sustituye al TPV ni cobra.",
       "sections": [
         {
           "h2": "Quién gana con los pedidos desde la mesa",
           "body": [
-            "El cliente, porque pide cuando está listo y no cuando el camarero puede. El camarero, porque deja de ir a las mesas a apuntar y va a servir. Y tú, porque en las horas punta una mesa que pide antes también termina antes.",
+            "El cliente, porque pide cuando está listo y no cuando el camarero puede. El camarero, porque deja de ir a las mesas a apuntar y va a servir. Y usted, porque en las horas punta una mesa que pide antes también termina antes.",
             "Funciona especialmente bien en terrazas grandes, en bares con mucha rotación y en restaurantes con menú del día, donde la espera para pedir es lo que más se nota."
           ]
         },
@@ -732,13 +732,13 @@
         {
           "h2": "Lo que no sustituye",
           "body": [
-            "ArtOfMenu no es un TPV ni un datáfono. Recibe pedidos y avisos, pero el cobro, la factura y la caja siguen en tu sistema de siempre. Tampoco sustituye a tu equipo: los camareros siguen sirviendo, recomendando y atendiendo a quien prefiere pedir de palabra, que siempre habrá."
+            "ArtOfMenu no es un TPV ni un datáfono. Recibe pedidos y avisos, pero el cobro, la factura y la caja siguen en su sistema de siempre. Tampoco sustituye a su equipo: los camareros siguen sirviendo, recomendando y atendiendo a quien prefiere pedir de palabra, que siempre habrá."
           ]
         },
         {
           "h2": "Stock e informes en el plan Smart",
           "body": [
-            "El stock y los informes de ventas forman parte del plan Smart. El stock va por receta: si se acaba un ingrediente, los platos que lo llevan se marcan como agotados en la carta y nadie los puede pedir, y los informes te enseñan qué se ha vendido."
+            "El stock y los informes de ventas forman parte del plan Smart. El stock va por receta: si se acaba un ingrediente, los platos que lo llevan se marcan como agotados en la carta y nadie los puede pedir, y los informes le enseñan qué se ha vendido."
           ]
         }
       ],
@@ -747,7 +747,7 @@
         "items": [
           {
             "t": "El cliente escanea el QR",
-            "d": "La carta de tu local se abre en su móvil, en su idioma."
+            "d": "La carta de su local se abre en el móvil del cliente, en su idioma."
           },
           {
             "t": "Elige y envía",
@@ -759,7 +759,7 @@
           },
           {
             "t": "Se sirve y se cobra como siempre",
-            "d": "El camarero lleva el pedido a la mesa y la cuenta se cobra en tu caja."
+            "d": "El camarero lleva el pedido a la mesa y la cuenta se cobra en su caja."
           }
         ]
       },
@@ -772,11 +772,11 @@
       "faq": [
         {
           "q": "¿Necesito cambiar mi TPV?",
-          "a": "No. ArtOfMenu no es un TPV y funciona al margen del tuyo. Recibe los pedidos de las mesas y avisa a los camareros en su móvil; el cobro, la factura y la caja siguen como siempre."
+          "a": "No. ArtOfMenu no es un TPV y funciona al margen del suyo. Recibe los pedidos de las mesas y avisa a los camareros en su móvil; el cobro, la factura y la caja siguen como siempre."
         },
         {
           "q": "¿El cliente paga desde el móvil?",
-          "a": "No. Desde la carta puede pedir la cuenta, y el aviso llega al camarero con el número de mesa. El pago se hace como siempre en tu local, con tu caja o tu datáfono."
+          "a": "No. Desde la carta puede pedir la cuenta, y el aviso llega al camarero con el número de mesa. El pago se hace como siempre en su local, con su caja o su datáfono."
         },
         {
           "q": "¿Qué necesita el camarero para recibir los pedidos?",
@@ -784,16 +784,16 @@
         },
         {
           "q": "¿Qué plan incluye los pedidos desde la mesa?",
-          "a": "El plan Order, a 29 € al mes por local, o 290 € al año. El plan Smart, a 59 €, los incluye también junto a los precios inteligentes y el stock por receta."
+          "a": "El plan Order, a 29 € al mes, o 290 € al año. El plan Smart, a 59 €, los incluye también junto a los precios inteligentes y el stock por receta."
         },
         {
           "q": "¿Y si el cliente prefiere pedir al camarero?",
-          "a": "Lo hace como siempre. Pedir desde la mesa es una opción más para quien la quiera; los clientes que prefieren hablar con alguien, preguntar o pedir una recomendación siguen teniendo a tu equipo."
+          "a": "Lo hace como siempre. Pedir desde la mesa es una opción más para quien la quiera; los clientes que prefieren hablar con alguien, preguntar o pedir una recomendación siguen teniendo a su equipo."
         }
       ],
       "cta": {
         "h2": "Menos esperas para pedir",
-        "lead": "Regístrate en el panel y añade hoy tus mesas."
+        "lead": "Regístrese en el panel y añada hoy sus mesas."
       },
       "related": [
         "restaurant",
@@ -805,7 +805,7 @@
     "multilingual": {
       "slug": "carta-multilingue",
       "title": "Carta multilingüe para turistas | ArtOfMenu",
-      "description": "Una carta QR que se abre en el idioma del móvil de cada turista, con fotos, alérgenos y precios en tu moneda. Para la costa, las islas y el centro.",
+      "description": "Una carta QR que se abre en el idioma del móvil de cada turista, con fotos, alérgenos y precios en su moneda. Para la costa, las islas y el centro.",
       "eyebrow": "Idiomas",
       "h1": "Carta multilingüe para clientes de cualquier país",
       "lead": "Una carta multilingüe con QR se abre directamente en el idioma del móvil de cada cliente, sin que tenga que buscar una bandera ni pedir la carta en inglés. Así funciona ArtOfMenu.",
@@ -815,7 +815,7 @@
           "h2": "El idioma lo elige el móvil del cliente",
           "body": [
             "Una familia sueca se sienta en una terraza de Málaga, escanea el código y la carta aparece en sueco. Nadie ha tenido que elegir un idioma ni preguntar si hay carta en inglés. La mesa de al lado, con un grupo de Valencia, la ve en español.",
-            "Para tu equipo, eso significa menos tiempo explicando platos y más tiempo sirviéndolos."
+            "Para su equipo, eso significa menos tiempo explicando platos y más tiempo sirviéndolos."
           ]
         },
         {
@@ -828,14 +828,14 @@
         {
           "h2": "Precios en la moneda del local",
           "body": [
-            "El turista ve los precios en euros si tu local está en España, con el formato y el redondeo habituales aquí. ArtOfMenu configura moneda, forma de mostrar los impuestos y redondeo para cada uno de los 216 países para los que está preparado, así que un local en Cancún o en Lisboa sigue sus propias reglas."
+            "El turista ve los precios en euros si su local está en España, con el formato y el redondeo habituales aquí. ArtOfMenu configura moneda, forma de mostrar los impuestos y redondeo para cada uno de los 216 países para los que está preparado, así que un local en Cancún o en Lisboa sigue sus propias reglas."
           ]
         },
         {
           "h2": "Dónde más se nota",
           "body": [
             "En la costa en verano, en las islas casi todo el año, en los centros históricos de las ciudades con muchas visitas y en los alrededores de estaciones y aeropuertos. También en barrios con clientela internacional que vive aquí y prefiere leer la carta en su idioma.",
-            "Si tu sala tiene a menudo tres o cuatro idiomas distintos a la vez, una carta impresa en cada idioma deja de ser práctica muy pronto."
+            "Si su sala tiene a menudo tres o cuatro idiomas distintos a la vez, una carta impresa en cada idioma deja de ser práctica muy pronto."
           ]
         },
         {
@@ -844,11 +844,11 @@
             "Una carta clara en español funciona mejor en cualquier idioma. Unos consejos que sirven con o sin ArtOfMenu."
           ],
           "bullets": [
-            "Mantén el nombre del plato y añade una descripción sencilla de qué lleva.",
-            "Evita juegos de palabras y nombres que solo se entienden en tu barrio.",
-            "Indica cómo se cocina: a la plancha, frito, al horno, crudo.",
-            "Añade una foto a los platos que un visitante no conoce.",
-            "Revisa los alérgenos cada vez que cambies una receta."
+            "Mantenga el nombre del plato y añade una descripción sencilla de qué lleva.",
+            "Evite juegos de palabras y nombres que solo se entienden en su barrio.",
+            "Indique cómo se cocina: a la plancha, frito, al horno, crudo.",
+            "Añada una foto a los platos que un visitante no conoce.",
+            "Revise los alérgenos cada vez que cambie una receta."
           ]
         }
       ],
@@ -869,7 +869,7 @@
         },
         {
           "q": "¿Un turista británico ve los precios en libras?",
-          "a": "No. Los precios se muestran en la moneda de tu local, en euros si estás en España, con el formato de impuestos y el redondeo de tu país. Es el mismo precio que pagará en caja."
+          "a": "No. Los precios se muestran en la moneda de su local, en euros si está en España, con el formato de impuestos y el redondeo de su país. Es el mismo precio que pagará en caja."
         },
         {
           "q": "¿Sirve para restaurantes en Latinoamérica?",
@@ -877,12 +877,12 @@
         },
         {
           "q": "¿Necesito tener varias cartas en PDF, una por idioma?",
-          "a": "No. Puedes empezar subiendo el PDF que ya tienes, uno por idioma, y el QR lo abre el mismo día. Si montas la carta en vivo en el panel, se abre sola en el idioma del teléfono de cada cliente, sin que tengas que preparar un archivo distinto por idioma."
+          "a": "No. Puede empezar subiendo el PDF que ya tiene, uno por idioma, y el QR lo abre el mismo día. Si monta la carta en vivo en el panel, se abre sola en el idioma del teléfono de cada cliente, sin que tenga que preparar un archivo distinto por idioma."
         }
       ],
       "cta": {
-        "h2": "Tu carta, en el idioma de cada mesa",
-        "lead": "Regístrate en el panel y ten tu carta lista para la próxima temporada."
+        "h2": "Su carta, en el idioma de cada mesa",
+        "lead": "Regístrese en el panel y tenga su carta lista para la próxima temporada."
       },
       "related": [
         "restaurant",
@@ -894,81 +894,81 @@
     "restaurant-sales": {
       "slug": "aumentar-ventas-restaurante",
       "title": "Cómo aumentar las ventas de un restaurante | ArtOfMenu",
-      "description": "Guía práctica para que tu restaurante gane más: carta, precios, ticket medio, rotación de mesas, merma y equipo. Ideas que funcionan con o sin software.",
+      "description": "Guía práctica para que su restaurante gane más: carta, precios, ticket medio, rotación de mesas, merma y equipo. Ideas que funcionan con o sin software.",
       "eyebrow": "Guía",
       "h1": "Cómo aumentar las ventas de un restaurante",
-      "lead": "Para aumentar las ventas de un restaurante tienes tres palancas: más comensales, más gasto por comensal y más servicios por mesa en las horas punta. Y, para que esas ventas se conviertan en beneficio, menos merma. Esta guía repasa cada una con medidas concretas.",
+      "lead": "Para aumentar las ventas de un restaurante tiene tres palancas: más comensales, más gasto por comensal y más servicios por mesa en las horas punta. Y, para que esas ventas se conviertan en beneficio, menos merma. Esta guía repasa cada una con medidas concretas.",
       "answer": "Las ventas de un restaurante crecen cuando sube el número de comensales, el ticket medio o la rotación de mesas, y el beneficio crece cuando además baja la merma. Las medidas que más influyen son una carta corta y bien ordenada, precios revisados por margen, sugerencias en el momento adecuado y un servicio rápido. Herramientas como ArtOfMenu ayudan con pedidos desde la mesa, sugerencias e informes de ventas.",
       "sections": [
         {
-          "h2": "Antes de cambiar nada: de dónde salen tus ventas",
+          "h2": "Antes de cambiar nada: de dónde salen sus ventas",
           "body": [
-            "Las ventas de un mes son el número de comensales multiplicado por lo que gasta cada uno. Si quieres vender más, solo puedes atender a más gente o conseguir que cada persona gaste un poco más. Todo lo demás son formas de mover esas dos cifras.",
-            "Antes de tocar la carta, saca tres números de tu caja del último mes: comensales por servicio, ticket medio (ventas entre comensales) y los diez platos más vendidos. Apúntalos. Sin un punto de partida, no sabrás si lo que cambias funciona.",
-            "Separa comidas y cenas, y días laborables y fines de semana. Un restaurante que llena los sábados y está a medias los martes tiene un problema distinto al de uno que se llena todos los días pero con un ticket bajo."
+            "Las ventas de un mes son el número de comensales multiplicado por lo que gasta cada uno. Si quiere vender más, solo puede atender a más gente o conseguir que cada persona gaste un poco más. Todo lo demás son formas de mover esas dos cifras.",
+            "Antes de tocar la carta, saque tres números de su caja del último mes: comensales por servicio, ticket medio (ventas entre comensales) y los diez platos más vendidos. Apúntelos. Sin un punto de partida, no sabrá si lo que cambia funciona.",
+            "Separe comidas y cenas, y días laborables y fines de semana. Un restaurante que llena los sábados y está a medias los martes tiene un problema distinto al de uno que se llena todos los días pero con un ticket bajo."
           ]
         },
         {
-          "h2": "Una carta corta, ordenada para lo que te conviene",
+          "h2": "Una carta corta, ordenada para lo que le conviene",
           "body": [
             "Una carta con muchos platos obliga a tener muchos ingredientes, alarga la decisión del cliente y complica la cocina en las horas punta. Si un plato apenas se vende, ocupa espacio en la carta y en la cámara sin aportar nada.",
-            "Dentro de cada sección, coloca primero los platos que más margen te dejan y que mejor salen de cocina. Dales una buena descripción y, si puedes, una foto. Los platos de poco margen pueden seguir en la carta, pero no necesitan estar arriba.",
-            "Revisa la carta al menos dos veces al año, con el cambio de temporada. Es el momento natural para quitar lo que no funciona sin que los clientes lo echen de menos."
+            "Dentro de cada sección, coloque primero los platos que más margen le dejan y que mejor salen de cocina. Deles una buena descripción y, si puede, una foto. Los platos de poco margen pueden seguir en la carta, pero no necesitan estar arriba.",
+            "Revise la carta al menos dos veces al año, con el cambio de temporada. Es el momento natural para quitar lo que no funciona sin que los clientes lo echen de menos."
           ]
         },
         {
-          "h2": "Precios: mira el margen, no solo el coste",
+          "h2": "Precios: mire el margen, no solo el coste",
           "body": [
             "Muchos restaurantes ponen precio multiplicando el coste de la materia prima por una cifra fija. Es un punto de partida, pero deja fuera lo importante: cuánto dinero deja cada plato en caja. Un plato con un coste del 35 % que se vende a 24 € puede dejar más euros que uno con un coste del 25 % que se vende a 12 €.",
-            "Calcula el margen de contribución de cada plato (precio sin IVA menos coste de ingredientes) y fíjate en los que más venden. Si un plato muy pedido deja poco margen, a menudo basta con ajustar la ración, cambiar la guarnición o subir el precio poco a poco.",
-            "Revisa también lo que cuesta el pan, el agua, el café y el vino por copa. Son cosas que casi todos piden y en las que un pequeño ajuste se nota a final de mes."
+            "Calcule el margen de contribución de cada plato (precio sin IVA menos coste de ingredientes) y fíjese en los que más venden. Si un plato muy pedido deja poco margen, a menudo basta con ajustar la ración, cambiar la guarnición o subir el precio poco a poco.",
+            "Revise también lo que cuesta el pan, el agua, el café y el vino por copa. Son cosas que casi todos piden y en las que un pequeño ajuste se nota a final de mes."
           ]
         },
         {
-          "h2": "Sube el ticket medio sin presionar al cliente",
+          "h2": "Suba el ticket medio sin presionar al cliente",
           "body": [
             "El cliente gasta más cuando alguien le propone algo que le apetece, no cuando se siente empujado. La diferencia está en el momento y en la naturalidad."
           ],
           "bullets": [
-            "Propón un entrante para compartir mientras la mesa decide.",
-            "Recomienda un vino por copa concreto con cada principal.",
-            "Saca la carta de postres sin esperar a que la pidan.",
-            "Ofrece el café con un dulce pequeño de la casa a un precio cerrado.",
-            "Ten medias raciones para que el cliente pruebe más platos."
+            "Proponga un entrante para compartir mientras la mesa decide.",
+            "Recomiende un vino por copa concreto con cada principal.",
+            "Saque la carta de postres sin esperar a que la pidan.",
+            "Ofrezca el café con un dulce pequeño de la casa a un precio cerrado.",
+            "Tenga medias raciones para que el cliente pruebe más platos."
           ]
         },
         {
           "h2": "Rotación de mesas en las horas punta",
           "body": [
             "En un servicio de mediodía, una mesa que tarda diez minutos en pedir y diez en recibir la cuenta pierde veinte minutos que podría usar otra mesa. La rotación se gana recortando las esperas que nadie disfruta: esperar para pedir, esperar el primer plato y esperar para pagar.",
-            "Organiza el menú del día para que los primeros salgan rápido. Prepara la cuenta en cuanto la mesa pide el café. Si la sala es grande, los pedidos desde la mesa quitan la primera espera de raíz: el cliente pide cuando ya ha decidido y el camarero lo recibe en el móvil."
+            "Organice el menú del día para que los primeros salgan rápido. Prepare la cuenta en cuanto la mesa pide el café. Si la sala es grande, los pedidos desde la mesa quitan la primera espera de raíz: el cliente pide cuando ya ha decidido y el camarero lo recibe en el móvil."
           ]
         },
         {
           "h2": "Menos merma, más beneficio",
           "body": [
-            "La comida que se tira la has pagado igual. Para reducirla, empieza por saber qué se tira y por qué: apunta durante dos semanas cada cosa que acaba en la basura, con la cantidad y el motivo.",
-            "Con esa lista verás patrones. Ingredientes que solo usa un plato, raciones demasiado grandes que vuelven a medias, compras que se hacen por costumbre y no por consumo. Usa los ingredientes en varios platos, ajusta las raciones que vuelven y convierte lo que sobra en el plato del día cuando sea posible."
+            "La comida que se tira la ha pagado igual. Para reducirla, empiece por saber qué se tira y por qué: apunte durante dos semanas cada cosa que acaba en la basura, con la cantidad y el motivo.",
+            "Con esa lista verá patrones. Ingredientes que solo usa un plato, raciones demasiado grandes que vuelven a medias, compras que se hacen por costumbre y no por consumo. Use los ingredientes en varios platos, ajuste las raciones que vuelven y convierta lo que sobra en el plato del día cuando sea posible."
           ]
         },
         {
           "h2": "El equipo también vende",
           "body": [
-            "Un camarero que ha probado los platos los recomienda con convicción. Haz que el equipo pruebe las novedades antes de que salgan a la carta y cuéntales qué platos quieres que recomienden y por qué.",
-            "Comparte con ellos los números básicos, como el ticket medio del día, y celebra cuando sube. Cuando el equipo entiende qué se busca, deja de vender por inercia."
+            "Un camarero que ha probado los platos los recomienda con convicción. Haga que el equipo pruebe las novedades antes de que salgan a la carta y cuénteles qué platos quiere que recomienden y por qué.",
+            "Comparta con ellos los números básicos, como el ticket medio del día, y celebre cuando sube. Cuando el equipo entiende qué se busca, deja de vender por inercia."
           ]
         },
         {
-          "h2": "Llena las horas flojas",
+          "h2": "Llene las horas flojas",
           "body": [
-            "Muchos restaurantes tienen servicios que casi no cubren costes. En lugar de bajar precios en todo, crea motivos para venir en esas horas concretas: un menú de noche entre semana, una cena temática al mes, un horario de picoteo por la tarde o un acuerdo con oficinas cercanas.",
-            "Mide cada idea durante unas semanas antes de decidir si se queda."
+            "Muchos restaurantes tienen servicios que casi no cubren costes. En lugar de bajar precios en todo, cree motivos para venir en esas horas concretas: un menú de noche entre semana, una cena temática al mes, un horario de picoteo por la tarde o un acuerdo con oficinas cercanas.",
+            "Mida cada idea durante unas semanas antes de decidir si se queda."
           ]
         },
         {
           "h2": "Dónde ayuda ArtOfMenu",
           "body": [
-            "ArtOfMenu no hace que un restaurante venda más por sí solo, pero te permite cambiar la carta y medir el efecto sin reimprimir nada. Con el plan Order, los clientes piden desde la mesa. Con el plan Smart, la carta sugiere el producto que más se pide con cada plato, fija los precios del día siguiente dentro de los límites que tú pones y los informes de ventas te enseñan qué ha salido."
+            "ArtOfMenu no hace que un restaurante venda más por sí solo, pero le permite cambiar la carta y medir el efecto sin reimprimir nada. Con el plan Order, los clientes piden desde la mesa. Con el plan Smart, la carta sugiere el producto que más se pide con cada plato, fija los precios del día siguiente dentro de los límites que usted pone y los informes de ventas le enseñan qué ha salido."
           ]
         }
       ],
@@ -982,11 +982,11 @@
       "faq": [
         {
           "q": "¿Cómo calculo el ticket medio de mi restaurante?",
-          "a": "Divide las ventas de un periodo entre el número de comensales de ese mismo periodo. Hazlo por separado para comidas y cenas, porque suelen ser muy distintos y mezclarlos esconde el problema."
+          "a": "Divida las ventas de un periodo entre el número de comensales de ese mismo periodo. Hágalo por separado para comidas y cenas, porque suelen ser muy distintos y mezclarlos esconde el problema."
         },
         {
           "q": "¿Subir precios hace que pierda clientes?",
-          "a": "Depende de cómo se haga. Subidas pequeñas en los platos más pedidos y en extras como el pan o el café se notan menos que una subida general. Revisa también raciones y guarniciones antes de tocar el precio."
+          "a": "Depende de cómo se haga. Subidas pequeñas en los platos más pedidos y en extras como el pan o el café se notan menos que una subida general. Revise también raciones y guarniciones antes de tocar el precio."
         },
         {
           "q": "¿Cómo aumentar las ventas en un restaurante de comida rápida?",
@@ -994,7 +994,7 @@
         },
         {
           "q": "¿Qué platos debo quitar de la carta?",
-          "a": "Los que se venden poco y dejan poco margen. Para encontrarlos de forma ordenada, usa la ingeniería de menú: clasifica cada plato por popularidad y margen y decide qué hacer con cada grupo."
+          "a": "Los que se venden poco y dejan poco margen. Para encontrarlos de forma ordenada, use la ingeniería de menú: clasifique cada plato por popularidad y margen y decida qué hacer con cada grupo."
         },
         {
           "q": "¿Una carta QR ayuda a vender más?",
@@ -1002,8 +1002,8 @@
         }
       ],
       "cta": {
-        "h2": "Datos de tu carta para decidir mejor",
-        "lead": "Regístrate en el panel y empieza a ver qué platos se piden."
+        "h2": "Datos de su carta para decidir mejor",
+        "lead": "Regístrese en el panel y empiece a ver qué platos se piden."
       },
       "related": [
         "menu-engineering",
@@ -1018,65 +1018,65 @@
       "description": "Guía para bares de tapas y de copas: margen por copa, happy hour, la segunda ronda, destilados premium, tapas que acompañan y control de botellas.",
       "eyebrow": "Guía",
       "h1": "Cómo aumentar las ventas de un bar",
-      "lead": "Para aumentar las ventas de un bar, céntrate en que cada mesa pida una ronda más, en que cada copa deje el margen que debe y en no perder dinero detrás de la barra. Esta guía sirve para bares de tapas, bares de copas y cervecerías.",
+      "lead": "Para aumentar las ventas de un bar, céntrese en que cada mesa pida una ronda más, en que cada copa deje el margen que debe y en no perder dinero detrás de la barra. Esta guía sirve para bares de tapas, bares de copas y cervecerías.",
       "answer": "Un bar aumenta sus ventas sirviendo más rápido para que llegue la siguiente ronda, ofreciendo un paso de calidad en las bebidas, acompañando la bebida con comida y controlando el stock de botellas y barriles. Conocer el coste real de cada copa es el primer paso. ArtOfMenu ayuda con los pedidos desde la mesa y el stock por receta.",
       "sections": [
         {
-          "h2": "Conoce el margen de cada copa",
+          "h2": "Conozca el margen de cada copa",
           "body": [
-            "Antes de cambiar precios o lanzar promociones, calcula lo que te cuesta servir cada bebida. Para una copa: precio de la botella dividido entre las copas que salen de ella, más el refresco, el hielo y la guarnición. Para la cerveza de barril, divide el coste del barril entre las cañas que realmente sacas, no las teóricas, porque la espuma y las primeras tiradas también cuentan.",
-            "Con esa lista verás que algunas bebidas te dejan mucho y otras casi nada. Un vermut de grifo y un combinado con una ginebra cara pueden tener márgenes muy distintos aunque cuesten parecido al cliente.",
-            "Revisa la medida que sirve cada camarero. Si cada uno sirve a ojo, el coste de una misma copa cambia según quién esté en la barra."
+            "Antes de cambiar precios o lanzar promociones, calcule lo que le cuesta servir cada bebida. Para una copa: precio de la botella dividido entre las copas que salen de ella, más el refresco, el hielo y la guarnición. Para la cerveza de barril, divida el coste del barril entre las cañas que realmente saca, no las teóricas, porque la espuma y las primeras tiradas también cuentan.",
+            "Con esa lista verá que algunas bebidas le dejan mucho y otras casi nada. Un vermut de grifo y un combinado con una ginebra cara pueden tener márgenes muy distintos aunque cuesten parecido al cliente.",
+            "Revise la medida que sirve cada camarero. Si cada uno sirve a ojo, el coste de una misma copa cambia según quién esté en la barra."
           ]
         },
         {
           "h2": "Una carta de bebidas corta y clara",
           "body": [
-            "Una carta con setenta ginebras impresiona, pero obliga a tener mucho dinero parado en la estantería y hace que el cliente pida lo de siempre porque no sabe elegir. Selecciona unas pocas referencias por categoría, explica en una línea qué tiene de especial cada una y deja claro el precio.",
-            "Agrupa por estilo, no por marca: refrescantes, secas, aromáticas. El cliente que no conoce las marcas también puede decidir."
+            "Una carta con setenta ginebras impresiona, pero obliga a tener mucho dinero parado en la estantería y hace que el cliente pida lo de siempre porque no sabe elegir. Seleccione unas pocas referencias por categoría, explique en una línea qué tiene de especial cada una y deje claro el precio.",
+            "Agrupe por estilo, no por marca: refrescantes, secas, aromáticas. El cliente que no conoce las marcas también puede decidir."
           ]
         },
         {
           "h2": "Happy hour con un objetivo",
           "body": [
-            "Un happy hour tiene sentido para llenar horas que hoy están vacías, no para bajar el precio en las horas que ya se llenan solas. Elige la franja con menos movimiento, limita la oferta a dos o tres bebidas con buen margen y pon una hora de fin clara.",
-            "En los bares de tapas, la versión clásica es la tapa incluida con la consumición. Funciona si la tapa está calculada: una tapa pequeña, de un ingrediente que ya tienes, que da sed y anima a pedir la segunda.",
-            "Mide la caja de esa franja antes y después durante unas semanas. Si no se llena más, el happy hour solo te está costando dinero."
+            "Un happy hour tiene sentido para llenar horas que hoy están vacías, no para bajar el precio en las horas que ya se llenan solas. Elija la franja con menos movimiento, limite la oferta a dos o tres bebidas con buen margen y ponga una hora de fin clara.",
+            "En los bares de tapas, la versión clásica es la tapa incluida con la consumición. Funciona si la tapa está calculada: una tapa pequeña, de un ingrediente que ya tiene, que da sed y anima a pedir la segunda.",
+            "Mida la caja de esa franja antes y después durante unas semanas. Si no se llena más, el happy hour solo le está costando dinero."
           ]
         },
         {
           "h2": "La segunda ronda es la que más cuenta",
           "body": [
             "Un grupo que ha disfrutado la primera ronda suele querer otra. Lo que la frena casi siempre es la espera: no hay nadie a la vista, la barra está llena, el camarero está en la otra punta de la terraza.",
-            "Enseña al equipo a mirar los vasos: cuando quedan dos dedos, es el momento de pasar por la mesa. Con los pedidos desde la mesa de ArtOfMenu, el grupo pide la ronda desde la carta y el camarero la recibe en su móvil, así que no hace falta esperar a cruzar miradas."
+            "Enseñe al equipo a mirar los vasos: cuando quedan dos dedos, es el momento de pasar por la mesa. Con los pedidos desde la mesa de ArtOfMenu, el grupo pide la ronda desde la carta y el camarero la recibe en su móvil, así que no hace falta esperar a cruzar miradas."
           ]
         },
         {
           "h2": "Un paso de calidad en los destilados",
           "body": [
             "Muchos clientes aceptan pagar un poco más por una copa mejor si alguien se la presenta. En lugar de preguntar “¿qué ginebra?”, el camarero puede proponer dos: la de la casa y una mejor, con una frase sobre por qué merece la pena.",
-            "Haz lo mismo con el vino por copa y con el vermut. Una opción superior bien explicada sube el ticket sin que nadie se sienta empujado."
+            "Haga lo mismo con el vino por copa y con el vermut. Una opción superior bien explicada sube el ticket sin que nadie se sienta empujado."
           ]
         },
         {
           "h2": "Comida que acompaña a la bebida",
           "body": [
-            "La comida alarga la estancia y la estancia trae más rondas. Unas aceitunas, unas patatas bravas o una tabla de embutido hacen que el grupo se quede una hora más. Elige platos que salgan rápido de cocina y que vayan bien con lo que más vendes.",
-            "En la carta, coloca la comida junto a las bebidas que acompaña. Con el plan Smart, la sugerencia “Va bien con” muestra al cliente lo que más se pide con su bebida en tu bar."
+            "La comida alarga la estancia y la estancia trae más rondas. Unas aceitunas, unas patatas bravas o una tabla de embutido hacen que el grupo se quede una hora más. Elija platos que salgan rápido de cocina y que vayan bien con lo que más vende.",
+            "En la carta, coloque la comida junto a las bebidas que acompaña. Con el plan Smart, la sugerencia “Va bien con” muestra al cliente lo que más se pide con su bebida en su bar."
           ]
         },
         {
-          "h2": "Controla las botellas y los barriles",
+          "h2": "Controle las botellas y los barriles",
           "body": [
-            "En la barra, el dinero se pierde en pequeñas cantidades: copas servidas de más, invitaciones sin apuntar, botellas rotas, barriles que se cambian antes de tiempo. Haz un recuento semanal de las botellas abiertas y cerradas de las referencias más caras y compáralo con lo vendido.",
-            "Si la diferencia es grande, revisa la medida que se sirve antes de sospechar de nadie. Un dosificador o un medidor resuelve muchos casos. Con el stock por receta de ArtOfMenu, cuando una botella se acaba, las copas que la llevan aparecen como agotadas en la carta."
+            "En la barra, el dinero se pierde en pequeñas cantidades: copas servidas de más, invitaciones sin apuntar, botellas rotas, barriles que se cambian antes de tiempo. Haga un recuento semanal de las botellas abiertas y cerradas de las referencias más caras y compárelo con lo vendido.",
+            "Si la diferencia es grande, revise la medida que se sirve antes de sospechar de nadie. Un dosificador o un medidor resuelve muchos casos. Con el stock por receta de ArtOfMenu, cuando una botella se acaba, las copas que la llevan aparecen como agotadas en la carta."
           ]
         },
         {
           "h2": "Motivos para venir un martes",
           "body": [
             "Los fines de semana se llenan solos; el resto de la semana necesita una razón. Un partido en pantalla grande, una noche de música en directo, una cata de vermut o una noche de concurso pueden convertir un martes flojo en una noche con caja.",
-            "Elige algo que encaje con tu bar y repítelo el mismo día cada semana. La regularidad hace más que la novedad."
+            "Elija algo que encaje con su bar y repítalo el mismo día cada semana. La regularidad hace más que la novedad."
           ]
         }
       ],
@@ -1090,19 +1090,19 @@
       "faq": [
         {
           "q": "¿Cómo calculo el coste de un gin tonic?",
-          "a": "Divide el precio de la botella entre las copas que sacas de ella según tu medida y súmale el tónico, el hielo y la guarnición. Repite el cálculo cuando cambie el precio de la botella o la medida."
+          "a": "Divida el precio de la botella entre las copas que saca de ella según su medida y súmele el tónico, el hielo y la guarnición. Repita el cálculo cuando cambie el precio de la botella o la medida."
         },
         {
           "q": "¿Merece la pena hacer happy hour?",
-          "a": "Si llena una franja que hoy está vacía y la oferta se limita a bebidas con buen margen, sí. Si lo aplicas en horas que ya se llenan, solo bajas el ingreso. Compara la caja de esa franja antes y después."
+          "a": "Si llena una franja que hoy está vacía y la oferta se limita a bebidas con buen margen, sí. Si lo aplica en horas que ya se llenan, solo baja el ingreso. Compare la caja de esa franja antes y después."
         },
         {
           "q": "¿Cómo consigo que los clientes pidan otra ronda?",
-          "a": "Reduciendo la espera. Pasa por la mesa cuando quedan dos dedos en el vaso, ten comida que dé ganas de quedarse y facilita pedir sin tener que buscar al camarero."
+          "a": "Reduciendo la espera. Pase por la mesa cuando quedan dos dedos en el vaso, tenga comida que dé ganas de quedarse y facilite pedir sin tener que buscar al camarero."
         },
         {
           "q": "¿Cada cuánto debo contar el stock del bar?",
-          "a": "Las referencias caras, cada semana. El inventario completo, una vez al mes. Cuenta siempre a la misma hora, antes de abrir o después de cerrar, para que los números sean comparables."
+          "a": "Las referencias caras, cada semana. El inventario completo, una vez al mes. Cuente siempre a la misma hora, antes de abrir o después de cerrar, para que los números sean comparables."
         },
         {
           "q": "¿Sirve una carta QR en un bar de copas?",
@@ -1111,7 +1111,7 @@
       ],
       "cta": {
         "h2": "Más rondas, menos esperas",
-        "lead": "Regístrate en el panel y pon en marcha los pedidos desde la mesa esta semana."
+        "lead": "Regístrese en el panel y ponga en marcha los pedidos desde la mesa esta semana."
       },
       "related": [
         "bar",
@@ -1132,34 +1132,34 @@
         {
           "h2": "La hora punta de la mañana manda",
           "body": [
-            "Entre semana, buena parte de la caja de una cafetería se hace en pocas horas, antes del trabajo. Si la cola llega a la puerta, hay gente que se da la vuelta. Cada minuto que ganas en la barra se convierte en clientes que no pierdes.",
-            "Observa un día de hora punta con un cuaderno. Apunta cuánto tarda un café desde que se pide hasta que se entrega y dónde se forma el atasco: en la caja, en la máquina, en la tostadora. Muchas veces el problema es de sitio, como una jarra de leche lejos de la máquina o la bollería al otro lado de la barra."
+            "Entre semana, buena parte de la caja de una cafetería se hace en pocas horas, antes del trabajo. Si la cola llega a la puerta, hay gente que se da la vuelta. Cada minuto que gana en la barra se convierte en clientes que no pierdes.",
+            "Observe un día de hora punta con un cuaderno. Apunte cuánto tarda un café desde que se pide hasta que se entrega y dónde se forma el atasco: en la caja, en la máquina, en la tostadora. Muchas veces el problema es de sitio, como una jarra de leche lejos de la máquina o la bollería al otro lado de la barra."
           ],
           "bullets": [
-            "Ten la bollería y las tostadas más pedidas preparadas antes de abrir.",
-            "Separa quien cobra de quien prepara cuando hay cola.",
-            "Coloca leche, vasos y tapas al alcance de la mano de quien hace el café.",
-            "Deja que las mesas pidan sin pasar por la cola."
+            "Tenga la bollería y las tostadas más pedidas preparadas antes de abrir.",
+            "Separe quien cobra de quien prepara cuando hay cola.",
+            "Coloque leche, vasos y tapas al alcance de la mano de quien hace el café.",
+            "Deje que las mesas pidan sin pasar por la cola."
           ]
         },
         {
           "h2": "Extras que suman en cada taza",
           "body": [
-            "La leche vegetal, la carga extra de café, un tamaño más grande o un sirope son pequeños añadidos que el cliente acepta con facilidad si los ve claros en la carta. Ponles precio fijo y muéstralos junto a cada bebida, no en una lista aparte al final.",
-            "Cuida que el precio del extra tenga sentido. Si la leche de avena cuesta lo mismo que un café entero, mucha gente prefiere no pedirla."
+            "La leche vegetal, la carga extra de café, un tamaño más grande o un sirope son pequeños añadidos que el cliente acepta con facilidad si los ve claros en la carta. Póngales precio fijo y muéstrelos junto a cada bebida, no en una lista aparte al final.",
+            "Cuide que el precio del extra tenga sentido. Si la leche de avena cuesta lo mismo que un café entero, mucha gente prefiere no pedirla."
           ]
         },
         {
           "h2": "Café con algo",
           "body": [
             "El cliente que solo pide un café es el que más fácil se convierte en un desayuno. Una oferta cerrada de café con tostada, o café con zumo y bollo, simplifica la decisión y sube el ticket. En España es una costumbre muy asentada, así que el cliente la busca.",
-            "En la carta, coloca los dulces y las tostadas cerca de los cafés. Con el plan Smart de ArtOfMenu, cuando alguien añade un café, la carta le enseña el producto que más se pide con ese café en tu cafetería, en el momento en que está decidiendo."
+            "En la carta, coloque los dulces y las tostadas cerca de los cafés. Con el plan Smart de ArtOfMenu, cuando alguien añade un café, la carta le enseña el producto que más se pide con ese café en su cafetería, en el momento en que está decidiendo."
           ]
         },
         {
           "h2": "La carta según el tiempo y la estación",
           "body": [
-            "Lo que apetece cambia con el termómetro. En los días de frío se piden chocolates, infusiones y cafés con leche; en los de calor, cafés con hielo, batidos y zumos. Prepara cada temporada con antelación y da protagonismo a lo que encaja con el tiempo.",
+            "Lo que apetece cambia con el termómetro. En los días de frío se piden chocolates, infusiones y cafés con leche; en los de calor, cafés con hielo, batidos y zumos. Prepare cada temporada con antelación y dé protagonismo a lo que encaja con el tiempo.",
             "Con el plan Smart, ArtOfMenu hace esto dentro del día: cuando hace frío, las bebidas calientes suben en la carta y las frías bajan. Solo cambia el orden, el precio sigue igual."
           ]
         },
@@ -1173,20 +1173,20 @@
         {
           "h2": "Las tardes también cuentan",
           "body": [
-            "Muchas cafeterías se vacían después de comer. Una merienda con chocolate, una tarta del día o un espacio tranquilo para trabajar con portátil pueden llenar esas horas. Prueba una idea cada vez durante unas semanas y quédate con lo que funcione."
+            "Muchas cafeterías se vacían después de comer. Una merienda con chocolate, una tarta del día o un espacio tranquilo para trabajar con portátil pueden llenar esas horas. Pruebe una idea cada vez durante unas semanas y quédese con lo que funcione."
           ]
         },
         {
           "h2": "Menos merma de bollería y leche",
           "body": [
-            "La bollería que sobra al cierre es dinero tirado. Apunta cada día cuánto preparas y cuánto sobra, y ajusta la producción por día de la semana. El lunes no se parece al sábado.",
-            "Con la leche y los productos frescos, usa primero lo que entró antes y revisa las fechas cada mañana. Con el stock por receta de ArtOfMenu, cuando se acaba un ingrediente, todos los productos que lo llevan aparecen agotados en la carta."
+            "La bollería que sobra al cierre es dinero tirado. Apunte cada día cuánto prepara y cuánto sobra, y ajuste la producción por día de la semana. El lunes no se parece al sábado.",
+            "Con la leche y los productos frescos, use primero lo que entró antes y revise las fechas cada mañana. Con el stock por receta de ArtOfMenu, cuando se acaba un ingrediente, todos los productos que lo llevan aparecen agotados en la carta."
           ]
         },
         {
-          "h2": "Mira tus números cada semana",
+          "h2": "Mire sus números cada semana",
           "body": [
-            "Basta con tres cifras: número de tickets, ticket medio y los cinco productos más vendidos. Compáralas semana a semana. Si el ticket medio sube después de cambiar la carta o lanzar una oferta de desayuno, vas por buen camino. Si no, prueba otra cosa."
+            "Basta con tres cifras: número de tickets, ticket medio y los cinco productos más vendidos. Compárelas semana a semana. Si el ticket medio sube después de cambiar la carta o lanzar una oferta de desayuno, va por buen camino. Si no, pruebe otra cosa."
           ]
         }
       ],
@@ -1200,11 +1200,11 @@
       "faq": [
         {
           "q": "¿Cómo aumento el ticket medio de mi cafetería?",
-          "a": "Con extras visibles junto a cada bebida, una oferta de desayuno cerrada y sugerencias en el momento de pedir. Mide el ticket medio antes y después de cada cambio para saber qué funciona."
+          "a": "Con extras visibles junto a cada bebida, una oferta de desayuno cerrada y sugerencias en el momento de pedir. Mida el ticket medio antes y después de cada cambio para saber qué funciona."
         },
         {
           "q": "¿Qué hago para que la cola de la mañana vaya más rápida?",
-          "a": "Prepara antes de abrir lo que más se vende, separa caja y barra cuando haya cola y ordena la barra para que quien hace el café lo tenga todo a mano."
+          "a": "Prepare antes de abrir lo que más se vende, separe caja y barra cuando haya cola y ordene la barra para que quien hace el café lo tenga todo a mano."
         },
         {
           "q": "¿Funcionan las tarjetas de fidelización en una cafetería?",
@@ -1212,12 +1212,12 @@
         },
         {
           "q": "¿Cómo reduzco la bollería que sobra?",
-          "a": "Apunta cada día lo que preparas y lo que sobra, y ajusta por día de la semana. Si sobra a menudo, prepara menos y hornea una segunda tanda si hace falta."
+          "a": "Apunte cada día lo que prepara y lo que sobra, y ajuste por día de la semana. Si sobra a menudo, prepare menos y hornee una segunda tanda si hace falta."
         }
       ],
       "cta": {
         "h2": "Un café, y algo para acompañar",
-        "lead": "Regístrate en el panel y publica hoy la carta de tu cafetería."
+        "lead": "Regístrese en el panel y publique hoy la carta de su cafetería."
       },
       "related": [
         "cafe",
@@ -1232,21 +1232,21 @@
       "description": "Qué es la ingeniería de menú, cómo calcular margen y popularidad, la matriz de estrellas, vacas, puzzles y perros, y un ejemplo con números.",
       "eyebrow": "Guía",
       "h1": "Ingeniería de menú: qué es y cómo aplicarla",
-      "lead": "La ingeniería de menú es un método para analizar la carta plato a plato según dos datos: cuánto se vende cada uno y cuánto dinero deja. Con esos dos datos, cada plato cae en una de cuatro categorías y sabes qué hacer con él.",
-      "answer": "La ingeniería de menú es un método de análisis de cartas desarrollado por Michael Kasavana y Donald Smith que clasifica cada plato por popularidad y margen de contribución en cuatro grupos: estrellas, vacas, puzzles y perros. Sirve para decidir qué platos destacar, cuáles ajustar y cuáles quitar. En el plan Smart, los informes de ventas de ArtOfMenu te dan las unidades vendidas de cada plato.",
+      "lead": "La ingeniería de menú es un método para analizar la carta plato a plato según dos datos: cuánto se vende cada uno y cuánto dinero deja. Con esos dos datos, cada plato cae en una de cuatro categorías y usted sabe qué hacer con él.",
+      "answer": "La ingeniería de menú es un método de análisis de cartas desarrollado por Michael Kasavana y Donald Smith que clasifica cada plato por popularidad y margen de contribución en cuatro grupos: estrellas, vacas, puzzles y perros. Sirve para decidir qué platos destacar, cuáles ajustar y cuáles quitar. En el plan Smart, los informes de ventas de ArtOfMenu le dan las unidades vendidas de cada plato.",
       "sections": [
         {
           "h2": "Qué es la ingeniería de menú",
           "body": [
             "Michael Kasavana y Donald Smith propusieron este método a principios de los años ochenta. Su idea es sencilla: un plato no es bueno o malo solo porque se venda mucho o porque tenga un coste bajo. Lo que importa es la combinación de ambas cosas.",
-            "El análisis se hace por secciones de la carta, porque no tiene sentido comparar un postre con un principal. Analiza los entrantes con los entrantes y los principales con los principales."
+            "El análisis se hace por secciones de la carta, porque no tiene sentido comparar un postre con un principal. Analice los entrantes con los entrantes y los principales con los principales."
           ]
         },
         {
-          "h2": "Los dos datos que necesitas",
+          "h2": "Los dos datos que necesita",
           "body": [
-            "El margen de contribución de un plato es su precio de venta sin IVA menos el coste de sus ingredientes. Para conocer ese coste necesitas el escandallo: la lista de ingredientes de cada plato con su cantidad y su precio.",
-            "La popularidad es el número de unidades vendidas en un periodo, sacado de tu TPV. Para decidir si un plato es popular, el método usa un umbral: un plato es popular si vende al menos el 70 % de lo que le tocaría si todos los platos de la sección vendieran lo mismo. Con cinco platos, a cada uno le tocaría el 20 % de las ventas; el umbral es el 70 % de eso, un 14 %.",
+            "El margen de contribución de un plato es su precio de venta sin IVA menos el coste de sus ingredientes. Para conocer ese coste necesita el escandallo: la lista de ingredientes de cada plato con su cantidad y su precio.",
+            "La popularidad es el número de unidades vendidas en un periodo, sacado de su TPV. Para decidir si un plato es popular, el método usa un umbral: un plato es popular si vende al menos el 70 % de lo que le tocaría si todos los platos de la sección vendieran lo mismo. Con cinco platos, a cada uno le tocaría el 20 % de las ventas; el umbral es el 70 % de eso, un 14 %.",
             "Para el margen, el umbral es el margen medio ponderado de la sección: la suma del margen de cada plato multiplicado por sus unidades vendidas, dividida entre el total de unidades."
           ]
         },
@@ -1265,16 +1265,16 @@
         {
           "h2": "Qué hacer con cada categoría",
           "body": [
-            "A las estrellas no las toques en la receta. Dales los primeros puestos de la carta, una buena foto y cuida que la calidad no baje. Si quieres, prueba subidas de precio pequeñas: suelen aguantarlas.",
-            "Con las vacas, el cliente ya está convencido; el trabajo está en el margen. Revisa la ración, cambia una guarnición cara por otra más barata o sube el precio poco a poco. También puedes acompañarlas con algo de más margen, como una bebida o un extra.",
-            "Los puzzles necesitan visibilidad. Cámbialos de sitio, mejora la descripción, añade foto o pide al equipo que los recomiende. Si después de todo siguen sin venderse, quizá el precio está por encima de lo que el cliente espera.",
-            "Los perros son candidatos a salir de la carta. Antes de quitarlos, comprueba si alguno tiene una razón para quedarse, como ser la única opción vegetariana de la sección o un plato que los clientes habituales piden siempre."
+            "A las estrellas no las toque en la receta. Deles los primeros puestos de la carta, una buena foto y cuide que la calidad no baje. Si quiere, pruebe subidas de precio pequeñas: suelen aguantarlas.",
+            "Con las vacas, el cliente ya está convencido; el trabajo está en el margen. Revise la ración, cambie una guarnición cara por otra más barata o suba el precio poco a poco. También puede acompañarlas con algo de más margen, como una bebida o un extra.",
+            "Los puzzles necesitan visibilidad. Cámbielos de sitio, mejore la descripción, añada foto o pida al equipo que los recomiende. Si después de todo siguen sin venderse, quizá el precio está por encima de lo que el cliente espera.",
+            "Los perros son candidatos a salir de la carta. Antes de quitarlos, compruebe si alguno tiene una razón para quedarse, como ser la única opción vegetariana de la sección o un plato que los clientes habituales piden siempre."
           ]
         },
         {
           "h2": "Un ejemplo con números",
           "body": [
-            "Imagina una sección de cinco principales durante un mes (cifras inventadas para el ejemplo, precios sin IVA). Entrecot: precio 22 €, coste 9 €, margen 13 €, 120 vendidos. Merluza: 18 €, coste 7 €, margen 11 €, 60 vendidos. Risotto de setas: 15 €, coste 3,50 €, margen 11,50 €, 40 vendidos. Hamburguesa: 14 €, coste 4,50 €, margen 9,50 €, 150 vendidos. Pulpo: 21 €, coste 10 €, margen 11 €, 30 vendidos.",
+            "Imagine una sección de cinco principales durante un mes (cifras inventadas para el ejemplo, precios sin IVA). Entrecot: precio 22 €, coste 9 €, margen 13 €, 120 vendidos. Merluza: 18 €, coste 7 €, margen 11 €, 60 vendidos. Risotto de setas: 15 €, coste 3,50 €, margen 11,50 €, 40 vendidos. Hamburguesa: 14 €, coste 4,50 €, margen 9,50 €, 150 vendidos. Pulpo: 21 €, coste 10 €, margen 11 €, 30 vendidos.",
             "En total se venden 400 platos. El umbral de popularidad es el 14 % de 400, es decir, 56 unidades. El margen medio ponderado es 4.435 € entre 400, unos 11,09 €.",
             "El resultado: el entrecot es una estrella (popular y con margen alto). La hamburguesa y la merluza son vacas: se venden bien, pero dejan menos de la media. El risotto es un puzzle: deja buen margen y se vende poco. El pulpo es un perro: se vende poco y su margen está por debajo de la media.",
             "Las decisiones posibles: destacar el entrecot, revisar la ración o el precio de la hamburguesa, mover el risotto a un sitio más visible con foto, y estudiar si el pulpo sigue en la carta o cambia de precio y presentación."
@@ -1283,7 +1283,7 @@
         {
           "h2": "El diseño de la carta también cuenta",
           "body": [
-            "Una vez clasificados los platos, la carta tiene que reflejarlo. Pon las estrellas y los puzzles en los sitios que primero se miran de cada sección. Usa descripciones más cuidadas para los platos que quieres vender. Evita poner los precios en columna alineada a la derecha, porque invita a comparar solo por precio.",
+            "Una vez clasificados los platos, la carta tiene que reflejarlo. Ponga las estrellas y los puzzles en los sitios que primero se miran de cada sección. Use descripciones más cuidadas para los platos que quiere vender. Evite poner los precios en columna alineada a la derecha, porque invita a comparar solo por precio.",
             "En una carta digital, ese trabajo lo hacen el orden dentro de cada sección y la foto."
           ]
         },
@@ -1291,14 +1291,14 @@
           "h2": "Cada cuánto repetir el análisis",
           "body": [
             "Los costes y los gustos cambian, y una estrella de invierno puede ser un perro en agosto.",
-            "Vuelve a medir unas semanas después de cada cambio para ver si la decisión ha funcionado."
+            "Vuelva a medir unas semanas después de cada cambio para ver si la decisión ha funcionado."
           ]
         },
         {
           "h2": "Dónde ayuda ArtOfMenu",
           "body": [
-            "La matriz necesita las ventas de cada plato, y en el plan Smart los informes de ventas de ArtOfMenu te las dan. Para los puzzles, la carta digital permite probar sin reimprimir: cambia la foto, el nombre o el sitio de un plato durante unas semanas y compara cuánto se pide. Si sigue sin salir, revisa el precio o la descripción.",
-            "Con el plan Smart, los precios inteligentes diarios se mueven dentro del mínimo y el máximo que tú pongas a cada plato, así que la ingeniería de menú te sirve también para decidir esos límites."
+            "La matriz necesita las ventas de cada plato, y en el plan Smart los informes de ventas de ArtOfMenu se las dan. Para los puzzles, la carta digital permite probar sin reimprimir: cambie la foto, el nombre o el sitio de un plato durante unas semanas y compare cuánto se pide. Si sigue sin salir, revise el precio o la descripción.",
+            "Con el plan Smart, los precios inteligentes diarios se mueven dentro del mínimo y el máximo que usted ponga a cada plato, así que la ingeniería de menú le sirve también para decidir esos límites."
           ]
         }
       ],
@@ -1306,36 +1306,36 @@
         "h2": "Ingeniería de menú paso a paso",
         "items": [
           {
-            "t": "Elige el periodo y la sección",
-            "d": "Por ejemplo, los principales del último mes. Usa un periodo sin cambios de carta."
+            "t": "Elija el periodo y la sección",
+            "d": "Por ejemplo, los principales del último mes. Use un periodo sin cambios de carta."
           },
           {
-            "t": "Haz el escandallo de cada plato",
-            "d": "Lista los ingredientes con cantidad y precio y suma el coste por ración."
+            "t": "Haga el escandallo de cada plato",
+            "d": "Liste los ingredientes con cantidad y precio y sume el coste por ración."
           },
           {
-            "t": "Calcula el margen de contribución",
+            "t": "Calcule el margen de contribución",
             "d": "Precio de venta sin IVA menos el coste de ingredientes."
           },
           {
-            "t": "Saca las unidades vendidas",
-            "d": "Del informe de ventas de tu TPV, plato por plato."
+            "t": "Saque las unidades vendidas",
+            "d": "Del informe de ventas de su TPV, plato por plato."
           },
           {
-            "t": "Calcula los dos umbrales",
+            "t": "Calcule los dos umbrales",
             "d": "Popularidad: 70 % de 1 entre el número de platos. Margen: la media ponderada de la sección."
           },
           {
-            "t": "Clasifica cada plato",
+            "t": "Clasifique cada plato",
             "d": "Estrella, vaca, puzzle o perro según quede por encima o por debajo de cada umbral."
           },
           {
-            "t": "Decide una acción por plato",
+            "t": "Decida una acción por plato",
             "d": "Destacar, ajustar margen, dar visibilidad o quitar."
           },
           {
-            "t": "Mide otra vez",
-            "d": "Repite el análisis unas semanas después para comprobar el efecto."
+            "t": "Mida otra vez",
+            "d": "Repita el análisis unas semanas después para comprobar el efecto."
           }
         ]
       },
@@ -1348,7 +1348,7 @@
       "faq": [
         {
           "q": "¿Hay una plantilla de ingeniería de menú en Excel?",
-          "a": "Puedes hacerla en una hoja con estas columnas: plato, precio sin IVA, coste, margen, unidades vendidas, porcentaje de ventas, margen total y categoría. Añade dos celdas con los umbrales de popularidad y margen medio ponderado."
+          "a": "Puede hacerla en una hoja con estas columnas: plato, precio sin IVA, coste, margen, unidades vendidas, porcentaje de ventas, margen total y categoría. Añada dos celdas con los umbrales de popularidad y margen medio ponderado."
         },
         {
           "q": "¿Qué fórmulas se usan en la ingeniería de menú?",
@@ -1356,7 +1356,7 @@
         },
         {
           "q": "¿Se analiza la carta entera o por secciones?",
-          "a": "Por secciones. Comparar un postre con un principal no tiene sentido, porque sus precios y sus ventas están en otra escala. Analiza entrantes, principales y postres por separado, cada uno con sus propios umbrales."
+          "a": "Por secciones. Comparar un postre con un principal no tiene sentido, porque sus precios y sus ventas están en otra escala. Analice entrantes, principales y postres por separado, cada uno con sus propios umbrales."
         },
         {
           "q": "¿Qué es un escandallo?",
@@ -1369,7 +1369,7 @@
       ],
       "cta": {
         "h2": "Saber qué pasa antes de cada pedido",
-        "lead": "Regístrate en el panel y monta hoy tu carta."
+        "lead": "Regístrese en el panel y monte hoy su carta."
       },
       "related": [
         "restaurant-sales",
@@ -1381,79 +1381,79 @@
     "inventory": {
       "slug": "control-inventario-restaurante",
       "title": "Control de inventario en un restaurante | ArtOfMenu",
-      "description": "Cómo llevar el control de inventario de un restaurante: escandallos, recuentos, stock mínimo, FIFO, merma y qué columnas poner en tu hoja de Excel.",
+      "description": "Cómo llevar el control de inventario de un restaurante: escandallos, recuentos, stock mínimo, FIFO, merma y qué columnas poner en su hoja de Excel.",
       "eyebrow": "Guía",
       "h1": "Control de inventario en un restaurante",
-      "lead": "Llevar el control de inventario de un restaurante es saber, en cada momento, qué tienes, cuánto vale, cuánto gastas y cuánto pierdes. Se consigue con cuatro hábitos: escandallos al día, recuentos regulares, stock mínimo por producto y un registro de la merma.",
+      "lead": "Llevar el control de inventario de un restaurante es saber, en cada momento, qué tiene, cuánto vale, cuánto gasta y cuánto pierde. Se consigue con cuatro hábitos: escandallos al día, recuentos regulares, stock mínimo por producto y un registro de la merma.",
       "answer": "El control de inventario de un restaurante es el registro ordenado de los productos que entran, se usan y se pierden en la cocina y la barra. Se basa en escandallos, recuentos periódicos, niveles de stock mínimo, rotación FIFO y registro de mermas. ArtOfMenu, en el plan Smart, usa el stock por receta para marcar como agotados los platos cuyo ingrediente se ha terminado.",
       "sections": [
         {
           "h2": "Por qué el inventario es dinero",
           "body": [
-            "Todo lo que hay en la cámara, el almacén y la barra lo has pagado. Si compras de más, ese dinero está parado o se acaba tirando. Si compras de menos, te quedas sin un plato en mitad del servicio y pierdes la venta.",
-            "El control de inventario sirve para tres cosas: saber cuánto te cuesta de verdad lo que vendes, comprar lo justo y detectar a tiempo dónde se pierde producto."
+            "Todo lo que hay en la cámara, el almacén y la barra lo ha pagado. Si compra de más, ese dinero está parado o se acaba tirando. Si compra de menos, se queda sin un plato en mitad del servicio y pierde la venta.",
+            "El control de inventario sirve para tres cosas: saber cuánto le cuesta de verdad lo que vende, comprar lo justo y detectar a tiempo dónde se pierde producto."
           ]
         },
         {
           "h2": "Escandallos: el coste real de cada plato",
           "body": [
-            "El escandallo es la ficha de cada plato con sus ingredientes, la cantidad por ración y el precio de compra. Sin él, no puedes saber cuánto deberías haber gastado según lo que has vendido.",
-            "Incluye las mermas de preparación: si compras un kilo de merluza y después de limpiarla quedan setecientos gramos útiles, el coste por ración se calcula sobre esos setecientos. Actualiza los escandallos cuando cambie el precio de un proveedor o la receta."
+            "El escandallo es la ficha de cada plato con sus ingredientes, la cantidad por ración y el precio de compra. Sin él, no puede saber cuánto debería haber gastado según lo que ha vendido.",
+            "Incluya las mermas de preparación: si compra un kilo de merluza y después de limpiarla quedan setecientos gramos útiles, el coste por ración se calcula sobre esos setecientos. Actualice los escandallos cuando cambie el precio de un proveedor o la receta."
           ]
         },
         {
           "h2": "Recuento: qué contar, cuándo y cómo",
           "body": [
-            "No hace falta contarlo todo cada día. Separa los productos en dos grupos: los caros o los que más se mueven (carne, pescado, destilados, café) y el resto. El primer grupo, cada semana. El inventario completo, una vez al mes."
+            "No hace falta contarlo todo cada día. Separe los productos en dos grupos: los caros o los que más se mueven (carne, pescado, destilados, café) y el resto. El primer grupo, cada semana. El inventario completo, una vez al mes."
           ],
           "bullets": [
-            "Cuenta siempre a la misma hora, antes de abrir o después de cerrar.",
-            "Sigue el mismo recorrido: cámara, congelador, almacén seco, barra.",
-            "Usa la misma unidad que en las compras: kilos, litros, botellas, unidades.",
-            "Si podéis, contad entre dos: una persona cuenta y otra apunta.",
-            "Anota también los productos abiertos, en fracción de unidad."
+            "Cuente siempre a la misma hora, antes de abrir o después de cerrar.",
+            "Siga el mismo recorrido: cámara, congelador, almacén seco, barra.",
+            "Use la misma unidad que en las compras: kilos, litros, botellas, unidades.",
+            "Si es posible, cuenten entre dos: una persona cuenta y otra apunta.",
+            "Anote también los productos abiertos, en fracción de unidad."
           ]
         },
         {
           "h2": "Stock mínimo y punto de pedido",
           "body": [
-            "El stock mínimo es la cantidad por debajo de la cual tienes que pedir. Una forma sencilla de calcularlo: consumo medio diario multiplicado por los días que tarda el proveedor en servir, más un pequeño margen de seguridad para un día con más gente de lo normal.",
-            "El stock máximo evita el problema contrario: comprar tanto que se caduque. Para productos frescos, ajústalo al consumo de pocos días. Revisa estas cifras con el cambio de temporada, porque en verano y en invierno no gastas lo mismo."
+            "El stock mínimo es la cantidad por debajo de la cual tiene que pedir. Una forma sencilla de calcularlo: consumo medio diario multiplicado por los días que tarda el proveedor en servir, más un pequeño margen de seguridad para un día con más gente de lo normal.",
+            "El stock máximo evita el problema contrario: comprar tanto que se caduque. Para productos frescos, ajústelo al consumo de pocos días. Revise estas cifras con el cambio de temporada, porque en verano y en invierno no gasta lo mismo."
           ]
         },
         {
           "h2": "FIFO y etiquetado",
           "body": [
-            "FIFO viene del inglés first in, first out: lo primero que entra es lo primero que sale. Cuando llega la mercancía, colócala detrás de la que ya tienes, para que se use antes lo antiguo. Con productos de caducidad corta, manda la fecha de caducidad aunque haya entrado después.",
-            "Etiqueta todo lo que se abre o se prepara con el producto, la fecha de elaboración y la fecha límite de uso. Una salsa sin etiqueta acaba en la basura por dudas aunque esté bien."
+            "FIFO viene del inglés first in, first out: lo primero que entra es lo primero que sale. Cuando llega la mercancía, colóquela detrás de la que ya tiene, para que se use antes lo antiguo. Con productos de caducidad corta, manda la fecha de caducidad aunque haya entrado después.",
+            "Etiquete todo lo que se abre o se prepara con el producto, la fecha de elaboración y la fecha límite de uso. Una salsa sin etiqueta acaba en la basura por dudas aunque esté bien."
           ]
         },
         {
-          "h2": "Registra la merma",
+          "h2": "Registre la merma",
           "body": [
-            "Pon una hoja junto al cubo o en la tablet de cocina y apunta todo lo que se tira: producto, cantidad y motivo. Caducado, mal conservado, mal preparado, devuelto por el cliente, roto.",
-            "Al cabo de unas semanas tendrás una lista que dice mucho. Si siempre se tira pan, compras de más. Si vuelven platos a medias, la ración es grande. Si caduca un ingrediente concreto, quizá lo usa un solo plato que se vende poco."
+            "Ponga una hoja junto al cubo o en la tablet de cocina y apunte todo lo que se tira: producto, cantidad y motivo. Caducado, mal conservado, mal preparado, devuelto por el cliente, roto.",
+            "Al cabo de unas semanas tendrá una lista que dice mucho. Si siempre se tira pan, compra de más. Si vuelven platos a medias, la ración es grande. Si caduca un ingrediente concreto, quizá lo usa un solo plato que se vende poco."
           ]
         },
         {
           "h2": "Consumo teórico frente a consumo real",
           "body": [
-            "Con los escandallos y las ventas del TPV puedes calcular cuánto deberías haber gastado de cada ingrediente. Comparándolo con lo que dice el recuento (stock inicial más compras menos stock final), sale la diferencia.",
-            "Una diferencia pequeña es normal. Una grande indica raciones servidas de más, mermas sin apuntar, errores en las entregas de los proveedores o producto que sale sin registrarse. Empieza revisando los productos más caros."
+            "Con los escandallos y las ventas del TPV puede calcular cuánto debería haber gastado de cada ingrediente. Comparándolo con lo que dice el recuento (stock inicial más compras menos stock final), sale la diferencia.",
+            "Una diferencia pequeña es normal. Una grande indica raciones servidas de más, mermas sin apuntar, errores en las entregas de los proveedores o producto que sale sin registrarse. Empiece revisando los productos más caros."
           ]
         },
         {
-          "h2": "Hoja de Excel o programa: qué te conviene",
+          "h2": "Hoja de Excel o programa: qué le conviene",
           "body": [
-            "Para un local pequeño, una hoja de cálculo bien hecha basta. Las columnas útiles son: producto, proveedor, unidad, precio por unidad, stock mínimo, stock máximo, recuento anterior, compras, recuento actual, consumo y valor del stock. Una pestaña por mes te deja comparar.",
-            "Cuando tienes varios locales, muchas referencias o la hoja se queda sin actualizar porque nadie tiene tiempo, compensa una herramienta que reste el stock con cada venta."
+            "Para un local pequeño, una hoja de cálculo bien hecha basta. Las columnas útiles son: producto, proveedor, unidad, precio por unidad, stock mínimo, stock máximo, recuento anterior, compras, recuento actual, consumo y valor del stock. Una pestaña por mes le deja comparar.",
+            "Cuando tiene varios locales, muchas referencias o la hoja se queda sin actualizar porque nadie tiene tiempo, compensa una herramienta que reste el stock con cada venta."
           ]
         },
         {
           "h2": "Stock por receta en ArtOfMenu",
           "body": [
             "El stock y los informes de ventas de ArtOfMenu están en el plan Smart. El stock va por receta: cada plato sabe qué ingredientes lleva, y cuando uno se acaba, todos los platos que lo usan aparecen como agotados en la carta sin que nadie tenga que hacerlo a mano. Así el cliente no pide un plato que la cocina ya no puede servir.",
-            "No sustituye a un programa completo de gestión de almacén ni a tus compras con proveedores, pero conecta lo que hay en la cocina con lo que ve el cliente en la carta."
+            "No sustituye a un programa completo de gestión de almacén ni a sus compras con proveedores, pero conecta lo que hay en la cocina con lo que ve el cliente en la carta."
           ]
         }
       ],
@@ -1461,32 +1461,32 @@
         "h2": "Cómo montar el control de inventario en un mes",
         "items": [
           {
-            "t": "Haz la lista de productos",
-            "d": "Todo lo que compras, con proveedor, unidad de compra y precio actual."
+            "t": "Haga la lista de productos",
+            "d": "Todo lo que compra, con proveedor, unidad de compra y precio actual."
           },
           {
-            "t": "Escribe los escandallos",
-            "d": "Empieza por los diez platos que más vendes y sigue con el resto."
+            "t": "Escriba los escandallos",
+            "d": "Empiece por los diez platos que más vende y siga con el resto."
           },
           {
-            "t": "Haz el primer recuento completo",
-            "d": "Ese será tu stock inicial y el punto de partida para comparar."
+            "t": "Haga el primer recuento completo",
+            "d": "Ese será su stock inicial y el punto de partida para comparar."
           },
           {
-            "t": "Fija mínimos y máximos",
+            "t": "Fije mínimos y máximos",
             "d": "Con el consumo medio diario y los días de entrega de cada proveedor."
           },
           {
-            "t": "Organiza el almacén en FIFO",
+            "t": "Organice el almacén en FIFO",
             "d": "Lo antiguo delante, lo nuevo detrás, todo etiquetado con fechas."
           },
           {
-            "t": "Empieza a registrar la merma",
+            "t": "Empiece a registrar la merma",
             "d": "Producto, cantidad y motivo, cada vez que algo se tira."
           },
           {
-            "t": "Compara consumo teórico y real",
-            "d": "Al final del mes, revisa primero las diferencias en los productos caros."
+            "t": "Compare consumo teórico y real",
+            "d": "Al final del mes, revise primero las diferencias en los productos caros."
           }
         ]
       },
@@ -1503,7 +1503,7 @@
         },
         {
           "q": "¿Qué columnas debe tener una hoja de control de inventario en Excel?",
-          "a": "Producto, proveedor, unidad, precio por unidad, stock mínimo y máximo, recuento anterior, compras del periodo, recuento actual, consumo y valor del stock. Una pestaña por mes te permite comparar la evolución."
+          "a": "Producto, proveedor, unidad, precio por unidad, stock mínimo y máximo, recuento anterior, compras del periodo, recuento actual, consumo y valor del stock. Una pestaña por mes le permite comparar la evolución."
         },
         {
           "q": "¿Qué es el método FIFO?",
@@ -1511,7 +1511,7 @@
         },
         {
           "q": "¿Cómo calculo el stock mínimo de un producto?",
-          "a": "Multiplica el consumo medio diario por los días que tarda el proveedor en entregar y suma un margen de seguridad para los días con más gente. Revisa la cifra con cada cambio de temporada."
+          "a": "Multiplique el consumo medio diario por los días que tarda el proveedor en entregar y sume un margen de seguridad para los días con más gente. Revise la cifra con cada cambio de temporada."
         },
         {
           "q": "¿ArtOfMenu sustituye a un programa de gestión de almacén?",
@@ -1520,7 +1520,7 @@
       ],
       "cta": {
         "h2": "Que la carta sepa lo que queda en cocina",
-        "lead": "Regístrate en el panel y elige el plan Smart."
+        "lead": "Regístrese en el panel y elija el plan Smart."
       },
       "related": [
         "menu-engineering",
@@ -1532,24 +1532,24 @@
     "how-to": {
       "slug": "crear-menu-qr",
       "title": "Cómo crear un menú QR paso a paso | ArtOfMenu",
-      "description": "Cómo hacer un menú QR para tu restaurante o bar: monta la carta en el panel o pon tu PDF online el mismo día, imprime el código y cambia precios después.",
+      "description": "Cómo hacer un menú QR para su restaurante o bar: monte la carta en el panel o ponga su PDF online el mismo día, imprima el código y cambie precios después.",
       "eyebrow": "Paso a paso",
-      "h1": "Cómo crear un menú QR para tu local",
-      "lead": "Para crear un menú QR necesitas tu carta, un servicio que la publique online y un código impreso en cada mesa. Con ArtOfMenu te registras en el panel y montas la carta allí, o pones online el PDF que ya tienes el mismo día.",
-      "answer": "Crear un menú QR consiste en publicar la carta en internet y colocar en cada mesa un código QR que lleve a ella. Con ArtOfMenu puedes poner online tu PDF el mismo día, en cualquier plan, o montar la carta en vivo en el panel con fotos, precios y alérgenos, y después imprimir el código. El QR no cambia nunca: cuando cambias un precio o un plato, lo actualizas en la carta y las mesas lo ven al momento.",
+      "h1": "Cómo crear un menú QR para su local",
+      "lead": "Para crear un menú QR necesita su carta, un servicio que la publique online y un código impreso en cada mesa. Con ArtOfMenu se registra en el panel y monta la carta allí, o pone online el PDF que ya tiene el mismo día.",
+      "answer": "Crear un menú QR consiste en publicar la carta en internet y colocar en cada mesa un código QR que lleve a ella. Con ArtOfMenu puede poner online su PDF el mismo día, en cualquier plan, o montar la carta en vivo en el panel con fotos, precios y alérgenos, y después imprimir el código. El QR no cambia nunca: cuando cambia un precio o un plato, lo actualiza en la carta y las mesas lo ven al momento.",
       "sections": [
         {
-          "h2": "Lo que necesitas antes de empezar",
+          "h2": "Lo que necesita antes de empezar",
           "body": [
-            "Ten a mano la carta actual, mejor en PDF, con los precios al día. Reúne la información de alérgenos de cada plato, preguntando a cocina si hace falta. Guarda las fotos que tengas con el nombre de cada plato.",
-            "Puedes empezar con el PDF online y montar la carta en vivo poco a poco."
+            "Tenga a mano la carta actual, mejor en PDF, con los precios al día. Reúna la información de alérgenos de cada plato, preguntando a cocina si hace falta. Guarde las fotos que tenga con el nombre de cada plato.",
+            "Puede empezar con el PDF online y montar la carta en vivo poco a poco."
           ]
         },
         {
           "h2": "Del PDF o la foto a la carta online",
           "body": [
-            "Con ArtOfMenu subes el PDF de tu carta en cualquier plan y el QR lo abre ese mismo día; mientras el PDF está activo, los pedidos, las sugerencias y los precios del día quedan en pausa. Para la carta en vivo, añades secciones y platos en el panel. Si conectas ArtOfMenu en ChatGPT, te ayuda a convertir una foto o un PDF de la carta en platos, y tú apruebas los cambios en el panel.",
-            "Si quieres que la carta se abra en el dominio de tu local, configúralo en este momento, antes de imprimir el código."
+            "Con ArtOfMenu sube el PDF de su carta en cualquier plan y el QR lo abre ese mismo día; mientras el PDF está activo, los pedidos, las sugerencias y los precios del día quedan en pausa. Para la carta en vivo, añade secciones y platos en el panel. Si conecta ArtOfMenu en ChatGPT, le ayuda a convertir una foto o un PDF de la carta en platos, y usted aprueba los cambios en el panel.",
+            "Si quiere que la carta se abra en el dominio de su local, configúrelo en este momento, antes de imprimir el código."
           ]
         },
         {
@@ -1558,57 +1558,57 @@
             "Unos detalles evitan problemas el primer día."
           ],
           "bullets": [
-            "Imprímelo de al menos 3 × 3 cm en las mesas, y más grande si se va a escanear de lejos.",
-            "Usa contraste alto: código oscuro sobre fondo claro.",
-            "Evita acabados brillantes que reflejen la luz del techo o del sol.",
+            "Imprímalo de al menos 3 × 3 cm en las mesas, y más grande si se va a escanear de lejos.",
+            "Use contraste alto: código oscuro sobre fondo claro.",
+            "Evite acabados brillantes que reflejen la luz del techo o del sol.",
             "Un expositor de acrílico o una pegatina mate en la mesa aguantan bien el uso diario.",
-            "Añade debajo “Escanea para ver la carta”."
+            "Añada debajo “Escanea para ver la carta”."
           ]
         },
         {
           "h2": "Actualizar precios y platos sin cambiar el QR",
           "body": [
-            "El código de la mesa no cambia nunca. Cuando subes un precio, quitas un plato que se ha acabado o añades el especial del fin de semana, lo haces en la carta y el siguiente cliente que escanee ya lo ve."
+            "El código de la mesa no cambia nunca. Cuando sube un precio, quita un plato que se ha acabado o añade el especial del fin de semana, lo hace en la carta y el siguiente cliente que escanee ya lo ve."
           ]
         },
         {
           "h2": "Errores frecuentes al crear un menú QR",
           "body": [
-            "El más común es enlazar el código directamente a un archivo PDF guardado en una carpeta compartida. Cuando cambias el archivo, el enlace deja de funcionar y hay que reimprimir todos los códigos. Otro error es poner el código tan pequeño o en un rincón tan oscuro que el móvil no lo lee.",
-            "Y no te olvides de quien no usa el móvil: ten siempre una carta impresa para quien la pida, con los precios y los alérgenos."
+            "El más común es enlazar el código directamente a un archivo PDF guardado en una carpeta compartida. Cuando cambia el archivo, el enlace deja de funcionar y hay que reimprimir todos los códigos. Otro error es poner el código tan pequeño o en un rincón tan oscuro que el móvil no lo lee.",
+            "Y no se olvide de quien no usa el móvil: tenga siempre una carta impresa para quien la pida, con los precios y los alérgenos."
           ]
         }
       ],
       "steps": {
-        "h2": "Crear tu menú QR en siete pasos",
+        "h2": "Crear su menú QR en siete pasos",
         "items": [
           {
-            "t": "Reúne la carta",
-            "d": "PDF actual, precios al día, alérgenos de cada plato y las fotos que tengas."
+            "t": "Reúna la carta",
+            "d": "PDF actual, precios al día, alérgenos de cada plato y las fotos que tenga."
           },
           {
-            "t": "Monta la carta en el panel",
-            "d": "Regístrate y añade secciones y platos. Si la quieres online hoy, sube el PDF mientras tanto."
+            "t": "Monte la carta en el panel",
+            "d": "Regístrese y añada secciones y platos. Si la quiere online hoy, suba el PDF mientras tanto."
           },
           {
-            "t": "Revisa plato por plato",
-            "d": "Precio, descripción, alérgenos y foto. Corrige lo que haga falta."
+            "t": "Revise plato por plato",
+            "d": "Precio, descripción, alérgenos y foto. Corrija lo que haga falta."
           },
           {
-            "t": "Conecta tu dominio",
-            "d": "Para que la carta se abra con el nombre de tu local en la dirección."
+            "t": "Conecte su dominio",
+            "d": "Para que la carta se abra con el nombre de su local en la dirección."
           },
           {
-            "t": "Imprime el código QR",
+            "t": "Imprima el código QR",
             "d": "En un soporte mate y duradero, con buen contraste y tamaño suficiente."
           },
           {
-            "t": "Pruébalo en la mesa",
-            "d": "Escanéalo con varios móviles y con la luz real de la sala."
+            "t": "Pruébelo en la mesa",
+            "d": "Escanéelo con varios móviles y con la luz real de la sala."
           },
           {
-            "t": "Actualiza cuando quieras",
-            "d": "Cambia precios y platos en la carta; el QR de la mesa sigue igual."
+            "t": "Actualice cuando quiera",
+            "d": "Cambie precios y platos en la carta; el QR de la mesa sigue igual."
           }
         ]
       },
@@ -1621,15 +1621,15 @@
       "faq": [
         {
           "q": "¿Cuánto se tarda en crear un menú QR?",
-          "a": "Si ya tienes la carta en PDF, puedes ponerla online el mismo día con ArtOfMenu. Montar la carta en vivo con fotos y alérgenos de cada plato lleva algo más; la integración opcional con ChatGPT puede ayudarte a pasar el PDF a platos, que apruebas en el panel."
+          "a": "Si ya tiene la carta en PDF, puede ponerla online el mismo día con ArtOfMenu. Montar la carta en vivo con fotos y alérgenos de cada plato lleva algo más; la integración opcional con ChatGPT puede ayudarle a pasar el PDF a platos, que usted aprueba en el panel."
         },
         {
           "q": "¿Tengo que cambiar el QR cada vez que cambio la carta?",
-          "a": "No. El código de la mesa no cambia nunca. Cambias la carta en ArtOfMenu, ya sea un precio, un plato o una foto, y los clientes ven la versión nueva en el siguiente escaneo."
+          "a": "No. El código de la mesa no cambia nunca. Usted cambia la carta en ArtOfMenu, ya sea un precio, un plato o una foto, y los clientes ven la versión nueva en el siguiente escaneo."
         },
         {
           "q": "¿Qué tamaño debe tener el QR impreso?",
-          "a": "En las mesas, al menos unos 3 × 3 cm. Si el cliente lo va a escanear desde más lejos, como en una pared o en la entrada, hazlo más grande."
+          "a": "En las mesas, al menos unos 3 × 3 cm. Si el cliente lo va a escanear desde más lejos, como en una pared o en la entrada, hágalo más grande."
         },
         {
           "q": "¿Qué soporte uso para el QR de la mesa?",
@@ -1637,12 +1637,12 @@
         },
         {
           "q": "¿Necesito saber de diseño o de programación?",
-          "a": "No. Subes tus platos con sus fotos y la carta se presenta con el diseño de ArtOfMenu, o subes tu PDF y el QR lo abre tal cual. No hay que tocar código ni elegir plantillas, porque el diseño ya viene hecho."
+          "a": "No. Usted sube sus platos con sus fotos y la carta se presenta con el diseño de ArtOfMenu, o sube su PDF y el QR lo abre tal cual. No hay que tocar código ni elegir plantillas, porque el diseño ya viene hecho."
         }
       ],
       "cta": {
-        "h2": "Tu menú QR, el mismo día",
-        "lead": "Regístrate en el panel y pon tu carta online hoy mismo."
+        "h2": "Su menú QR, el mismo día",
+        "lead": "Regístrese en el panel y ponga su carta online hoy mismo."
       },
       "related": [
         "pricing",

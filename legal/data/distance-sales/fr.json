@@ -1,9 +1,9 @@
 {
   "key": "distance-sales",
-  "version": "1.1",
+  "version": "1.2",
   "locale": "fr",
   "title": "Contrat de vente à distance",
-  "effective": "2026-11-24",
+  "effective": "2026-11-27",
   "summary": "Le présent contrat régit les conditions d'achat en ligne des abonnements Art of Menu sur app.artofmenu.com. Il entre en vigueur lorsqu'il est accepté électroniquement lors de l'étape de paiement.",
   "sections": [
     {
@@ -61,7 +61,7 @@
       "heading": "2. Objet du contrat",
       "blocks": [
         {
-          "p": "Le présent contrat a pour objet les droits et obligations des parties relatifs à l'achat en ligne par l'Acheteur de la formule de son choix du logiciel Art of Menu appartenant au Vendeur, pour l'établissement et la période qu'il a choisis. Les conditions d'utilisation détaillées du service figurent dans le [Contrat de service pour les établissements](doc:business-terms), qui fait partie intégrante du présent contrat."
+          "p": "Le présent contrat a pour objet les droits et obligations des parties relatifs à l'achat en ligne par l'Acheteur d'un abonnement principal à la formule de son choix du logiciel Art of Menu appartenant au Vendeur ou d'un abonnement de succursale supplémentaire, pour la période qu'il a choisie. Les conditions d'utilisation détaillées du service figurent dans le [Contrat de service pour les établissements](doc:business-terms), qui fait partie intégrante du présent contrat."
         }
       ]
     },
@@ -70,30 +70,35 @@
       "heading": "3. Service, prix et paiement",
       "blocks": [
         {
-          "p": "La formule, le nombre d'établissements, la période, le prix total toutes taxes comprises et le mode de paiement du service acheté sont indiqués sur l'écran de paiement et dans l'e-mail de confirmation envoyé à l'Acheteur. Les prix catalogue par établissement à la date d'entrée en vigueur du présent contrat sont les suivants :"
+          "p": "Le type d'abonnement acheté (abonnement principal ou abonnement de succursale supplémentaire), la formule, la succursale, la période, le prix total toutes taxes comprises et le mode de paiement sont indiqués sur l'écran de paiement et dans l'e-mail de confirmation envoyé à l'Acheteur. Chaque entreprise dispose d'un seul abonnement principal, qui couvre sa première succursale au prix de la formule choisie. Chaque succursale supplémentaire fait l'objet de son propre abonnement de succursale supplémentaire, facturé au prix de la formule Menu pour la périodicité mensuelle ou annuelle choisie lors de l'ajout de la succursale. Si l'abonnement principal est mensuel, les abonnements de succursale supplémentaire ne peuvent être que mensuels ; s'il est annuel, un abonnement de succursale supplémentaire peut être mensuel ou annuel. Si l'abonnement principal passe d'une périodicité annuelle à une périodicité mensuelle, les abonnements de succursale supplémentaire annuels deviennent mensuels à leur propre renouvellement suivant. Toutes les succursales utilisent la formule de l'abonnement principal. Les prix catalogue à la date d'entrée en vigueur du présent contrat sont les suivants :"
         },
         {
           "table": {
             "head": [
-              "Formule",
-              "Mensuel (par établissement)",
-              "Annuel (par établissement)"
+              "Abonnement",
+              "Mensuel",
+              "Annuel"
             ],
             "rows": [
               [
-                "Menu",
+                "Abonnement principal – Menu",
                 "399 TRY / 9 € / 12 $",
                 "3 990 TRY / 90 € / 120 $"
               ],
               [
-                "Order",
+                "Abonnement principal – Order",
                 "999 TRY / 29 € / 35 $",
                 "9 990 TRY / 290 € / 350 $"
               ],
               [
-                "Smart",
+                "Abonnement principal – Smart",
                 "1 999 TRY / 59 € / 69 $",
                 "19 990 TRY / 590 € / 690 $"
+              ],
+              [
+                "Abonnement de succursale supplémentaire (par succursale, toutes formules)",
+                "399 TRY / 9 € / 12 $",
+                "3 990 TRY / 90 € / 120 $"
               ]
             ]
           }
@@ -101,9 +106,14 @@
         {
           "ul": [
             "Le paiement est effectué par carte de crédit ou de débit via l'infrastructure de l'établissement de paiement agréé iyzico. Les données de carte ne sont pas conservées dans les systèmes du Vendeur.",
-            "L'abonnement est renouvelé automatiquement pour la même durée jusqu'à sa résiliation, et le prix de chaque nouvelle période est prélevé sur la carte enregistrée.",
-            "La facture est émise par voie électronique avec les informations de facturation renseignées par l'Acheteur dans le panneau.",
-            "Les modifications de prix sont notifiées au moins 30 jours à l'avance et s'appliquent à compter du premier renouvellement suivant la notification."
+            "L'abonnement principal et chaque abonnement de succursale supplémentaire sont renouvelés automatiquement pour la même durée, chacun à sa propre date de renouvellement, jusqu'à leur résiliation, et le prix de chaque nouvelle période est prélevé sur la carte enregistrée.",
+            "Un abonnement de succursale supplémentaire est prélevé en totalité lors de l'ajout de la succursale, sans calcul au prorata.",
+            "Si le paiement d'un abonnement de succursale supplémentaire échoue, seule cette succursale est restreinte ou suspendue et les autres succursales continuent de fonctionner ; si le paiement de l'abonnement principal échoue, toutes les succursales sont concernées.",
+            "Le passage à une formule supérieure ou inférieure s'effectue dans l'abonnement principal, s'applique à toutes les succursales et ne modifie que le prix de l'abonnement principal, dans les conditions prévues par le Contrat de service pour les établissements.",
+            "L'abonnement principal et chaque abonnement de succursale supplémentaire sont prélevés et facturés séparément ; la ligne de facture d'un abonnement de succursale supplémentaire indique le nom de la succursale et précise qu'il s'agit d'un abonnement de succursale supplémentaire au prix de la formule Menu. Les factures sont émises par voie électronique avec les informations de facturation renseignées par l'Acheteur dans le panneau.",
+            "Une formule offerte par le Vendeur à une succursale ne s'applique qu'à cette succursale pendant la période offerte ; elle ne modifie ni la formule ni le prix de l'abonnement principal, ni les autres succursales, et aucun paiement n'est perçu à ce titre.",
+            "Les modifications de prix sont notifiées au moins 30 jours à l'avance et s'appliquent à compter du premier renouvellement suivant la notification.",
+            "Pour l'Acheteur qui détenait un abonnement avant la publication de la présente version, les modifications qu'elle contient s'appliquent 30 jours après leur notification à l'Acheteur ; pour les nouveaux Acheteurs, elles s'appliquent dès l'acceptation. La transition des abonnements existants vers ce modèle est régie par le Contrat de service pour les établissements et n'augmente pas le montant payé par l'Acheteur."
           ]
         }
       ]
@@ -113,7 +123,7 @@
       "heading": "4. Exécution du service (livraison)",
       "blocks": [
         {
-          "p": "Le service est exécuté par voie électronique ; aucune livraison physique n'a lieu. Dès la confirmation du paiement, la formule choisie est activée pour l'établissement concerné dans le compte de l'Acheteur sur [app.artofmenu.com](https://app.artofmenu.com). Les détails figurent dans les [Conditions de livraison et de remboursement](doc:delivery-returns)."
+          "p": "Le service est exécuté par voie électronique ; aucune livraison physique n'a lieu. Dès la confirmation du paiement, l'abonnement acheté (abonnement principal ou abonnement de succursale supplémentaire) est activé dans le compte de l'Acheteur sur [app.artofmenu.com](https://app.artofmenu.com). Les détails figurent dans les [Conditions de livraison et de remboursement](doc:delivery-returns)."
         }
       ]
     },
@@ -134,7 +144,7 @@
       "heading": "6. Résiliation et remboursement",
       "blocks": [
         {
-          "p": "L'Acheteur peut résilier son abonnement à tout moment depuis le panneau ; la résiliation prend effet à la fin de la période payée. En règle générale, le prix d'une période commencée n'est pas remboursé. En cas de prélèvement erroné ou en double, d'impossibilité d'activer le service ou de résiliation du contrat par le Vendeur sans faute de l'Acheteur, le remboursement est effectué sur la carte utilisée pour le paiement. Les détails figurent dans les [Conditions de livraison et de remboursement](doc:delivery-returns). **Garantie de satisfaction de 30 jours :** pour le premier abonnement payant d'un établissement, si le remboursement est demandé à l'équipe d'assistance ou à hello@goktigin.com dans les 30 jours suivant le premier paiement, le premier paiement est intégralement remboursé et l'abonnement prend fin. La garantie s'applique une seule fois par établissement et uniquement au premier paiement ; elle ne couvre ni les renouvellements, ni les succursales supplémentaires, ni les passages à une formule supérieure."
+          "p": "L'Acheteur peut résilier à tout moment depuis le panneau l'abonnement principal ou, séparément, tout abonnement de succursale supplémentaire ; la résiliation prend effet à la fin de la période payée de l'abonnement concerné. Les abonnements de succursale supplémentaire ne peuvent subsister sans l'abonnement principal : la résiliation de l'abonnement principal entraîne la résiliation de tous les abonnements de succursale supplémentaire, qui ne sont pas renouvelés. Lorsque la période payée de l'abonnement principal prend fin, le service cesse également pour toutes les succursales supplémentaires ; la durée prépayée restant à courir sur un abonnement de succursale supplémentaire après cette date n'est pas remboursée et est perdue (sous réserve de la garantie de satisfaction de 30 jours ci-dessous). En règle générale, le prix d'une période commencée n'est pas remboursé. En cas de prélèvement erroné ou en double, d'impossibilité d'activer le service ou de résiliation du contrat par le Vendeur sans faute de l'Acheteur, le remboursement est effectué sur la carte utilisée pour le paiement. Les détails figurent dans les [Conditions de livraison et de remboursement](doc:delivery-returns). **Garantie de satisfaction de 30 jours :** si l'Acheteur n'est pas satisfait du service dans les 30 jours suivant le premier paiement de l'entreprise et demande un remboursement à l'équipe d'assistance ou à hello@goktigin.com dans ce délai, tous les paiements effectués au cours de cette période de 30 jours (y compris l'abonnement principal, les abonnements de succursale supplémentaire et les passages à une formule supérieure) sont intégralement remboursés et les abonnements prennent fin. La garantie s'applique une seule fois par entreprise et ne couvre pas les paiements effectués plus de 30 jours après le premier paiement."
         }
       ]
     },
@@ -184,7 +194,7 @@
       "heading": "11. Entrée en vigueur",
       "blocks": [
         {
-          "p": "Le présent contrat entre en vigueur lorsque l'Acheteur l'accepte électroniquement lors de l'étape de paiement et que le paiement est effectué. Les enregistrements électroniques du Vendeur font foi en cas de litige."
+          "p": "Le présent contrat entre en vigueur lorsque l'Acheteur l'accepte électroniquement lors de l'étape de paiement et que le paiement est effectué. Les enregistrements électroniques du Vendeur font foi en cas de litige. Pour l'Acheteur qui détenait un abonnement avant la présente version, les modifications qu'elle contient s'appliquent 30 jours après leur notification à l'Acheteur."
         }
       ]
     }

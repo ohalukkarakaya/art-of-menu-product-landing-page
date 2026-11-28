@@ -1,9 +1,9 @@
 {
   "key": "delivery-returns",
-  "version": "1.1",
+  "version": "1.2",
   "locale": "tr",
   "title": "Teslimat ve İade Şartları",
-  "effective": "2026-11-24",
+  "effective": "2026-11-27",
   "summary": "Art of Menu dijital bir abonelik hizmetidir. Fiziksel teslimat ve kargo yoktur; hizmet ödeme onaylandığı anda hesabınızda kullanıma açılır.",
   "sections": [
     {
@@ -11,7 +11,10 @@
       "heading": "1. Hizmetin Niteliği",
       "blocks": [
         {
-          "p": "Art of Menu, Göktigin Bilişim Teknoloji Ltd. Şti. (“Şirket”) tarafından restoran, kafe ve bar gibi işletmelere abonelik esasıyla sunulan bir bulut yazılımıdır. Satın alınan şey, seçilen paketin seçilen şube için belirli bir dönem (aylık veya yıllık) boyunca kullanım hakkıdır. Fiziksel ürün satışı yapılmaz."
+          "p": "Art of Menu, Göktigin Bilişim Teknoloji Ltd. Şti. (“Şirket”) tarafından restoran, kafe ve bar gibi işletmelere abonelik esasıyla sunulan bir bulut yazılımıdır. Satın alınan şey, seçilen paketin belirli bir dönem (aylık veya yıllık) boyunca kullanım hakkıdır: ana abonelik işletmenin ilk şubesini kapsar ve bütün şubelerin paketini belirler; her ek şube aboneliği ise bu paketle bir şube daha ekler. Fiziksel ürün satışı yapılmaz."
+        },
+        {
+          "p": "Bu şartlar, yeni müşteriler için kabul edildikleri anda; bu sürümden önce aboneliği bulunan müşteriler için ise kendilerine bildirildiği tarihten 30 gün sonra uygulanır."
         }
       ]
     },
@@ -22,7 +25,7 @@
         {
           "ul": [
             "**Teslimat yöntemi:** Hizmet elektronik ortamda, [app.artofmenu.com](https://app.artofmenu.com) adresindeki panel üzerinden sunulur. Kargo, kurye veya fiziksel gönderim yoktur ve teslimat ücreti alınmaz.",
-            "**Teslimat süresi:** Ödeme onaylandığı anda seçilen paket ilgili şube için kullanıma açılır. Ödeme onayı ve fatura, hesapta kayıtlı e-posta adresine gönderilir.",
+            "**Teslimat süresi:** Ödeme onaylandığı anda satın alınan abonelik (ana abonelik veya ek şube aboneliği) kullanıma açılır. Ödeme onayı ve fatura, hesapta kayıtlı e-posta adresine gönderilir.",
             "**Teslimat adresi:** Hizmet, ödemeyi yapan işletmenin Art of Menu hesabına tanımlanır.",
             "**Aksaklık:** Ödeme alındığı halde paket açılmazsa [hello@goktigin.com](mailto:hello@goktigin.com) adresine veya +90 554 238 70 07 numarasına başvurabilirsiniz. Sorun en geç 1 iş günü içinde giderilir; giderilemezse ödeme iade edilir."
           ]
@@ -47,10 +50,12 @@
       "blocks": [
         {
           "ul": [
-            "Abonelik, panelde **Abonelik** ekranından istenildiği zaman iptal edilebilir.",
+            "Ana abonelik ve her ek şube aboneliği, panelde **Abonelik** ekranından istenildiği zaman ayrı ayrı iptal edilebilir; örneğin şube kapandığında yalnızca o şubenin ek şube aboneliği iptal edilebilir.",
             "İptal, ödenmiş dönemin sonunda geçerli olur; o tarihe kadar hizmet kullanılmaya devam eder ve sonraki dönem için ücret alınmaz.",
             "İptal edilen abonelik, dönem bitmeden geri alınabilir.",
-            "Alt pakete geçiş de dönem sonunda geçerli olur."
+            "Ek şube abonelikleri ana abonelik olmadan devam edemez. Ana aboneliğin iptali bütün ek şube aboneliklerini de iptal eder ve bunlar yenilenmez. Ana aboneliğin ödenmiş dönemi sona erdiğinde bütün ek şubelerde de hizmet durur; ek şube aboneliklerinin bu tarihten sonraya kalan peşin ödenmiş süresi iade edilmez ve yok sayılır. Bu kural, 5. bölümdeki 30 gün memnuniyet garantisini etkilemez.",
+            "Alt pakete geçiş ana abonelik üzerinden yapılır, bütün şubelere uygulanır ve o da ana aboneliğin dönem sonunda geçerli olur.",
+            "Ana abonelik aylık ise ek şube abonelikleri yalnızca aylık olabilir; ana abonelik yıllık ise ek şube aboneliği aylık veya yıllık olabilir. Ana abonelik yıllıktan aylığa geçerse yıllık ek şube abonelikleri kendi bir sonraki yenilemelerinde aylık döneme geçer."
           ]
         }
       ]
@@ -67,7 +72,7 @@
             "aynı dönem için birden fazla veya hatalı tutarda tahsilat yapılmışsa: fazla tahsil edilen tutarın tamamı;",
             "ödeme alındığı halde hizmet 2. bölümde belirtilen sürede kullanıma açılamamışsa: ödenen tutarın tamamı;",
             "Şirket, alıcının kusuru olmaksızın sözleşmeyi sona erdirirse: ödenmiş ve kullanılmamış süreye ait ücret;",
-            "işletmenin ilk ücretli aboneliğinde, ilk ödemenin yapıldığı tarihten itibaren 30 gün içinde iade talep edilirse (30 gün memnuniyet garantisi): ilk ödemenin tamamı; abonelik sona erer. Garanti her işletme için bir kez ve yalnızca ilk ödeme için geçerlidir; yenileme, ek şube ve paket yükseltme ödemelerini kapsamaz;",
+            "işletmenin ilk ödemesinden itibaren 30 gün içinde hizmetten memnun kalınmaz ve bu süre içinde iade talep edilirse (30 gün memnuniyet garantisi): bu 30 günlük süre içinde yapılan bütün ödemelerin (ana abonelik, ek şube abonelikleri ve paket yükseltmeleri dahil) tamamı; abonelikler sona erer. Garanti her işletme için bir kez geçerlidir ve ilk ödemeden itibaren 30 gün geçtikten sonra yapılan ödemeleri kapsamaz;",
             "emredici mevzuatın iadeyi zorunlu kıldığı diğer haller."
           ]
         },

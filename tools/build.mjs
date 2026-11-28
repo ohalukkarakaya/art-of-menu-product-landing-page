@@ -25,7 +25,7 @@ const GUIDES = new Set(["restaurant-sales", "bar-sales", "cafe-sales", "menu-eng
 const UPDATED = { tr: "Güncellendi", en: "Updated", de: "Aktualisiert", es: "Actualizado", it: "Aggiornato", fr: "Mis à jour" };
 const TEAM = { tr: "ArtOfMenu ekibi", en: "The ArtOfMenu team", de: "Das ArtOfMenu-Team", es: "El equipo de ArtOfMenu", it: "Il team di ArtOfMenu", fr: "L'équipe ArtOfMenu" };
 const TABLE = { tr: "Masa", en: "Table", de: "Tisch", es: "Mesa", it: "Tavolo", fr: "Table" };
-const HOW = { tr: "Nasıl çalıştığını görün", en: "See how it works", de: "So funktioniert es", es: "Mira cómo funciona", it: "Guarda come funziona", fr: "Voir comment ça marche" };
+const HOW = { tr: "Nasıl çalıştığını görün", en: "See how it works", de: "So funktioniert es", es: "Vea cómo funciona", it: "Veda come funziona", fr: "Voir comment ça marche" };
 
 // Pictures: one for each page's hero, one for each feature card
 const HERO = {
@@ -112,8 +112,8 @@ function app(l) {
     offers: ["menu", "order", "smart"].map((p) => ({
       "@type": "Offer", name: p[0].toUpperCase() + p.slice(1), price: String(PRICES[cur][p]), priceCurrency: cur,
       availability: "https://schema.org/PreOrder", description: t(`p.${p}.tag`),
-      // a subscription per branch, billed monthly: not a one-off price
-      priceSpecification: { "@type": "UnitPriceSpecification", price: String(PRICES[cur][p]), priceCurrency: cur, billingDuration: "P1M", unitText: "per branch per month" },
+      // the main subscription, billed monthly: covers the first branch; each extra branch is its own subscription at the Menu price
+      priceSpecification: { "@type": "UnitPriceSpecification", price: String(PRICES[cur][p]), priceCurrency: cur, billingDuration: "P1M", unitText: "per business per month, first branch included" },
     })),
   };
 }
@@ -485,7 +485,9 @@ function llms() {
     "- Privacy: no cookies, persistent IDs or stored IPs for guests; prices are never shared between businesses. Cancel in one step.",
     "- What it is not: not a POS or payment terminal (it takes no payments), no free plan or trial, no ready-made themes or design service.",
     "",
-    "## Plans (per branch, per month; yearly = 12 months for the price of 10)",
+    "## Plans (per business, per month; yearly = 12 months for the price of 10)",
+    "",
+    "A business buys one main subscription on one plan; it covers the first branch. Each additional branch is its own subscription at the Menu plan price (399 TRY / €9 / $12 a month, or 3,990 TRY / €90 / $120 a year), cancellable on its own. If the main subscription is monthly, additional branches are billed monthly; if it is yearly, each additional branch can be billed monthly or yearly. Every branch gets the main plan's features; upgrading the plan upgrades all branches and changes only the main subscription's price.",
     "",
     "- Menu: 399 TRY in Turkey, €9 in Europe, $12 elsewhere. " + en("p.menu.tag") + ".",
     "- Order: 999 TRY, €29, $35. " + en("p.order.tag") + ".",

@@ -1,9 +1,9 @@
 {
   "key": "business-terms",
-  "version": "1.1",
+  "version": "1.2",
   "locale": "tr",
   "title": "Art of Menu İşletme Hizmet Sözleşmesi",
-  "effective": "2026-11-24",
+  "effective": "2026-11-27",
   "summary": "Bu sözleşme, Göktigin Bilişim Teknoloji Ltd. Şti.'nin Art of Menu adıyla sunduğu dijital menü ve sipariş yönetim yazılımını kullanan işletmeler için geçerlidir. Hizmetin kapsamını, tarafların sorumluluklarını, abonelik, ödeme, otomatik yenileme ve iptal koşullarını düzenler. Veri İşleme Sözleşmesi ve Kurumsal Değerler, Kabul Edilebilir Kullanım ve Marka İtibarı Politikası bu sözleşmenin bağlayıcı ekleridir.",
   "sections": [
     { "id": "parties", "heading": "1. Taraflar", "blocks": [
@@ -20,7 +20,9 @@
         "**Garson:** Müşteri'nin panelde tanımladığı ve garson ekranını kişisel bağlantı veya QR kod ile kullanan çalışan.",
         "**Misafir:** Müşteri'nin işletmesinde menüyü görüntüleyen veya sipariş veren kişi. Misafirler Art of Menu'ye üye olmaz ve Şirket ile sözleşme ilişkisi kurmaz.",
         "**İçerik:** Müşteri'nin Hizmet'e yüklediği veya Hizmet aracılığıyla oluşturduğu menü metinleri, ürün bilgileri, fiyatlar, fotoğraflar, logolar ve diğer veriler.",
-        "**Abonelik Dönemi:** Bir şube için aylık veya yıllık olarak seçilen ve peşin ücretlendirilen hizmet dönemi."
+        "**Ana Abonelik:** Müşteri'nin paketini ve aylık veya yıllık dönemini seçtiği, Müşteri'nin ilk şubesini kapsayan tek abonelik.",
+        "**Ek Şube Aboneliği:** İlk şubeden sonraki her şube için ayrıca başlatılan; kendi aylık veya yıllık dönemi, yenileme tarihi ve iptali olan abonelik.",
+        "**Abonelik Dönemi:** Ana Abonelik'in veya bir Ek Şube Aboneliği'nin aylık ya da yıllık olan ve peşin ücretlendirilen hizmet dönemi."
       ]}
     ]},
     { "id": "subject", "heading": "3. Sözleşmenin Konusu ve Müşteri'nin Misafirlerine Karşı Sorumluluğu", "blocks": [
@@ -43,7 +45,7 @@
       { "p": "Müşteri, Kullanıcı şifrelerinin gizliliğinden ve Hizmet'e eriştiği cihazların güvenliğinden sorumludur. Yetkisiz kullanım şüphesini gecikmeden [hello@goktigin.com](mailto:hello@goktigin.com) adresine bildirir." }
     ]},
     { "id": "plans", "heading": "5. Paketler", "blocks": [
-      { "p": "Hizmet; Menu, Order ve Smart paketleriyle sunulur. Paket her şube için ayrı seçilir ve paket özellikleri yalnızca o şubede kullanılır." },
+      { "p": "Hizmet; Menu, Order ve Smart paketleriyle sunulur. Paket Ana Abonelik'te seçilir ve Müşteri'nin bütün şubelerinde geçerlidir; paket özellikleri her şubede kullanılabilir." },
       { "p": "**Menu** paketi şunları içerir:" },
       { "ul": [
         "şube başına bir QR kod ve menü bağlantısıyla dijital QR menü;",
@@ -121,8 +123,9 @@
       { "p": "Misafirlerine ve çalışanlarına karşı aydınlatma yükümlülüğünü Müşteri yerine getirir. Müşteri, paneldeki misafir aydınlatma bilgileri alanını doldurarak kimlik ve iletişim bilgilerinin misafir gizlilik sayfasında gösterilmesini sağlayabilir. Misafir menüsünde kullanılan teknolojiler [Çerez ve Benzeri Teknolojiler Politikası](doc:cookies)'nda açıklanmıştır." }
     ]},
     { "id": "subscription", "heading": "13. Abonelik, Ücretler ve Ödeme", "blocks": [
-      { "p": "**Şube başına ücret.** Ücretler her şube için seçilen pakete ve döneme göre ayrı ayrı hesaplanır. Aynı tüzel kişiye ait bütün şubeler tek bir fatura hesabında ve ortak bir fatura döneminde toplanır. Her dönem için şube başına ayrı satırlar içeren tek fatura düzenlenir." },
-      { "p": "**Fiyatlar.** Yıllık ücret, aylık ücretin 10 katıdır. Bu Sözleşme'nin yürürlük tarihindeki şube başı liste fiyatları şunlardır:" },
+      { "p": "**Ana Abonelik ve Ek Şube Abonelikleri.** Müşteri'nin tek bir Ana Aboneliği olur; Ana Abonelik, Müşteri'nin ilk şubesini seçilen paketin liste fiyatıyla kapsar. Sonraki her şube kendi Ek Şube Aboneliği ile kapsanır; Müşteri'nin birden fazla Ek Şube Aboneliği olabilir. Ek Şube Aboneliği, şube eklenirken aşağıdaki dönem kuralına uygun olarak seçilen aylık veya yıllık döneme ait Menu paketi liste fiyatıyla ücretlendirilir. Bütün şubeler Ana Abonelik'in paketini ve özelliklerini kullanır; Ana Abonelik'te üst pakete geçildiğinde bütün şubeler de üst pakete geçer. Ana Abonelik olmadan Ek Şube Aboneliği bulunamaz. Aynı tüzel kişiye ait bütün abonelikler tek bir fatura hesabında toplanır; ancak her abonelik ayrı ayrı tahsil edilir ve faturalandırılır." },
+      { "p": "**Dönem kuralı.** Ana Abonelik aylık ise Ek Şube Abonelikleri yalnızca aylık olabilir. Ana Abonelik yıllık ise her Ek Şube Aboneliği aylık veya yıllık olarak seçilebilir. Ana Abonelik yıllık dönemden aylık döneme geçerse yıllık Ek Şube Abonelikleri, kendi bir sonraki yenileme tarihlerinde aylık döneme geçer." },
+      { "p": "**Fiyatlar.** Yıllık ücret, aylık ücretin 10 katıdır. Bu Sözleşme'nin yürürlük tarihindeki liste fiyatları aşağıdadır. Ana Abonelik seçilen paketin fiyatıyla; her Ek Şube Aboneliği ise Ana Abonelik hangi pakette olursa olsun kendi dönemine ait Menu paketi fiyatıyla ücretlendirilir:" },
       { "table": {
         "head": ["Paket", "Dönem", "Türkiye (TRY, KDV dahil)", "Avrupa (EUR, vergiler hariç)", "Diğer ülkeler (USD, vergiler hariç)"],
         "rows": [
@@ -131,14 +134,18 @@
           ["Order", "Aylık", "999 TL", "29 €", "35 $"],
           ["Order", "Yıllık", "9.990 TL", "290 €", "350 $"],
           ["Smart", "Aylık", "1.999 TL", "59 €", "69 $"],
-          ["Smart", "Yıllık", "19.990 TL", "590 €", "690 $"]
+          ["Smart", "Yıllık", "19.990 TL", "590 €", "690 $"],
+          ["Ek Şube Aboneliği (tüm paketler)", "Aylık", "399 TL", "9 €", "12 $"],
+          ["Ek Şube Aboneliği (tüm paketler)", "Yıllık", "3.990 TL", "90 €", "120 $"]
         ]
       }},
       { "p": "**Para birimi ve vergiler.** Para birimi Müşteri'nin bulunduğu ülkeye göre belirlenir ve ödeme ekranında gösterilir. Türkiye fiyatlarına %20 KDV dahildir. Avrupa fiyatları nettir; uygulanabilir katma değer vergisi ödeme ekranında ayrıca gösterilir. Geçerli bir KDV kimlik numarası bildiren Müşteriler için, mevzuatın öngördüğü hallerde vergi Müşteri tarafından beyan edilir (reverse charge). Diğer ülkelerdeki fiyatlar nettir; Müşteri'nin ülkesinde uygulanan satış vergisi veya benzeri vergiler varsa ödeme ekranında gösterilir veya Müşteri tarafından ödenir. Kartı çıkaran bankanın uyguladığı kur farkı ve masraflar Müşteri'ye aittir." },
-      { "p": "**Ücretsiz deneme yoktur.** İlk Abonelik Dönemi'nin ücreti abonelik başlatılırken tahsil edilir. İlk tahsilat başarısız olursa abonelik başlamaz." },
-      { "p": "**Otomatik yenileme ve tahsilat yetkisi.** Abonelik, iptal edilinceye kadar aynı süreyle kendiliğinden yenilenir. Müşteri, abonelik başlatırken ayrıca onay vererek Şirket'in, kayıtlı kartından her yeni Abonelik Dönemi'nin başında o dönemin ücretini ve vergilerini, Şirket'in çalıştığı lisanslı ödeme hizmet sağlayıcısı aracılığıyla her seferinde ayrıca onay almadan tahsil etmesine izin verir. Bu yetki, abonelik iptal edildiğinde veya hesap kapatıldığında sonraki dönemler için sona erer." },
-      { "p": "**Paket değişikliği ve yeni şube.** Dönem içinde üst pakete geçiş veya yeni şube eklenmesi hemen uygulanır; kalan gün sayısına göre oranlanan ücret farkı bir sonraki faturaya eklenir. Alt pakete geçiş, içinde bulunulan dönemin sonunda geçerli olur ve bu nedenle ücret iadesi yapılmaz." },
-      { "p": "**Başarısız tahsilat.** Yenileme ücreti tahsil edilemezse aşağıdaki süreç uygulanır. Günler, yenileme tarihinden itibaren sayılır:" },
+      { "p": "**Ücretsiz deneme yoktur.** Her aboneliğin ilk Abonelik Dönemi'nin ücreti, o abonelik başlatılırken tahsil edilir. İlk tahsilat başarısız olursa ilgili abonelik başlamaz." },
+      { "p": "**Otomatik yenileme ve tahsilat yetkisi.** Ana Abonelik ve her Ek Şube Aboneliği, iptal edilinceye kadar her biri kendi yenileme tarihinde aynı süreyle kendiliğinden yenilenir. Müşteri, bir abonelik başlatırken ayrıca onay vererek Şirket'in, kayıtlı kartından her yeni Abonelik Dönemi'nin başında o dönemin ücretini ve vergilerini, Şirket'in çalıştığı lisanslı ödeme hizmet sağlayıcısı aracılığıyla her seferinde ayrıca onay almadan tahsil etmesine izin verir. Bu yetki, bir aboneliğin sonraki dönemleri için o abonelik iptal edildiğinde veya hesap kapatıldığında sona erer." },
+      { "p": "**Paket değişikliği.** Üst veya alt pakete geçiş Ana Abonelik üzerinden yapılır ve bütün şubelere uygulanır; yalnızca Ana Abonelik'in ücreti değişir, Ek Şube Aboneliklerinin ücreti etkilenmez. Dönem içinde üst pakete geçiş hemen uygulanır; Ana Abonelik'in içinde bulunulan döneminde kalan gün sayısına göre oranlanan ücret farkı bir sonraki faturaya eklenir. Alt pakete geçiş, Ana Abonelik'in içinde bulunulan döneminin sonunda geçerli olur ve bu nedenle ücret iadesi yapılmaz." },
+      { "p": "**Yeni şube.** Yeni şube, bir Ek Şube Aboneliği başlatılarak eklenir. Bu aboneliğin ilk Abonelik Dönemi'nin ücretinin tamamı, kalan gün hesabı yapılmaksızın şube eklenirken tahsil edilir; abonelik bundan sonra kendi tarihinde yenilenir." },
+      { "p": "**Yürürlük ve mevcut aboneliklerin geçişi.** Sözleşme'nin bu sürümü, yeni Müşteriler için kabul edildiği anda yürürlüğe girer. Bu sürüm yayımlanmadan önce ücretli aboneliği bulunan Müşteriler için bu sürümdeki değişiklikler, Müşteri'ye e-posta ve panel üzerinden bildirildiği tarihten 30 gün sonra yürürlüğe girer; o tarihe kadar önceki sürümün koşulları uygulanmaya devam eder. Değişiklikleri kabul etmeyen Müşteri, bu süre içinde aboneliğini iptal edebilir. Değişikliklerin yürürlüğe girdiği tarihte mevcut şube aboneliklerindeki en yüksek paket Ana Abonelik'in paketi olur ve bütün şubelerde uygulanır; bu paketteki aboneliklerden biri Ana Abonelik olur, diğer şube abonelikleri ise yenileme tarihlerini ve dönemlerini koruyarak Ek Şube Aboneliğine dönüşür ve ücretleri bir sonraki yenilemelerinden itibaren kendi dönemlerine ait Menu paketi liste fiyatı olur. Ana Abonelik aylık ise yıllık Ek Şube Abonelikleri, kendi bir sonraki yenileme tarihlerinde aylık döneme geçer. Bu geçiş, Müşteri'nin ödediği tutarı artırmaz." },
+      { "p": "**Başarısız tahsilat.** Bir aboneliğin yenileme ücreti tahsil edilemezse aşağıdaki süreç uygulanır. Tahsil edilemeyen ücret bir Ek Şube Aboneliği'ne aitse süreç yalnızca ilgili şubeye uygulanır ve diğer şubeler çalışmaya devam eder; Ana Abonelik'e aitse süreç bütün şubelere uygulanır. Günler, yenileme tarihinden itibaren sayılır:" },
       { "ul": [
         "0–6. gün (gecikme): Hizmet'in tamamı çalışmaya devam eder ve Müşteri bilgilendirilir.",
         "Tahsilat 1., 3., 5. ve 7. günlerde, ardından üç günde bir yeniden denenir.",
@@ -147,12 +154,13 @@
         "Ödeme yapıldığında Hizmet ödenen pakete göre yeniden açılır. Bu süreç boyunca veriler silinmez."
       ]},
       { "p": "Askı durumu devam ederse Şirket, e-posta ile bildirerek Sözleşme'yi feshedebilir. Bu durumda [Askıya Alma ve Fesih](doc:business-terms#termination) bölümündeki hesap kapatma hükümleri uygulanır." },
-      { "p": "**İptal.** Müşteri aboneliğini istediği zaman panelden iptal edebilir. İptal, ödenmiş dönemin sonunda geçerli olur; o tarihe kadar Hizmet kullanılabilir ve iptal geri alınabilir. İptal sırasında kısa bir iptal nedeni sorulur." },
-      { "p": "**İade.** Başlamış bir Abonelik Dönemi'nin ücreti, kalan süre için de iade edilmez. Emredici hukukun iadeyi zorunlu kıldığı haller ve Şirket'in iade yapmaya karar verdiği haller saklıdır. Şirket, Müşteri'nin kusuru olmaksızın Sözleşme'yi sona erdirirse ödenmiş ve kullanılmamış süreye ait ücreti iade eder. **30 gün memnuniyet garantisi:** İşletmenin ilk ücretli aboneliğinde, ilk ödemenin yapıldığı tarihten itibaren 30 gün içinde destek ekibinden veya hello@goktigin.com adresinden iade talep edilirse ilk ödemenin tamamı iade edilir ve abonelik sona erer. Garanti her işletme için bir kez ve yalnızca ilk ödeme için geçerlidir; yenileme, ek şube ve paket yükseltme ödemelerini kapsamaz." },
+      { "p": "**İptal.** Müşteri, Ana Abonelik'i veya herhangi bir Ek Şube Aboneliği'ni (örneğin şube kapandığında) ayrı olarak istediği zaman panelden iptal edebilir. İptal, ilgili aboneliğin ödenmiş döneminin sonunda geçerli olur; o tarihe kadar Hizmet kullanılabilir ve iptal geri alınabilir. Bir Ek Şube Aboneliği'nin iptali yalnızca ilgili şubeyi etkiler; Ana Abonelik'in sona ermesinin sonuçları aşağıda düzenlenmiştir. İptal sırasında kısa bir iptal nedeni sorulur." },
+      { "p": "**Ana Abonelik'in sona ermesi.** Ek Şube Abonelikleri Ana Abonelik olmadan devam edemez. Ana Abonelik iptal edildiğinde bütün Ek Şube Abonelikleri de iptal edilir ve yenilenmez. Ana Abonelik'in ödenmiş dönemi sona erdiğinde bütün ek şubelerde de Hizmet durur; bir Ek Şube Aboneliği'nin bu tarihten sonraya kalan peşin ödenmiş süresi iade edilmez ve yok sayılır. Bu hüküm, aşağıdaki 30 gün memnuniyet garantisi kapsamında yapılan iadeleri etkilemez." },
+      { "p": "**İade.** Başlamış bir Abonelik Dönemi'nin ücreti, kalan süre için de iade edilmez. Emredici hukukun iadeyi zorunlu kıldığı haller ve Şirket'in iade yapmaya karar verdiği haller saklıdır. Şirket, Müşteri'nin kusuru olmaksızın Sözleşme'yi sona erdirirse ödenmiş ve kullanılmamış süreye ait ücreti iade eder. **30 gün memnuniyet garantisi:** Müşteri, işletmenin Şirket'e yaptığı ilk ödemeden itibaren 30 gün içinde Hizmet'ten memnun kalmazsa ve bu süre içinde destek ekibinden veya hello@goktigin.com adresinden iade talep ederse, bu 30 günlük süre içinde yapılan bütün ödemeler (Ana Abonelik, Ek Şube Abonelikleri ve paket yükseltmeleri dahil) tamamen iade edilir ve abonelikler sona erer. Garanti her işletme için bir kez geçerlidir ve ilk ödemeden itibaren 30 gün geçtikten sonra yapılan ödemeleri kapsamaz." },
       { "p": "**Fiyat değişikliği.** Şirket liste fiyatlarını değiştirebilir. Yeni fiyat, Müşteri'ye e-posta ve panel üzerinden en az 30 gün önce bildirilir ve bildirimden sonraki ilk yenilemeden itibaren uygulanır. Yeni fiyatı kabul etmeyen Müşteri, yenileme tarihinden önce aboneliğini iptal edebilir. Başlamış bir dönemin ücreti dönem içinde değiştirilmez. Vergi oranlarındaki değişiklikler yürürlük tarihlerinden itibaren uygulanır." },
-      { "p": "**Fatura.** Faturalar Şirket tarafından, Müşteri'nin panelde bildirdiği fatura bilgilerine göre düzenlenir ve elektronik ortamda sunulur. Fatura bilgilerinin doğruluğundan Müşteri sorumludur." },
+      { "p": "**Fatura.** Ana Abonelik ve her Ek Şube Aboneliği ayrı ayrı tahsil edilir ve her tahsilat için ayrı fatura düzenlenir. Bir Ek Şube Aboneliği'ne ait fatura satırında ilgili şubenin adı ve tahsilatın Menu paketi fiyatıyla bir Ek Şube Aboneliği'ne ait olduğu belirtilir. Faturalar Şirket tarafından, Müşteri'nin panelde bildirdiği fatura bilgilerine göre düzenlenir ve elektronik ortamda sunulur. Fatura bilgilerinin doğruluğundan Müşteri sorumludur." },
       { "p": "**Ödeme altyapısı ve kart bilgileri.** Ödemeler, Şirket'in çalıştığı lisanslı ödeme hizmet sağlayıcısının altyapısı üzerinden alınır ve ödemeyi alan taraf Şirket'tir. Kart numarası ve güvenlik kodu (CVV) Şirket'in sistemlerinde saklanmaz. Şirket yalnızca ödeme hizmet sağlayıcısının verdiği kart referansını ve kartı tanımaya yarayan kart markası, son dört hane ve son kullanma tarihi bilgisini saklar." },
-      { "p": "**Hediye dönemleri.** Şirket, kendi takdiriyle bir şubeye belirli bir süre ücretsiz paket kullanımı tanımlayabilir. Hediye süreleri için ücret alınmaz; bu süreler iade veya nakit ödeme konusu olmaz. Hediye süresi kendiliğinden ücretli aboneliğe dönüşmez." },
+      { "p": "**Hediye paketleri.** Şirket, kendi takdiriyle bir şubeye belirli bir süre için ücretsiz bir paket tanımlayabilir. Hediye paketi yalnızca ilgili şubede ve hediye süresince geçerlidir; Ana Abonelik'in paketini veya ücretini ya da diğer şubeleri değiştirmez. Hediye paketi için ödeme alınmaz; hediye süresi iade veya nakit ödeme konusu olmaz ve kendiliğinden ücretli aboneliğe dönüşmez." },
       { "p": "Şirket tarafından engellenen veya kapatılan hesaplardan yenileme ücreti tahsil edilmez." }
     ]},
     { "id": "termination", "heading": "14. Askıya Alma ve Fesih", "blocks": [

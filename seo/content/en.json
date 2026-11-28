@@ -12,8 +12,8 @@
     "relatedTitle": "Related pages",
     "allPages": "All pages",
     "plansTitle": "Plans",
-    "plansLead": "Prices are per branch, per month. Pay yearly and you get 12 months for the price of 10.",
-    "perBranch": "per branch",
+    "plansLead": "Prices are per business, per month: your plan covers your first branch, and each extra branch is added at the Menu plan price. Pay yearly and you get 12 months for the price of 10.",
+    "perBranch": "per business",
     "from": "from",
     "footerTagline": "QR menu, table ordering and smart pricing for cafés, restaurants, bars and bakeries.",
     "languages": "Languages",
@@ -49,7 +49,7 @@
     "qr-menu": {
       "slug": "qr-code-menu",
       "title": "QR Code Menu for Cafés, Restaurants & Bars | ArtOfMenu",
-      "description": "A QR code menu that opens in each guest's language, with photos and allergens. Or put your PDF online the same day. Plans from $12 per branch a month.",
+      "description": "A QR code menu that opens in each guest's language, with photos and allergens. Or put your PDF online the same day. Plans from $12 a month.",
       "eyebrow": "QR code menu",
       "h1": "A QR code menu that speaks your guest's language.",
       "lead": "A QR code menu is a digital menu guests open by scanning a code on the table with their phone camera. With ArtOfMenu you build one in the panel, or put the menu you already have online as a PDF.",
@@ -115,23 +115,23 @@
     "pricing": {
       "slug": "qr-menu-pricing",
       "title": "QR Menu Pricing: Plans from $12 a Month | ArtOfMenu",
-      "description": "What a QR menu costs and why. Menu $12, Order $35, Smart $69 per branch per month, and yearly billing costs 10 months. Compared with reprinting.",
+      "description": "What a QR menu costs and why. Menu $12, Order $35, Smart $69 a month, extra branches at the Menu price, and yearly billing costs 10 months. Compared with reprinting.",
       "eyebrow": "Pricing",
       "h1": "QR menu pricing, plainly explained.",
-      "lead": "A QR menu from ArtOfMenu costs $12, $35 or $69 per branch per month, depending on how much it does. Pay yearly and you pay for 10 months instead of 12.",
-      "answer": "QR menu pricing usually depends on features rather than menu size: a menu that only displays items costs less than one that takes orders or adjusts prices. ArtOfMenu has three plans, priced per branch: Menu at $12 a month, Order at $35 and Smart at $69. Yearly billing costs 10 months' price. In Europe the plans cost €9, €29 and €59.",
+      "lead": "A QR menu from ArtOfMenu costs $12, $35 or $69 a month, depending on how much it does. That covers your first branch, and each extra branch adds the Menu price. Pay yearly and you pay for 10 months instead of 12.",
+      "answer": "QR menu pricing usually depends on features rather than menu size: a menu that only displays items costs less than one that takes orders or adjusts prices. ArtOfMenu has three plans, priced per business: Menu at $12 a month, Order at $35 and Smart at $69, covering the first branch. Each additional branch costs the Menu price, $12 a month, and runs on the same plan. Yearly billing costs 10 months' price. In Europe the plans cost €9, €29 and €59.",
       "sections": [
         {
           "h2": "What drives the price of a QR menu",
           "body": [
             "Most QR menu tools charge for what happens after the scan. Showing a menu is the simple part. Taking orders needs a live connection to staff phones and notifications that arrive the moment a guest taps send. Setting prices from weather and demand needs forecasting work every night. That is why plans step up in price as they step up in what they do.",
-            "The number of locations is the other factor. Each branch has its own tables, staff and guests, so ArtOfMenu prices each branch separately."
+            "The number of locations is the other factor. Your plan covers your first branch. Each additional branch is its own subscription at the Menu plan price and gets every feature of your plan, so a group pays the plan price once rather than once per branch."
           ]
         },
         {
           "h2": "The three plans",
           "body": [
-            "All prices below are per branch, per month, in US dollars."
+            "All prices below are per month, in US dollars, and cover your first branch. Each additional branch adds $12 a month, whichever plan you are on."
           ],
           "bullets": [
             "Menu, $12: QR menu with photos, allergens, automatic language, your own domain, PDF menu, set menus and sizes.",
@@ -142,7 +142,7 @@
         {
           "h2": "Yearly billing: 12 months for the price of 10",
           "body": [
-            "Paying yearly costs ten times the monthly price. For each branch, Menu comes to $120 a year, Order to $350 and Smart to $690."
+            "Paying yearly costs ten times the monthly price. Menu comes to $120 a year, Order to $350 and Smart to $690. An additional branch costs $12 a month or $120 a year: if your main subscription is monthly, additional branches are monthly; if it is yearly, each one can be monthly or yearly."
           ]
         },
         {
@@ -161,17 +161,17 @@
         {
           "h2": "Prices in your region",
           "body": [
-            "US dollar prices apply outside Europe and Turkey. In Europe the plans cost €9, €29 and €59 per branch per month. In Turkey they cost 399 ₺, 999 ₺ and 1.999 ₺.",
+            "US dollar prices apply outside Europe and Turkey. In Europe the plans cost €9, €29 and €59 a month, and each additional branch €9. In Turkey they cost 399 ₺, 999 ₺ and 1.999 ₺, and each additional branch 399 ₺.",
             "Cancelling takes one step, and you keep using the menu until the end of the period you have paid for."
           ]
         }
       ],
       "features": ["pdf", "ordering", "pricing", "global", "domain"],
       "faq": [
-        { "q": "How much does a QR code menu cost?", "a": "With ArtOfMenu, a QR code menu costs $12 per branch per month on the Menu plan. Table ordering is on the Order plan at $35, and smart pricing with recipe-based stock is on the Smart plan at $69. Yearly billing costs 10 months' price." },
-        { "q": "Is there a trial or a plan with no monthly fee?", "a": "No. ArtOfMenu has no trial and no unpaid plan. The lowest plan is Menu at $12 per branch per month, and the first period is charged when your subscription starts. You can cancel any time in the panel and keep using it until the end of the period you paid for." },
-        { "q": "Do I pay per branch or per business?", "a": "Per branch. Each location has its own plan price. Two cafés on the Menu plan cost $12 each per month, or $120 each per year with yearly billing. In Europe each would cost €9 a month." },
-        { "q": "Can I change plans later?", "a": "Yes, you can move between plans as your needs change. If you move to a smaller plan, your menu and data stay in place, so nothing has to be rebuilt." },
+        { "q": "How much does a QR code menu cost?", "a": "With ArtOfMenu, a QR code menu costs $12 a month on the Menu plan. Table ordering is on the Order plan at $35, and smart pricing with recipe-based stock is on the Smart plan at $69. Yearly billing costs 10 months' price." },
+        { "q": "Is there a trial or a plan with no monthly fee?", "a": "No. ArtOfMenu has no trial and no unpaid plan. The lowest plan is Menu at $12 a month, and the first period is charged when your subscription starts. You can cancel any time in the panel and keep using it until the end of the period you paid for." },
+        { "q": "Do I pay per branch or per business?", "a": "Per business, plus the Menu price for each extra branch. Your plan covers your first branch. Each additional branch is its own subscription at $12 a month or $120 a year and gets every feature of your plan. If your main subscription is monthly, additional branches are monthly; if it is yearly, each one can be monthly or yearly. Two cafés on the Order plan cost $35 + $12 a month. If a branch closes, you cancel its subscription on its own. In Europe an additional branch costs €9 a month." },
+        { "q": "Can I change plans later?", "a": "Yes, you can move between plans as your needs change. A plan change applies to all your branches, and only the main subscription's price changes. If you move to a smaller plan, your menu and data stay in place, so nothing has to be rebuilt." },
         { "q": "What happens if I cancel?", "a": "Cancelling takes one step. Your menu keeps working for guests until the paid period ends, so you are never cut off halfway through a month or year you have already paid for." }
       ],
       "cta": { "h2": "Pick a plan and start today.", "lead": "Sign up in the panel, choose the plan that fits and put your menu online." },
@@ -181,7 +181,7 @@
     "restaurant": {
       "slug": "qr-menu-for-restaurants",
       "title": "QR Menu for Restaurants with Table Ordering | ArtOfMenu",
-      "description": "A QR menu for restaurants with courses, photos, allergens and automatic language. Add table ordering for the lunch rush. From $12 per branch.",
+      "description": "A QR menu for restaurants with courses, photos, allergens and automatic language. Add table ordering for the lunch rush. From $12 a month.",
       "eyebrow": "For restaurants",
       "h1": "A QR menu for restaurants that handles the whole service.",
       "lead": "A QR menu for restaurants has to carry a long menu clearly, from starters to desserts, with allergens on every dish. ArtOfMenu does that and, on the Order plan, lets guests order from the table.",
@@ -228,7 +228,7 @@
         { "q": "Can guests order and pay through the QR menu?", "a": "On the Order plan, guests send orders from the menu to the waiter's phone. Payment stays with your existing terminal or POS, since ArtOfMenu is not a payment system. Your team takes payment exactly as it does today." },
         { "q": "How do I show allergens on a digital menu?", "a": "Add allergen details to each item in ArtOfMenu. Guests see them next to the dish, in their own language. Review them whenever a recipe or supplier changes, because the menu is only as accurate as the details behind it." },
         { "q": "Will the QR code change when I update the menu?", "a": "No. The QR code on the table stays the same. You update dishes, prices and photos in the menu itself, and every new scan shows the latest version, so you never pay to reprint table stands." },
-        { "q": "How much does a restaurant QR menu cost?", "a": "$12 per branch per month on the Menu plan, $35 on Order with table ordering and $69 on Smart. Yearly billing costs 10 months' price. In Europe the plans cost €9, €29 and €59." }
+        { "q": "How much does a restaurant QR menu cost?", "a": "$12 a month on the Menu plan, $35 on Order with table ordering and $69 on Smart. Yearly billing costs 10 months' price. In Europe the plans cost €9, €29 and €59." }
       ],
       "cta": { "h2": "Ready for your next lunch rush?", "lead": "Sign up in the panel and have your menu ready before the next service." },
       "related": ["ordering", "multilingual", "restaurant-sales", "pricing"]
@@ -283,7 +283,7 @@
         { "q": "Can I put the QR code on the counter instead of tables?", "a": "Yes. The code simply opens the menu, so it works on a counter sign, a window sticker or each table. You can use both: one near the queue and one on every table." },
         { "q": "How do I add a seasonal drink to a QR menu for a cafe?", "a": "Add it to the menu with a photo, price and allergens, and it appears on the next scan. When the season ends, remove it. You never reprint the QR code." },
         { "q": "What does weather-aware menu order do?", "a": "When it gets cold, hot drinks move up the menu, and cold drinks and items about to run out move down. During the day only the order of items changes, never the price." },
-        { "q": "Is there an affordable QR menu for small coffee shops?", "a": "ArtOfMenu's Menu plan costs $12 per branch per month, or $120 a year. It includes photos, allergens, automatic language, your own domain and PDF upload. In Europe it costs €9 a month." }
+        { "q": "Is there an affordable QR menu for small coffee shops?", "a": "ArtOfMenu's Menu plan costs $12 a month, or $120 a year. It includes photos, allergens, automatic language, your own domain and PDF upload. In Europe it costs €9 a month." }
       ],
       "cta": { "h2": "Your next season starts on the menu.", "lead": "Sign up in the panel and add this season's drinks today." },
       "related": ["cafe-sales", "smart", "design", "pricing"]
@@ -292,7 +292,7 @@
     "bar": {
       "slug": "qr-menu-for-bars",
       "title": "QR Menu for Bars and Pubs | ArtOfMenu",
-      "description": "A QR menu for bars and pubs: guests order the next round from the table, and drinks you run out of show as sold out. Plans from $12 per branch.",
+      "description": "A QR menu for bars and pubs: guests order the next round from the table, and drinks you run out of show as sold out. Plans from $12 a month.",
       "eyebrow": "For bars and pubs",
       "h1": "A QR menu for bars that keeps the rounds coming.",
       "lead": "A bar QR menu puts your cocktails, beers and bar snacks on every guest's phone. With ArtOfMenu's Order plan, the next round can be ordered from the table without anyone waving for attention.",
@@ -338,7 +338,7 @@
         { "q": "Can guests run a tab through the QR menu?", "a": "No. ArtOfMenu does not handle tabs or payments. Guests send orders from the menu, and you keep running tabs and taking payment in your existing POS, the same way you do today." },
         { "q": "How do I stop guests ordering drinks we have run out of?", "a": "Use recipe-based stock on the Smart plan. Link each drink to its ingredients. When one runs out, every drink that uses it shows as sold out automatically, so nobody orders a mojito after the mint is gone." },
         { "q": "Does a QR menu work for a pub?", "a": "Yes. Pubs with table service can use it for ordering rounds and food. If guests order at the bar, a QR menu still lets them read the full list of beers and food while they wait their turn." },
-        { "q": "How much does a QR menu for a bar cost?", "a": "The Menu plan is $12 per branch per month. Table ordering and calling a waiter from the table are on Order at $35. Recipe-based stock and sales reports are on Smart at $69." }
+        { "q": "How much does a QR menu for a bar cost?", "a": "The Menu plan is $12 a month. Table ordering and calling a waiter from the table are on Order at $35. Recipe-based stock and sales reports are on Smart at $69." }
       ],
       "cta": { "h2": "Keep the next round moving.", "lead": "Sign up in the panel and have the menu on your tables tonight." },
       "related": ["bar-sales", "ordering", "inventory", "pricing"]
@@ -413,11 +413,11 @@
     "smart": {
       "slug": "smart-qr-menu",
       "title": "Smart QR Menu: Weather, Pairings, Daily Prices | ArtOfMenu",
-      "description": "What makes a QR menu smart: an order that follows the weather, “goes well with” suggestions and daily prices inside limits you set. $69 per branch.",
+      "description": "What makes a QR menu smart: an order that follows the weather, “goes well with” suggestions and daily prices inside limits you set. $69 a month.",
       "eyebrow": "Smart plan",
       "h1": "A smart QR menu, explained without the buzzwords.",
       "lead": "A smart QR menu changes what guests see based on things you would otherwise watch yourself: the weather, what sells together and tomorrow's expected demand. In ArtOfMenu, that comes down to three concrete features.",
-      "answer": "A smart QR menu adjusts itself using information about the day. ArtOfMenu's Smart plan does three things: it reorders the menu when the weather turns cold, suggests the item most often ordered with what a guest just added, and sets tomorrow's prices each evening inside a minimum and maximum the owner chooses. It costs $69 per branch per month.",
+      "answer": "A smart QR menu adjusts itself using information about the day. ArtOfMenu's Smart plan does three things: it reorders the menu when the weather turns cold, suggests the item most often ordered with what a guest just added, and sets tomorrow's prices each evening inside a minimum and maximum the owner chooses. It costs $69 a month, and each additional branch adds the Menu price.",
       "sections": [
         {
           "h2": "Menu order that follows the weather",
@@ -455,7 +455,7 @@
         {
           "h2": "What else the Smart plan includes",
           "body": [
-            "Smart includes everything in the Order plan, plus a special-days calendar for pricing, recipe-based stock that marks items sold out when an ingredient runs out and sales reports. In Europe it costs €59 per branch per month, and yearly billing costs 10 months' price."
+            "Smart includes everything in the Order plan, plus a special-days calendar for pricing, recipe-based stock that marks items sold out when an ingredient runs out and sales reports. In Europe it costs €59 a month, and yearly billing costs 10 months' price."
           ]
         }
       ],
@@ -478,7 +478,7 @@
       "eyebrow": "Table ordering",
       "h1": "A table ordering system that keeps staff on the floor.",
       "lead": "A table ordering system lets guests send their order from a QR menu on their phone, so staff receive it without walking over to take it. ArtOfMenu's Order plan sends each order straight to the waiter's phone.",
-      "answer": "A QR table ordering system lets guests scan the code on their table, choose items in the digital menu and send the order. With ArtOfMenu's Order plan, the waiter sees it instantly on a live waiter screen on their phone, with a notification. It works alongside your POS and payment terminal and does not replace them. It costs $35 per branch per month.",
+      "answer": "A QR table ordering system lets guests scan the code on their table, choose items in the digital menu and send the order. With ArtOfMenu's Order plan, the waiter sees it instantly on a live waiter screen on their phone, with a notification. It works alongside your POS and payment terminal and does not replace them. It costs $35 a month.",
       "steps": {
         "h2": "From scan to plate",
         "items": [
@@ -532,7 +532,7 @@
         { "q": "Do guests need an app to order from the table?", "a": "No. They scan the QR code with the phone camera and order in the browser. The menu opens in the language their phone uses, so visitors can order as easily as your regulars." },
         { "q": "Does it replace my POS?", "a": "No. ArtOfMenu is not a POS and does not take payments. Orders arrive on the waiter's phone, and your team handles billing, receipts and card payments in the system you already use." },
         { "q": "Can guests call a waiter or ask for the bill?", "a": "Yes, on the Order plan. Guests can call a waiter, ask for water or ask for the bill from the menu, and staff are notified on their phones. The bill request only tells the waiter; payment happens at the till as usual." },
-        { "q": "How much does a table ordering system cost?", "a": "Table ordering is part of ArtOfMenu's Order plan at $35 per branch per month, or $350 a year with yearly billing, including calls for a waiter, water or the bill. In Europe it costs €29 a month. Smart, at $69, adds daily pricing, recipe-based stock and sales reports." }
+        { "q": "How much does a table ordering system cost?", "a": "Table ordering is part of ArtOfMenu's Order plan at $35 a month, or $350 a year with yearly billing, including calls for a waiter, water or the bill. In Europe it costs €29 a month. Smart, at $69, adds daily pricing, recipe-based stock and sales reports." }
       ],
       "cta": { "h2": "Spend service on the floor, not at the notepad.", "lead": "Sign up in the panel and add your tables today." },
       "related": ["restaurant", "bar", "smart", "pricing"]
@@ -545,7 +545,7 @@
       "eyebrow": "Multilingual menu",
       "h1": "A multilingual restaurant menu that opens in the guest's language.",
       "lead": "A multilingual restaurant menu shows each guest the same dishes and prices in their own language. With ArtOfMenu, the QR menu reads the language of the guest's phone and opens in it automatically.",
-      "answer": "A multilingual restaurant menu presents your dishes in several languages so visitors can order without guessing. ArtOfMenu's QR menu detects the language set on the guest's phone and opens in it, with allergen information shown in that language and prices in your local currency. It is included on every plan, from $12 per branch per month.",
+      "answer": "A multilingual restaurant menu presents your dishes in several languages so visitors can order without guessing. ArtOfMenu's QR menu detects the language set on the guest's phone and opens in it, with allergen information shown in that language and prices in your local currency. It is included on every plan, from $12 a month.",
       "sections": [
         {
           "h2": "Why language changes what tourists order",
@@ -592,7 +592,7 @@
       "features": ["multilingual", "global", "domain", "pdf"],
       "faq": [
         { "q": "How does a multilingual QR menu know the guest's language?", "a": "It reads the language setting of the guest's phone. When the guest scans the code, ArtOfMenu opens the menu in that language, so the guest does not have to choose anything first." },
-        { "q": "Is the multilingual menu included in every plan?", "a": "Yes. Automatic language is part of the Menu plan, so it is in Menu, Order and Smart. The Menu plan costs $12 per branch per month, or €9 in Europe." },
+        { "q": "Is the multilingual menu included in every plan?", "a": "Yes. Automatic language is part of the Menu plan, so it is in Menu, Order and Smart. The Menu plan costs $12 a month, or €9 in Europe." },
         { "q": "Are allergens shown in the guest's language?", "a": "Yes. Allergen information is part of each item and appears in the language the menu opens in. Keep it up to date when recipes or suppliers change, because the menu is only as reliable as the details you enter." },
         { "q": "Which currency do guests see?", "a": "Your local currency. ArtOfMenu sets currency, tax display and price rounding per country, across 216 countries, so a tourist sees the same price your regulars see. The language changes with each guest, while the prices stay those of your business." },
         { "q": "Is a multilingual menu useful outside tourist areas?", "a": "Yes, in any city with international students, business travelers or communities that prefer another language. If even a few tables a night struggle with your menu, automatic language helps them order with confidence." }

@@ -1,9 +1,9 @@
 {
   "key": "delivery-returns",
-  "version": "1.1",
+  "version": "1.2",
   "locale": "es",
   "title": "Condiciones de Entrega y Reembolso",
-  "effective": "2026-11-24",
+  "effective": "2026-11-27",
   "summary": "Art of Menu es un servicio digital de suscripción. No se realiza ningún envío físico; el servicio se activa en su cuenta en cuanto se confirma el pago.",
   "sections": [
     {
@@ -11,7 +11,10 @@
       "heading": "1. Naturaleza del servicio",
       "blocks": [
         {
-          "p": "Art of Menu es un software en la nube que Göktigin Bilişim Teknoloji Ltd. Şti. (la «Sociedad») presta mediante suscripción a restaurantes, cafeterías, bares y establecimientos similares. Lo que usted adquiere es el derecho a utilizar el plan seleccionado para el local seleccionado durante un período (mensual o anual). No se venden bienes físicos."
+          "p": "Art of Menu es un software en la nube que Göktigin Bilişim Teknoloji Ltd. Şti. (la «Sociedad») presta mediante suscripción a restaurantes, cafeterías, bares y establecimientos similares. Lo que usted adquiere es el derecho a utilizar el plan seleccionado durante un período (mensual o anual): la suscripción principal cubre el primer local del establecimiento y determina el plan de todos sus locales, y cada suscripción de local adicional añade un local más con ese plan. No se venden bienes físicos."
+        },
+        {
+          "p": "Estas condiciones se aplican a los nuevos clientes desde su aceptación; para los clientes que tuvieran una suscripción antes de esta versión, se aplican 30 días después de su notificación al cliente."
         }
       ]
     },
@@ -22,7 +25,7 @@
         {
           "ul": [
             "**Forma:** el servicio se entrega por vía electrónica a través del panel en [app.artofmenu.com](https://app.artofmenu.com). No hay envío ni mensajería, ni gastos de entrega.",
-            "**Plazo:** el plan se activa para el local en cuanto se confirma el pago. La confirmación del pago y la factura se envían a la dirección de correo electrónico de la cuenta.",
+            "**Plazo:** la suscripción adquirida (suscripción principal o suscripción de local adicional) se activa en cuanto se confirma el pago. La confirmación del pago y la factura se envían a la dirección de correo electrónico de la cuenta.",
             "**Destinatario:** el servicio queda vinculado a la cuenta de Art of Menu del establecimiento que realizó el pago.",
             "**Incidencias:** si el plan no se activa tras el pago, puede dirigirse a [hello@goktigin.com](mailto:hello@goktigin.com) o al +90 554 238 70 07. La incidencia se resuelve en un plazo máximo de 1 día hábil; de lo contrario, se reembolsa el pago."
           ]
@@ -47,10 +50,12 @@
       "blocks": [
         {
           "ul": [
-            "La suscripción puede cancelarse en cualquier momento desde la pantalla **Suscripción** del panel.",
+            "La suscripción principal y cada suscripción de local adicional pueden cancelarse por separado en cualquier momento desde la pantalla **Suscripción** del panel; por ejemplo, la suscripción de local adicional cuando cierre el local.",
             "La cancelación surte efecto al final del período pagado; hasta entonces el servicio sigue pudiendo utilizarse y no se cobra el período siguiente.",
             "La cancelación puede revertirse antes de que finalice el período.",
-            "Los cambios a un plan inferior también surten efecto al final del período."
+            "Las suscripciones de local adicional no pueden continuar sin la suscripción principal. La cancelación de la suscripción principal cancela también todas las suscripciones de local adicional, que no se renuevan. Cuando finaliza el período pagado de la suscripción principal, el servicio se detiene también en todos los locales adicionales; el tiempo prepagado que le quede a una suscripción de local adicional después de esa fecha no se reembolsa y se pierde. Esta regla no afecta a la garantía de satisfacción de 30 días del apartado 5.",
+            "Los cambios a un plan inferior se realizan en la suscripción principal, se aplican a todos los locales y también surten efecto al final del período de la suscripción principal.",
+            "Si la suscripción principal es mensual, las suscripciones de local adicional solo pueden ser mensuales; si es anual, la suscripción de local adicional puede ser mensual o anual. Si la suscripción principal pasa de anual a mensual, las suscripciones de local adicional anuales pasan a ser mensuales en su propia renovación siguiente."
           ]
         }
       ]
@@ -67,7 +72,7 @@
             "cobros duplicados o por un importe erróneo para el mismo período: la totalidad del importe cobrado en exceso;",
             "imposibilidad de activar el servicio tras el pago dentro del plazo indicado en el apartado 2: la totalidad del importe pagado;",
             "resolución del contrato por parte de la Sociedad sin culpa del comprador: la cuota correspondiente al período pagado y no utilizado;",
-            "se solicita el reembolso dentro de los 30 días siguientes al primer pago de la primera suscripción de pago del establecimiento (garantía de satisfacción de 30 días): la totalidad del primer pago, y la suscripción finaliza. La garantía se aplica una sola vez por establecimiento y solo al primer pago; no cubre renovaciones, sucursales adicionales ni cambios a un plan superior;",
+            "el establecimiento no está satisfecho y solicita el reembolso dentro de los 30 días siguientes a su primer pago (garantía de satisfacción de 30 días): la totalidad de los pagos efectuados en ese período de 30 días (incluidos la suscripción principal, las suscripciones de local adicional y los cambios a un plan superior), y las suscripciones finalizan. La garantía se aplica una sola vez por establecimiento y no cubre los pagos efectuados después de transcurridos 30 días desde el primer pago;",
             "otros casos en los que la legislación imperativa exija un reembolso."
           ]
         },

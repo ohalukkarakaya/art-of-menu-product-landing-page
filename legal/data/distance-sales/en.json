@@ -1,9 +1,9 @@
 {
   "key": "distance-sales",
-  "version": "1.1",
+  "version": "1.2",
   "locale": "en",
   "title": "Distance Sales Agreement",
-  "effective": "2026-11-24",
+  "effective": "2026-11-27",
   "summary": "This agreement sets out the terms for buying Art of Menu subscriptions online at app.artofmenu.com. It takes effect when it is accepted electronically at checkout.",
   "sections": [
     {
@@ -61,7 +61,7 @@
       "heading": "2. Subject",
       "blocks": [
         {
-          "p": "This agreement covers the rights and obligations of the parties when the buyer purchases a plan of the Seller's Art of Menu software online for a selected branch and period. The detailed terms of use are in the [Business Service Agreement](doc:business-terms), which forms an integral part of this agreement."
+          "p": "This agreement covers the rights and obligations of the parties when the buyer purchases online, for a selected period, a main subscription to a plan of the Seller's Art of Menu software or an additional branch subscription. The detailed terms of use are in the [Business Service Agreement](doc:business-terms), which forms an integral part of this agreement."
         }
       ]
     },
@@ -70,30 +70,35 @@
       "heading": "3. Service, Price and Payment",
       "blocks": [
         {
-          "p": "The plan, number of branches, period, total price including taxes and payment method are shown at checkout and in the confirmation email. List prices per branch on the effective date are:"
+          "p": "The subscription purchased (main subscription or additional branch subscription), the plan, the branch, the period, the total price including taxes and the payment method are shown at checkout and in the confirmation email. A business has one main subscription, which covers its first branch at the price of the selected plan. Each further branch has its own additional branch subscription, charged at the Menu plan's price for the monthly or yearly period chosen when the branch is added. If the main subscription is monthly, additional branch subscriptions can only be monthly; if it is yearly, an additional branch subscription can be monthly or yearly. If the main subscription moves from yearly to monthly, yearly additional branch subscriptions switch to monthly at their own next renewal. All branches use the main subscription's plan. List prices on the effective date are:"
         },
         {
           "table": {
             "head": [
-              "Plan",
-              "Monthly (per branch)",
-              "Yearly (per branch)"
+              "Subscription",
+              "Monthly",
+              "Yearly"
             ],
             "rows": [
               [
-                "Menu",
+                "Main subscription – Menu",
                 "399 TRY / 9 € / 12 $",
                 "3,990 TRY / 90 € / 120 $"
               ],
               [
-                "Order",
+                "Main subscription – Order",
                 "999 TRY / 29 € / 35 $",
                 "9,990 TRY / 290 € / 350 $"
               ],
               [
-                "Smart",
+                "Main subscription – Smart",
                 "1,999 TRY / 59 € / 69 $",
                 "19,990 TRY / 590 € / 690 $"
+              ],
+              [
+                "Additional branch subscription (each branch, all plans)",
+                "399 TRY / 9 € / 12 $",
+                "3,990 TRY / 90 € / 120 $"
               ]
             ]
           }
@@ -101,9 +106,14 @@
         {
           "ul": [
             "Payment is made by credit or debit card through the licensed payment institution iyzico. Card details are not stored on the Seller's systems.",
-            "The subscription renews automatically for the same period until cancelled, and each new period is charged to the saved card.",
-            "Invoices are issued electronically with the billing details given in the panel.",
-            "Price changes are announced at least 30 days in advance and apply from the first renewal after the notice."
+            "The main subscription and each additional branch subscription renew automatically for the same period, each on its own renewal date, until cancelled, and each new period is charged to the saved card.",
+            "An additional branch subscription is charged in full when the branch is added, without proration.",
+            "If payment for an additional branch subscription fails, only that branch is restricted or stopped and the other branches keep working; if payment for the main subscription fails, all branches are affected.",
+            "Plan upgrades and downgrades are made on the main subscription, apply to all branches and change only the main subscription's price, as set out in the Business Service Agreement.",
+            "The main subscription and each additional branch subscription are charged and invoiced separately; the invoice line for an additional branch subscription names the branch and states that it is an additional branch subscription at the Menu plan's price. Invoices are issued electronically with the billing details given in the panel.",
+            "A gift plan that the Seller grants to a branch applies only to that branch for the gift period; it does not change the main subscription's plan or price or any other branch, and no payment is taken for it.",
+            "Price changes are announced at least 30 days in advance and apply from the first renewal after the notice.",
+            "For a buyer that had a subscription before this version was published, the changes in this version apply 30 days after the buyer is notified; for new buyers they apply upon acceptance. The transition of existing subscriptions to this model is governed by the Business Service Agreement and does not increase the amount the buyer pays."
           ]
         }
       ]
@@ -113,7 +123,7 @@
       "heading": "4. Performance (Delivery)",
       "blocks": [
         {
-          "p": "The service is performed electronically; nothing is shipped. As soon as payment is confirmed, the plan is activated for the branch in the buyer's account at [app.artofmenu.com](https://app.artofmenu.com). See [Delivery and Refund Terms](doc:delivery-returns)."
+          "p": "The service is performed electronically; nothing is shipped. As soon as payment is confirmed, the subscription purchased (main subscription or additional branch subscription) is activated in the buyer's account at [app.artofmenu.com](https://app.artofmenu.com). See [Delivery and Refund Terms](doc:delivery-returns)."
         }
       ]
     },
@@ -134,7 +144,7 @@
       "heading": "6. Cancellation and Refunds",
       "blocks": [
         {
-          "p": "The buyer may cancel at any time in the panel; cancellation takes effect at the end of the paid period. As a rule, fees for a period that has started are not refunded. In case of duplicate or wrong charges, failure to activate the service, or termination by the Seller without fault of the buyer, refunds are paid to the card used. See [Delivery and Refund Terms](doc:delivery-returns). **30-day satisfaction guarantee:** On a business's first paid subscription, if a refund is requested from the support team or at hello@goktigin.com within 30 days of the first payment, the first payment is refunded in full and the subscription ends. The guarantee applies once per business and only to the first payment; it does not cover renewals, additional branches or plan upgrades."
+          "p": "The buyer may cancel the main subscription, or any additional branch subscription separately, at any time in the panel; cancellation takes effect at the end of the paid period of the subscription concerned. Additional branch subscriptions cannot continue without the main subscription: cancelling the main subscription also cancels every additional branch subscription, and they do not renew. When the main subscription's paid period ends, the service stops at all additional branches too; any prepaid time remaining on an additional branch subscription after that date is not refunded and lapses (without prejudice to the 30-day satisfaction guarantee below). As a rule, fees for a period that has started are not refunded. In case of duplicate or wrong charges, failure to activate the service, or termination by the Seller without fault of the buyer, refunds are paid to the card used. See [Delivery and Refund Terms](doc:delivery-returns). **30-day satisfaction guarantee:** If the buyer is not satisfied with the service within 30 days of the business's first payment and requests a refund from the support team or at hello@goktigin.com within that period, all payments made in that 30-day period (including the main subscription, additional branch subscriptions and plan upgrades) are refunded in full and the subscriptions end. The guarantee applies once per business and does not cover payments made more than 30 days after the first payment."
         }
       ]
     },
@@ -184,7 +194,7 @@
       "heading": "11. Entry into Force",
       "blocks": [
         {
-          "p": "This agreement takes effect when the buyer accepts it electronically at checkout and the payment is completed. The Seller's electronic records are evidence in disputes."
+          "p": "This agreement takes effect when the buyer accepts it electronically at checkout and the payment is completed. The Seller's electronic records are evidence in disputes. For a buyer that had a subscription before this version, the changes in this version apply 30 days after the buyer is notified."
         }
       ]
     }

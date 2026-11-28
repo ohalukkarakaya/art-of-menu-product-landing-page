@@ -1,9 +1,9 @@
 {
   "key": "distance-sales",
-  "version": "1.1",
+  "version": "1.2",
   "locale": "de",
   "title": "Fernabsatzvertrag",
-  "effective": "2026-11-24",
+  "effective": "2026-11-27",
   "summary": "Dieser Vertrag regelt die Bedingungen für den elektronischen Kauf von Art of Menu-Abonnements über app.artofmenu.com. Er tritt in Kraft, wenn er im Zahlungsschritt elektronisch angenommen wird.",
   "sections": [
     {
@@ -61,7 +61,7 @@
       "heading": "2. Vertragsgegenstand",
       "blocks": [
         {
-          "p": "Gegenstand dieses Vertrags sind die Rechte und Pflichten der Parteien beim elektronischen Erwerb eines Pakets der Art of Menu-Software des Verkäufers durch den Käufer für eine von ihm gewählte Filiale und Laufzeit. Die ausführlichen Nutzungsbedingungen des Dienstes sind im [Dienstleistungsvertrag für Betriebe](doc:business-terms) geregelt, der Bestandteil dieses Vertrags ist."
+          "p": "Gegenstand dieses Vertrags sind die Rechte und Pflichten der Parteien beim elektronischen Erwerb eines Hauptabonnements für ein Paket der Art of Menu-Software des Verkäufers oder eines Zusatzfilial-Abonnements durch den Käufer für eine von ihm gewählte Laufzeit. Die ausführlichen Nutzungsbedingungen des Dienstes sind im [Dienstleistungsvertrag für Betriebe](doc:business-terms) geregelt, der Bestandteil dieses Vertrags ist."
         }
       ]
     },
@@ -70,30 +70,35 @@
       "heading": "3. Leistung, Preis und Zahlung",
       "blocks": [
         {
-          "p": "Paket, Anzahl der Filialen, Laufzeit, Gesamtpreis einschließlich Steuern und Zahlungsart des erworbenen Dienstes werden auf der Zahlungsseite und in der an den Käufer gesendeten Bestätigungs-E-Mail angezeigt. Die Listenpreise je Filiale zum Zeitpunkt des Inkrafttretens dieses Vertrags lauten:"
+          "p": "Art des erworbenen Abonnements (Hauptabonnement oder Zusatzfilial-Abonnement), Paket, Filiale, Laufzeit, Gesamtpreis einschließlich Steuern und Zahlungsart werden auf der Zahlungsseite und in der an den Käufer gesendeten Bestätigungs-E-Mail angezeigt. Jeder Betrieb hat ein Hauptabonnement, das seine erste Filiale zum Preis des gewählten Pakets umfasst. Für jede weitere Filiale wird ein eigenes Zusatzfilial-Abonnement abgeschlossen, das zum Preis des Pakets Menu für die beim Hinzufügen der Filiale gewählte monatliche oder jährliche Laufzeit berechnet wird. Ist das Hauptabonnement monatlich, können Zusatzfilial-Abonnements nur monatlich sein; ist es jährlich, kann ein Zusatzfilial-Abonnement monatlich oder jährlich sein. Wechselt das Hauptabonnement von jährlicher auf monatliche Laufzeit, werden jährliche Zusatzfilial-Abonnements zu ihrer jeweils nächsten Verlängerung auf monatliche Laufzeit umgestellt. Alle Filialen nutzen das Paket des Hauptabonnements. Die Listenpreise zum Zeitpunkt des Inkrafttretens dieses Vertrags lauten:"
         },
         {
           "table": {
             "head": [
-              "Paket",
-              "Monatlich (je Filiale)",
-              "Jährlich (je Filiale)"
+              "Abonnement",
+              "Monatlich",
+              "Jährlich"
             ],
             "rows": [
               [
-                "Menu",
+                "Hauptabonnement – Menu",
                 "399 TRY / 9 € / 12 $",
                 "3.990 TRY / 90 € / 120 $"
               ],
               [
-                "Order",
+                "Hauptabonnement – Order",
                 "999 TRY / 29 € / 35 $",
                 "9.990 TRY / 290 € / 350 $"
               ],
               [
-                "Smart",
+                "Hauptabonnement – Smart",
                 "1.999 TRY / 59 € / 69 $",
                 "19.990 TRY / 590 € / 690 $"
+              ],
+              [
+                "Zusatzfilial-Abonnement (je Filiale, alle Pakete)",
+                "399 TRY / 9 € / 12 $",
+                "3.990 TRY / 90 € / 120 $"
               ]
             ]
           }
@@ -101,9 +106,14 @@
         {
           "ul": [
             "Die Zahlung erfolgt per Kredit- oder Debitkarte über das lizenzierte Zahlungsinstitut iyzico. Kartendaten werden nicht in den Systemen des Verkäufers gespeichert.",
-            "Das Abonnement verlängert sich bis zur Kündigung automatisch um dieselbe Laufzeit, und das Entgelt für jede neue Laufzeit wird von der hinterlegten Karte eingezogen.",
-            "Rechnungen werden elektronisch mit den vom Käufer im Panel angegebenen Rechnungsangaben ausgestellt.",
-            "Preisänderungen werden mindestens 30 Tage im Voraus mitgeteilt und gelten ab der ersten Verlängerung nach der Mitteilung."
+            "Das Hauptabonnement und jedes Zusatzfilial-Abonnement verlängern sich bis zur Kündigung automatisch um dieselbe Laufzeit, jeweils zu ihrem eigenen Verlängerungsdatum, und das Entgelt für jede neue Laufzeit wird von der hinterlegten Karte eingezogen.",
+            "Ein Zusatzfilial-Abonnement wird beim Hinzufügen der Filiale ohne anteilige Berechnung in voller Höhe eingezogen.",
+            "Schlägt die Zahlung für ein Zusatzfilial-Abonnement fehl, wird nur diese Filiale eingeschränkt oder gesperrt, und die übrigen Filialen funktionieren weiter; schlägt die Zahlung für das Hauptabonnement fehl, sind alle Filialen betroffen.",
+            "Paket-Upgrades und -Downgrades erfolgen im Hauptabonnement, gelten für alle Filialen und ändern nur den Preis des Hauptabonnements; Einzelheiten regelt der Dienstleistungsvertrag für Betriebe.",
+            "Das Hauptabonnement und jedes Zusatzfilial-Abonnement werden gesondert eingezogen und in Rechnung gestellt; in der Rechnungsposition eines Zusatzfilial-Abonnements werden die Filiale genannt und angegeben, dass es sich um ein Zusatzfilial-Abonnement zum Preis des Pakets Menu handelt. Rechnungen werden elektronisch mit den vom Käufer im Panel angegebenen Rechnungsangaben ausgestellt.",
+            "Ein vom Verkäufer einer Filiale eingeräumtes Geschenkpaket gilt nur für diese Filiale während des Geschenkzeitraums; es ändert weder Paket noch Preis des Hauptabonnements noch andere Filialen, und dafür wird keine Zahlung erhoben.",
+            "Preisänderungen werden mindestens 30 Tage im Voraus mitgeteilt und gelten ab der ersten Verlängerung nach der Mitteilung.",
+            "Für Käufer, die vor Veröffentlichung dieser Fassung bereits ein Abonnement hatten, gelten die Änderungen dieser Fassung 30 Tage nach ihrer Mitteilung an den Käufer; für neue Käufer gelten sie ab der Annahme. Die Umstellung bestehender Abonnements auf dieses Modell richtet sich nach dem Dienstleistungsvertrag für Betriebe und erhöht den vom Käufer zu zahlenden Betrag nicht."
           ]
         }
       ]
@@ -113,7 +123,7 @@
       "heading": "4. Leistungserbringung (Lieferung)",
       "blocks": [
         {
-          "p": "Der Dienst wird elektronisch erbracht; eine physische Lieferung erfolgt nicht. Sobald die Zahlung bestätigt ist, wird das gewählte Paket für die betreffende Filiale im Konto des Käufers unter [app.artofmenu.com](https://app.artofmenu.com) freigeschaltet. Einzelheiten finden Sie in den [Liefer- und Erstattungsbedingungen](doc:delivery-returns)."
+          "p": "Der Dienst wird elektronisch erbracht; eine physische Lieferung erfolgt nicht. Sobald die Zahlung bestätigt ist, wird das erworbene Abonnement (Hauptabonnement oder Zusatzfilial-Abonnement) im Konto des Käufers unter [app.artofmenu.com](https://app.artofmenu.com) freigeschaltet. Einzelheiten finden Sie in den [Liefer- und Erstattungsbedingungen](doc:delivery-returns)."
         }
       ]
     },
@@ -134,7 +144,7 @@
       "heading": "6. Kündigung und Erstattung",
       "blocks": [
         {
-          "p": "Der Käufer kann sein Abonnement jederzeit im Panel kündigen; die Kündigung wird zum Ende der bezahlten Laufzeit wirksam. Das Entgelt für eine bereits begonnene Laufzeit wird grundsätzlich nicht erstattet. Bei fehlerhaften oder doppelten Abbuchungen, wenn der Dienst nicht freigeschaltet werden kann, sowie bei Beendigung des Vertrags durch den Verkäufer ohne Verschulden des Käufers erfolgt die Erstattung auf die für die Zahlung verwendete Karte. Einzelheiten finden Sie in den [Liefer- und Erstattungsbedingungen](doc:delivery-returns). **30-Tage-Zufriedenheitsgarantie:** Beim ersten kostenpflichtigen Abonnement eines Betriebs wird die erste Zahlung vollständig erstattet und das Abonnement beendet, wenn die Erstattung innerhalb von 30 Tagen nach der ersten Zahlung beim Supportteam oder unter hello@goktigin.com verlangt wird. Die Garantie gilt einmal pro Betrieb und nur für die erste Zahlung; Verlängerungen, zusätzliche Filialen und Paket-Upgrades sind nicht erfasst."
+          "p": "Der Käufer kann das Hauptabonnement oder jedes Zusatzfilial-Abonnement gesondert jederzeit im Panel kündigen; die Kündigung wird zum Ende der bezahlten Laufzeit des betreffenden Abonnements wirksam. Zusatzfilial-Abonnements können ohne Hauptabonnement nicht fortbestehen: Die Kündigung des Hauptabonnements führt auch zur Kündigung aller Zusatzfilial-Abonnements, die sich dann nicht verlängern. Mit dem Ende der bezahlten Laufzeit des Hauptabonnements endet der Dienst auch in allen Zusatzfilialen; eine über diesen Zeitpunkt hinaus im Voraus bezahlte Restlaufzeit eines Zusatzfilial-Abonnements wird nicht erstattet und verfällt (die nachstehende 30-Tage-Zufriedenheitsgarantie bleibt unberührt). Das Entgelt für eine bereits begonnene Laufzeit wird grundsätzlich nicht erstattet. Bei fehlerhaften oder doppelten Abbuchungen, wenn der Dienst nicht freigeschaltet werden kann, sowie bei Beendigung des Vertrags durch den Verkäufer ohne Verschulden des Käufers erfolgt die Erstattung auf die für die Zahlung verwendete Karte. Einzelheiten finden Sie in den [Liefer- und Erstattungsbedingungen](doc:delivery-returns). **30-Tage-Zufriedenheitsgarantie:** Ist der Käufer innerhalb von 30 Tagen nach der ersten Zahlung des Betriebs mit dem Dienst nicht zufrieden und verlangt er innerhalb dieser Frist beim Supportteam oder unter hello@goktigin.com eine Erstattung, werden alle in diesem 30-Tage-Zeitraum geleisteten Zahlungen (einschließlich Hauptabonnement, Zusatzfilial-Abonnements und Paket-Upgrades) vollständig erstattet, und die Abonnements enden. Die Garantie gilt einmal pro Betrieb und erfasst keine Zahlungen, die später als 30 Tage nach der ersten Zahlung geleistet werden."
         }
       ]
     },
@@ -184,7 +194,7 @@
       "heading": "11. Inkrafttreten",
       "blocks": [
         {
-          "p": "Dieser Vertrag tritt in Kraft, wenn der Käufer ihn im Zahlungsschritt elektronisch annimmt und die Zahlung abgeschlossen ist. Die elektronischen Aufzeichnungen des Verkäufers dienen bei Streitigkeiten als Beweismittel."
+          "p": "Dieser Vertrag tritt in Kraft, wenn der Käufer ihn im Zahlungsschritt elektronisch annimmt und die Zahlung abgeschlossen ist. Die elektronischen Aufzeichnungen des Verkäufers dienen bei Streitigkeiten als Beweismittel. Für Käufer, die bereits vor dieser Fassung ein Abonnement hatten, gelten die Änderungen dieser Fassung 30 Tage nach ihrer Mitteilung an den Käufer."
         }
       ]
     }

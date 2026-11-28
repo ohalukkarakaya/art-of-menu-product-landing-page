@@ -1,9 +1,9 @@
 {
   "key": "delivery-returns",
-  "version": "1.1",
+  "version": "1.2",
   "locale": "en",
   "title": "Delivery and Refund Terms",
-  "effective": "2026-11-24",
+  "effective": "2026-11-27",
   "summary": "Art of Menu is a digital subscription service. Nothing is shipped; the service is activated in your account as soon as payment is confirmed.",
   "sections": [
     {
@@ -11,7 +11,10 @@
       "heading": "1. Nature of the Service",
       "blocks": [
         {
-          "p": "Art of Menu is cloud software that Göktigin Bilişim Teknoloji Ltd. Şti. (the “Company”) provides to restaurants, cafés, bars and similar businesses on a subscription basis. What you buy is the right to use the selected plan for the selected branch for a period (monthly or yearly). No physical goods are sold."
+          "p": "Art of Menu is cloud software that Göktigin Bilişim Teknoloji Ltd. Şti. (the “Company”) provides to restaurants, cafés, bars and similar businesses on a subscription basis. What you buy is the right to use the selected plan for a period (monthly or yearly): the main subscription covers the business's first branch and sets the plan for all its branches, and each additional branch subscription adds one further branch on that plan. No physical goods are sold."
+        },
+        {
+          "p": "These terms apply to new customers from acceptance; for customers who had a subscription before this version, they apply 30 days after the customer is notified."
         }
       ]
     },
@@ -22,7 +25,7 @@
         {
           "ul": [
             "**Method:** The service is delivered electronically through the panel at [app.artofmenu.com](https://app.artofmenu.com). There is no shipping or courier and no delivery fee.",
-            "**Time:** The plan is activated for the branch as soon as the payment is confirmed. The payment confirmation and invoice are sent to the account's email address.",
+            "**Time:** The subscription purchased (main subscription or additional branch subscription) is activated as soon as the payment is confirmed. The payment confirmation and invoice are sent to the account's email address.",
             "**Recipient:** The service is attached to the Art of Menu account of the business that paid.",
             "**Problems:** If the plan is not activated after payment, contact [hello@goktigin.com](mailto:hello@goktigin.com) or +90 554 238 70 07. The issue is fixed within 1 business day; otherwise the payment is refunded."
           ]
@@ -47,10 +50,12 @@
       "blocks": [
         {
           "ul": [
-            "A subscription can be cancelled at any time from the **Subscription** screen in the panel.",
+            "The main subscription and each additional branch subscription can be cancelled separately at any time from the **Subscription** screen in the panel; for example, an additional branch subscription can be cancelled when the branch closes.",
             "Cancellation takes effect at the end of the paid period; the service remains usable until then and the next period is not charged.",
             "A cancellation can be undone before the period ends.",
-            "Downgrades also take effect at the end of the period."
+            "Additional branch subscriptions cannot continue without the main subscription. Cancelling the main subscription also cancels every additional branch subscription, and they do not renew. When the main subscription's paid period ends, the service stops at all additional branches too; any prepaid time remaining on an additional branch subscription after that date is not refunded and lapses. This rule does not affect the 30-day satisfaction guarantee in section 5.",
+            "Downgrades are made on the main subscription, apply to all branches and also take effect at the end of the main subscription's period.",
+            "If the main subscription is monthly, additional branch subscriptions can only be monthly; if it is yearly, an additional branch subscription can be monthly or yearly. If the main subscription moves from yearly to monthly, yearly additional branch subscriptions switch to monthly at their own next renewal."
           ]
         }
       ]
@@ -67,7 +72,7 @@
             "duplicate charges or charges of a wrong amount for the same period: the full overcharged amount;",
             "the service could not be activated within the time in section 2 after payment: the full amount paid;",
             "the Company terminates the agreement without fault of the buyer: the fee for the paid, unused period;",
-            "a refund is requested within 30 days of the first payment of the business's first paid subscription (30-day satisfaction guarantee): the full first payment, and the subscription ends. The guarantee applies once per business and only to the first payment; it does not cover renewals, additional branches or plan upgrades;",
+            "the business is not satisfied and requests a refund within 30 days of its first payment (30-day satisfaction guarantee): all payments made in that 30-day period, in full (including the main subscription, additional branch subscriptions and plan upgrades), and the subscriptions end. The guarantee applies once per business and does not cover payments made more than 30 days after the first payment;",
             "other cases where mandatory law requires a refund."
           ]
         },

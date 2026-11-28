@@ -1,9 +1,9 @@
 {
   "key": "distance-sales",
-  "version": "1.1",
+  "version": "1.2",
   "locale": "es",
   "title": "Contrato de Venta a Distancia",
-  "effective": "2026-11-24",
+  "effective": "2026-11-27",
   "summary": "Este contrato establece las condiciones de compra en línea de las suscripciones de Art of Menu en app.artofmenu.com. Entra en vigor cuando se acepta electrónicamente en el paso de pago.",
   "sections": [
     {
@@ -61,7 +61,7 @@
       "heading": "2. Objeto",
       "blocks": [
         {
-          "p": "Este contrato regula los derechos y obligaciones de las partes cuando el comprador adquiere en línea un plan del software Art of Menu del Vendedor para un local y un período seleccionados. Las condiciones de uso detalladas figuran en el [Contrato de Servicio para Establecimientos](doc:business-terms), que forma parte integrante de este contrato."
+          "p": "Este contrato regula los derechos y obligaciones de las partes cuando el comprador adquiere en línea, para un período seleccionado, una suscripción principal a un plan del software Art of Menu del Vendedor o una suscripción de local adicional. Las condiciones de uso detalladas figuran en el [Contrato de Servicio para Establecimientos](doc:business-terms), que forma parte integrante de este contrato."
         }
       ]
     },
@@ -70,30 +70,35 @@
       "heading": "3. Servicio, precio y pago",
       "blocks": [
         {
-          "p": "El plan, el número de locales, el período, el precio total con impuestos incluidos y la forma de pago se muestran en el paso de pago y en el correo electrónico de confirmación. Los precios de tarifa por local en la fecha de entrada en vigor son:"
+          "p": "El tipo de suscripción adquirida (suscripción principal o suscripción de local adicional), el plan, el local, el período, el precio total con impuestos incluidos y la forma de pago se muestran en el paso de pago y en el correo electrónico de confirmación. Cada establecimiento tiene una única suscripción principal, que cubre su primer local al precio del plan elegido. Cada local adicional tiene su propia suscripción de local adicional, que se cobra al precio del plan Menu para el período mensual o anual elegido al añadir el local. Si la suscripción principal es mensual, las suscripciones de local adicional solo pueden ser mensuales; si es anual, la suscripción de local adicional puede ser mensual o anual. Si la suscripción principal pasa de anual a mensual, las suscripciones de local adicional anuales pasan a ser mensuales en su propia renovación siguiente. Todos los locales utilizan el plan de la suscripción principal. Los precios de tarifa en la fecha de entrada en vigor son:"
         },
         {
           "table": {
             "head": [
-              "Plan",
-              "Mensual (por local)",
-              "Anual (por local)"
+              "Suscripción",
+              "Mensual",
+              "Anual"
             ],
             "rows": [
               [
-                "Menu",
+                "Suscripción principal – Menu",
                 "399 TRY / 9 € / 12 $",
                 "3.990 TRY / 90 € / 120 $"
               ],
               [
-                "Order",
+                "Suscripción principal – Order",
                 "999 TRY / 29 € / 35 $",
                 "9.990 TRY / 290 € / 350 $"
               ],
               [
-                "Smart",
+                "Suscripción principal – Smart",
                 "1.999 TRY / 59 € / 69 $",
                 "19.990 TRY / 590 € / 690 $"
+              ],
+              [
+                "Suscripción de local adicional (por local, todos los planes)",
+                "399 TRY / 9 € / 12 $",
+                "3.990 TRY / 90 € / 120 $"
               ]
             ]
           }
@@ -101,9 +106,14 @@
         {
           "ul": [
             "El pago se realiza con tarjeta de crédito o débito a través de la entidad de pago autorizada iyzico. Los datos de la tarjeta no se almacenan en los sistemas del Vendedor.",
-            "La suscripción se renueva automáticamente por el mismo período hasta su cancelación, y cada nuevo período se cobra en la tarjeta guardada.",
-            "Las facturas se emiten electrónicamente con los datos de facturación indicados en el panel.",
-            "Los cambios de precio se comunican con al menos 30 días de antelación y se aplican a partir de la primera renovación posterior a la comunicación."
+            "La suscripción principal y cada suscripción de local adicional se renuevan automáticamente por el mismo período, cada una en su propia fecha de renovación, hasta su cancelación, y cada nuevo período se cobra en la tarjeta guardada.",
+            "La suscripción de local adicional se cobra íntegramente al añadir el local, sin prorrateo.",
+            "Si falla el pago de una suscripción de local adicional, solo se restringe o detiene ese local y los demás locales siguen funcionando; si falla el pago de la suscripción principal, se ven afectados todos los locales.",
+            "Los cambios a un plan superior o inferior se realizan en la suscripción principal, se aplican a todos los locales y solo modifican el precio de la suscripción principal, según lo previsto en el Contrato de Servicio para Establecimientos.",
+            "La suscripción principal y cada suscripción de local adicional se cobran y facturan por separado; en la línea de factura de una suscripción de local adicional se indican el nombre del local y que se trata de una suscripción de local adicional al precio del plan Menu. Las facturas se emiten electrónicamente con los datos de facturación indicados en el panel.",
+            "El plan de obsequio que el Vendedor conceda a un local se aplica únicamente a ese local durante el período de obsequio; no modifica el plan ni el precio de la suscripción principal ni afecta a los demás locales, y no se cobra ningún pago por él.",
+            "Los cambios de precio se comunican con al menos 30 días de antelación y se aplican a partir de la primera renovación posterior a la comunicación.",
+            "Para el comprador que tuviera una suscripción antes de la publicación de esta versión, los cambios de esta versión se aplican 30 días después de su notificación al comprador; para los nuevos compradores se aplican desde la aceptación. La transición de las suscripciones existentes a este modelo se rige por el Contrato de Servicio para Establecimientos y no aumenta el importe que paga el comprador."
           ]
         }
       ]
@@ -113,7 +123,7 @@
       "heading": "4. Ejecución (entrega)",
       "blocks": [
         {
-          "p": "El servicio se presta por vía electrónica; no se realiza ningún envío físico. En cuanto se confirma el pago, el plan se activa para el local en la cuenta del comprador en [app.artofmenu.com](https://app.artofmenu.com). Consulte las [Condiciones de Entrega y Reembolso](doc:delivery-returns)."
+          "p": "El servicio se presta por vía electrónica; no se realiza ningún envío físico. En cuanto se confirma el pago, la suscripción adquirida (suscripción principal o suscripción de local adicional) se activa en la cuenta del comprador en [app.artofmenu.com](https://app.artofmenu.com). Consulte las [Condiciones de Entrega y Reembolso](doc:delivery-returns)."
         }
       ]
     },
@@ -134,7 +144,7 @@
       "heading": "6. Cancelación y reembolsos",
       "blocks": [
         {
-          "p": "El comprador puede cancelar en cualquier momento desde el panel; la cancelación surte efecto al final del período pagado. Como norma general, no se reembolsan las cuotas de un período ya iniciado. En caso de cobros duplicados o erróneos, de imposibilidad de activar el servicio o de resolución por parte del Vendedor sin culpa del comprador, el reembolso se abona en la tarjeta utilizada. Consulte las [Condiciones de Entrega y Reembolso](doc:delivery-returns). **Garantía de satisfacción de 30 días:** en la primera suscripción de pago de un establecimiento, si se solicita el reembolso al equipo de soporte o en hello@goktigin.com dentro de los 30 días siguientes al primer pago, se reembolsa íntegramente el primer pago y la suscripción finaliza. La garantía se aplica una sola vez por establecimiento y solo al primer pago; no cubre renovaciones, sucursales adicionales ni cambios a un plan superior."
+          "p": "El comprador puede cancelar en cualquier momento desde el panel la suscripción principal o, por separado, cualquier suscripción de local adicional; la cancelación surte efecto al final del período pagado de la suscripción correspondiente. Las suscripciones de local adicional no pueden continuar sin la suscripción principal: la cancelación de la suscripción principal cancela también todas las suscripciones de local adicional, que no se renuevan. Cuando finaliza el período pagado de la suscripción principal, el servicio se detiene también en todos los locales adicionales; el tiempo prepagado que le quede a una suscripción de local adicional después de esa fecha no se reembolsa y se pierde (sin perjuicio de la garantía de satisfacción de 30 días que figura a continuación). Como norma general, no se reembolsan las cuotas de un período ya iniciado. En caso de cobros duplicados o erróneos, de imposibilidad de activar el servicio o de resolución por parte del Vendedor sin culpa del comprador, el reembolso se abona en la tarjeta utilizada. Consulte las [Condiciones de Entrega y Reembolso](doc:delivery-returns). **Garantía de satisfacción de 30 días:** si el comprador no está satisfecho con el servicio dentro de los 30 días siguientes al primer pago del establecimiento y solicita el reembolso al equipo de soporte o en hello@goktigin.com dentro de ese plazo, se reembolsan íntegramente todos los pagos efectuados en ese período de 30 días (incluidos la suscripción principal, las suscripciones de local adicional y los cambios a un plan superior) y las suscripciones finalizan. La garantía se aplica una sola vez por establecimiento y no cubre los pagos efectuados después de transcurridos 30 días desde el primer pago."
         }
       ]
     },
@@ -184,7 +194,7 @@
       "heading": "11. Entrada en vigor",
       "blocks": [
         {
-          "p": "Este contrato entra en vigor cuando el comprador lo acepta electrónicamente en el paso de pago y se completa el pago. Los registros electrónicos del Vendedor constituyen prueba en caso de controversia."
+          "p": "Este contrato entra en vigor cuando el comprador lo acepta electrónicamente en el paso de pago y se completa el pago. Los registros electrónicos del Vendedor constituyen prueba en caso de controversia. Para el comprador que tuviera una suscripción antes de esta versión, los cambios de esta versión se aplican 30 días después de su notificación al comprador."
         }
       ]
     }

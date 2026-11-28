@@ -1,9 +1,9 @@
 {
   "key": "delivery-returns",
-  "version": "1.1",
+  "version": "1.2",
   "locale": "it",
   "title": "Condizioni di consegna e rimborso",
-  "effective": "2026-11-24",
+  "effective": "2026-11-27",
   "summary": "Art of Menu è un servizio digitale in abbonamento. Non sono previste consegne fisiche né spedizioni; il servizio viene attivato nel Suo account non appena il pagamento è confermato.",
   "sections": [
     {
@@ -11,7 +11,10 @@
       "heading": "1. Natura del servizio",
       "blocks": [
         {
-          "p": "Art of Menu è un software in cloud che Göktigin Bilişim Teknoloji Ltd. Şti. (la “Società”) offre in abbonamento ad attività quali ristoranti, caffè e bar. Ciò che viene acquistato è il diritto di utilizzare il piano scelto per la sede selezionata per un determinato periodo (mensile o annuale). Non vengono venduti prodotti fisici."
+          "p": "Art of Menu è un software in cloud che Göktigin Bilişim Teknoloji Ltd. Şti. (la “Società”) offre in abbonamento ad attività quali ristoranti, caffè e bar. Ciò che viene acquistato è il diritto di utilizzare il piano scelto per un determinato periodo (mensile o annuale): l'abbonamento principale copre la prima sede dell'attività e determina il piano di tutte le sue sedi, mentre ciascun abbonamento per sede aggiuntiva aggiunge un'ulteriore sede con tale piano. Non vengono venduti prodotti fisici."
+        },
+        {
+          "p": "Le presenti condizioni si applicano ai nuovi clienti dal momento dell'accettazione; per i clienti che avevano un abbonamento prima della presente versione, si applicano 30 giorni dopo la loro comunicazione al cliente."
         }
       ]
     },
@@ -22,7 +25,7 @@
         {
           "ul": [
             "**Modalità di consegna:** il servizio è fornito in formato elettronico tramite il pannello su [app.artofmenu.com](https://app.artofmenu.com). Non sono previsti spedizioni, corrieri o invii fisici e non è addebitato alcun costo di consegna.",
-            "**Tempi di consegna:** il piano scelto viene attivato per la relativa sede nel momento in cui il pagamento è confermato. La conferma del pagamento e la fattura sono inviate all'indirizzo e-mail registrato nell'account.",
+            "**Tempi di consegna:** l'abbonamento acquistato (principale o per sede aggiuntiva) viene attivato nel momento in cui il pagamento è confermato. La conferma del pagamento e la fattura sono inviate all'indirizzo e-mail registrato nell'account.",
             "**Destinatario:** il servizio è associato all'account Art of Menu dell'attività che ha effettuato il pagamento.",
             "**Disservizi:** se, nonostante il pagamento, il piano non viene attivato, può contattare [hello@goktigin.com](mailto:hello@goktigin.com) o il numero +90 554 238 70 07. Il problema viene risolto entro 1 giorno lavorativo; in caso contrario, il pagamento viene rimborsato."
           ]
@@ -47,10 +50,12 @@
       "blocks": [
         {
           "ul": [
-            "L'abbonamento può essere disdetto in qualsiasi momento dalla schermata **Abbonamento** del pannello.",
+            "L'abbonamento principale e ciascun abbonamento per sede aggiuntiva possono essere disdetti separatamente in qualsiasi momento dalla schermata **Abbonamento** del pannello, ad esempio l'abbonamento per sede aggiuntiva alla chiusura della sede.",
             "La disdetta ha effetto alla fine del periodo già pagato; fino a tale data il servizio resta utilizzabile e per il periodo successivo non viene addebitato alcun corrispettivo.",
             "La disdetta può essere revocata prima della fine del periodo.",
-            "Anche il passaggio a un piano inferiore ha effetto alla fine del periodo."
+            "Gli abbonamenti per sede aggiuntiva non possono proseguire senza l'abbonamento principale. La disdetta dell'abbonamento principale comporta la disdetta di tutti gli abbonamenti per sede aggiuntiva, che non si rinnovano. Alla fine del periodo già pagato dell'abbonamento principale il servizio cessa anche in tutte le sedi aggiuntive; il periodo prepagato residuo di un abbonamento per sede aggiuntiva successivo a tale data non è rimborsato e si considera decaduto. Questa regola non incide sulla garanzia di soddisfazione di 30 giorni di cui alla sezione 5.",
+            "Il passaggio a un piano inferiore avviene nell'abbonamento principale, si applica a tutte le sedi e ha anch'esso effetto alla fine del periodo dell'abbonamento principale.",
+            "Se l'abbonamento principale è mensile, gli abbonamenti per sede aggiuntiva possono essere solo mensili; se è annuale, l'abbonamento per sede aggiuntiva può essere mensile o annuale. Se l'abbonamento principale passa dalla periodicità annuale a quella mensile, gli abbonamenti per sede aggiuntiva annuali passano alla periodicità mensile al rispettivo rinnovo successivo."
           ]
         }
       ]
@@ -67,7 +72,7 @@
             "addebiti multipli o di importo errato per lo stesso periodo: l'intero importo addebitato in eccesso;",
             "mancata attivazione del servizio, nonostante il pagamento, entro il termine indicato alla sezione 2: l'intero importo pagato;",
             "risoluzione del contratto da parte della Società senza colpa dell'acquirente: il corrispettivo relativo al periodo pagato e non utilizzato;",
-            "il rimborso viene richiesto entro 30 giorni dal primo pagamento del primo abbonamento a pagamento dell'attività (garanzia di soddisfazione di 30 giorni): l'intero primo pagamento, e l'abbonamento termina. La garanzia vale una sola volta per attività e solo per il primo pagamento; non copre rinnovi, sedi aggiuntive né passaggi a un piano superiore;",
+            "l'attività non è soddisfatta e richiede il rimborso entro 30 giorni dal suo primo pagamento (garanzia di soddisfazione di 30 giorni): l'intero importo di tutti i pagamenti effettuati in tale periodo di 30 giorni (compresi l'abbonamento principale, gli abbonamenti per sede aggiuntiva e i passaggi a un piano superiore), e gli abbonamenti terminano. La garanzia vale una sola volta per attività e non copre i pagamenti effettuati oltre 30 giorni dopo il primo pagamento;",
             "altri casi in cui il rimborso sia imposto da norme imperative."
           ]
         },

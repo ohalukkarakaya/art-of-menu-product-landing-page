@@ -1,9 +1,9 @@
 {
   "key": "distance-sales",
-  "version": "1.1",
+  "version": "1.2",
   "locale": "it",
   "title": "Contratto di vendita a distanza",
-  "effective": "2026-11-24",
+  "effective": "2026-11-27",
   "summary": "Il presente contratto disciplina le condizioni di acquisto online degli abbonamenti Art of Menu su app.artofmenu.com. Entra in vigore con l'accettazione elettronica nella fase di pagamento.",
   "sections": [
     {
@@ -61,7 +61,7 @@
       "heading": "2. Oggetto del contratto",
       "blocks": [
         {
-          "p": "Oggetto del presente contratto sono i diritti e gli obblighi delle parti relativi all'acquisto online, da parte dell'Acquirente, del piano da esso scelto del software Art of Menu del Venditore, per la sede e il periodo selezionati. Le condizioni d'uso dettagliate del servizio sono contenute nel [Contratto di Servizio per le Attività](doc:business-terms), che costituisce parte integrante del presente contratto."
+          "p": "Oggetto del presente contratto sono i diritti e gli obblighi delle parti relativi all'acquisto online, da parte dell'Acquirente, per il periodo selezionato, di un abbonamento principale al piano da esso scelto del software Art of Menu del Venditore o di un abbonamento per sede aggiuntiva. Le condizioni d'uso dettagliate del servizio sono contenute nel [Contratto di Servizio per le Attività](doc:business-terms), che costituisce parte integrante del presente contratto."
         }
       ]
     },
@@ -70,30 +70,35 @@
       "heading": "3. Servizio, prezzo e pagamento",
       "blocks": [
         {
-          "p": "Il piano, il numero di sedi, il periodo, il prezzo totale comprensivo di imposte e la modalità di pagamento del servizio acquistato sono indicati nella schermata di pagamento e nell'e-mail di conferma inviata all'Acquirente. I prezzi di listino per sede alla data di entrata in vigore del presente contratto sono i seguenti:"
+          "p": "Il tipo di abbonamento acquistato (abbonamento principale o abbonamento per sede aggiuntiva), il piano, la sede, il periodo, il prezzo totale comprensivo di imposte e la modalità di pagamento sono indicati nella schermata di pagamento e nell'e-mail di conferma inviata all'Acquirente. Ogni attività ha un unico abbonamento principale, che copre la sua prima sede al prezzo del piano scelto. Ciascuna sede ulteriore ha un proprio abbonamento per sede aggiuntiva, addebitato al prezzo del piano Menu per la periodicità mensile o annuale scelta al momento dell'aggiunta della sede. Se l'abbonamento principale è mensile, gli abbonamenti per sede aggiuntiva possono essere solo mensili; se è annuale, l'abbonamento per sede aggiuntiva può essere mensile o annuale. Se l'abbonamento principale passa dalla periodicità annuale a quella mensile, gli abbonamenti per sede aggiuntiva annuali passano alla periodicità mensile al rispettivo rinnovo successivo. Tutte le sedi utilizzano il piano dell'abbonamento principale. I prezzi di listino alla data di entrata in vigore del presente contratto sono i seguenti:"
         },
         {
           "table": {
             "head": [
-              "Piano",
-              "Mensile (per sede)",
-              "Annuale (per sede)"
+              "Abbonamento",
+              "Mensile",
+              "Annuale"
             ],
             "rows": [
               [
-                "Menu",
+                "Abbonamento principale – Menu",
                 "399 TRY / 9 € / 12 $",
                 "3.990 TRY / 90 € / 120 $"
               ],
               [
-                "Order",
+                "Abbonamento principale – Order",
                 "999 TRY / 29 € / 35 $",
                 "9.990 TRY / 290 € / 350 $"
               ],
               [
-                "Smart",
+                "Abbonamento principale – Smart",
                 "1.999 TRY / 59 € / 69 $",
                 "19.990 TRY / 590 € / 690 $"
+              ],
+              [
+                "Abbonamento per sede aggiuntiva (per sede, tutti i piani)",
+                "399 TRY / 9 € / 12 $",
+                "3.990 TRY / 90 € / 120 $"
               ]
             ]
           }
@@ -101,9 +106,14 @@
         {
           "ul": [
             "Il pagamento è effettuato con carta di credito o di debito tramite l'infrastruttura dell'istituto di pagamento autorizzato iyzico. I dati della carta non sono conservati nei sistemi del Venditore.",
-            "L'abbonamento si rinnova automaticamente per la stessa durata fino alla disdetta e il corrispettivo di ogni nuovo periodo è addebitato sulla carta registrata.",
-            "La fattura è emessa in formato elettronico con i dati indicati dall'Acquirente nel pannello.",
-            "Le variazioni di prezzo sono comunicate con almeno 30 giorni di preavviso e si applicano a partire dal primo rinnovo successivo alla comunicazione."
+            "L'abbonamento principale e ciascun abbonamento per sede aggiuntiva si rinnovano automaticamente per la stessa durata, ciascuno alla propria data di rinnovo, fino alla disdetta, e il corrispettivo di ogni nuovo periodo è addebitato sulla carta registrata.",
+            "L'abbonamento per sede aggiuntiva è addebitato per intero al momento dell'aggiunta della sede, senza calcolo proporzionale.",
+            "Se il pagamento di un abbonamento per sede aggiuntiva non va a buon fine, solo tale sede viene limitata o sospesa e le altre sedi continuano a funzionare; se non va a buon fine il pagamento dell'abbonamento principale, sono interessate tutte le sedi.",
+            "Il passaggio a un piano superiore o inferiore avviene nell'abbonamento principale, si applica a tutte le sedi e modifica solo il prezzo dell'abbonamento principale, secondo quanto previsto dal Contratto di Servizio per le Attività.",
+            "L'abbonamento principale e ciascun abbonamento per sede aggiuntiva sono addebitati e fatturati separatamente; nella riga di fattura di un abbonamento per sede aggiuntiva sono indicati il nome della sede e che si tratta di un abbonamento per sede aggiuntiva al prezzo del piano Menu. Le fatture sono emesse in formato elettronico con i dati indicati dall'Acquirente nel pannello.",
+            "Il piano in omaggio concesso dal Venditore a una sede si applica solo a tale sede per il periodo dell'omaggio; non modifica il piano né il prezzo dell'abbonamento principale né le altre sedi e per esso non è richiesto alcun pagamento.",
+            "Le variazioni di prezzo sono comunicate con almeno 30 giorni di preavviso e si applicano a partire dal primo rinnovo successivo alla comunicazione.",
+            "Per l'Acquirente che aveva un abbonamento prima della pubblicazione della presente versione, le modifiche in essa contenute si applicano 30 giorni dopo la loro comunicazione all'Acquirente; per i nuovi Acquirenti si applicano dal momento dell'accettazione. Il passaggio degli abbonamenti esistenti a questo modello è disciplinato dal Contratto di Servizio per le Attività e non aumenta l'importo pagato dall'Acquirente."
           ]
         }
       ]
@@ -113,7 +123,7 @@
       "heading": "4. Esecuzione del servizio (consegna)",
       "blocks": [
         {
-          "p": "Il servizio è eseguito in formato elettronico; non è prevista alcuna consegna fisica. Nel momento in cui il pagamento è confermato, il piano scelto viene attivato per la relativa sede nell'account dell'Acquirente su [app.artofmenu.com](https://app.artofmenu.com). I dettagli sono riportati nella pagina [Condizioni di consegna e rimborso](doc:delivery-returns)."
+          "p": "Il servizio è eseguito in formato elettronico; non è prevista alcuna consegna fisica. Nel momento in cui il pagamento è confermato, l'abbonamento acquistato (principale o per sede aggiuntiva) viene attivato nell'account dell'Acquirente su [app.artofmenu.com](https://app.artofmenu.com). I dettagli sono riportati nella pagina [Condizioni di consegna e rimborso](doc:delivery-returns)."
         }
       ]
     },
@@ -134,7 +144,7 @@
       "heading": "6. Disdetta e rimborso",
       "blocks": [
         {
-          "p": "L'Acquirente può disdire l'abbonamento in qualsiasi momento dal pannello; la disdetta ha effetto alla fine del periodo già pagato. Di regola, il corrispettivo di un periodo già iniziato non è rimborsato. In caso di addebito errato o duplicato, di mancata attivazione del servizio o di risoluzione del contratto da parte del Venditore senza colpa dell'Acquirente, il rimborso è effettuato sulla carta utilizzata per il pagamento. I dettagli sono riportati nella pagina [Condizioni di consegna e rimborso](doc:delivery-returns). **Garanzia di soddisfazione di 30 giorni:** per il primo abbonamento a pagamento di un'attività, se il rimborso viene richiesto al team di assistenza o a hello@goktigin.com entro 30 giorni dal primo pagamento, il primo pagamento viene rimborsato per intero e l'abbonamento termina. La garanzia vale una sola volta per attività e solo per il primo pagamento; non copre rinnovi, sedi aggiuntive né passaggi a un piano superiore."
+          "p": "L'Acquirente può disdire in qualsiasi momento dal pannello l'abbonamento principale o, separatamente, qualsiasi abbonamento per sede aggiuntiva; la disdetta ha effetto alla fine del periodo già pagato dell'abbonamento interessato. Gli abbonamenti per sede aggiuntiva non possono proseguire senza l'abbonamento principale: la disdetta dell'abbonamento principale comporta la disdetta di tutti gli abbonamenti per sede aggiuntiva, che non si rinnovano. Alla fine del periodo già pagato dell'abbonamento principale il servizio cessa anche in tutte le sedi aggiuntive; il periodo prepagato residuo di un abbonamento per sede aggiuntiva successivo a tale data non è rimborsato e si considera decaduto (resta salva la garanzia di soddisfazione di 30 giorni indicata di seguito). Di regola, il corrispettivo di un periodo già iniziato non è rimborsato. In caso di addebito errato o duplicato, di mancata attivazione del servizio o di risoluzione del contratto da parte del Venditore senza colpa dell'Acquirente, il rimborso è effettuato sulla carta utilizzata per il pagamento. I dettagli sono riportati nella pagina [Condizioni di consegna e rimborso](doc:delivery-returns). **Garanzia di soddisfazione di 30 giorni:** se l'Acquirente non è soddisfatto del servizio entro 30 giorni dal primo pagamento dell'attività e richiede il rimborso al team di assistenza o a hello@goktigin.com entro tale termine, tutti i pagamenti effettuati in tale periodo di 30 giorni (compresi l'abbonamento principale, gli abbonamenti per sede aggiuntiva e i passaggi a un piano superiore) sono rimborsati per intero e gli abbonamenti terminano. La garanzia vale una sola volta per attività e non copre i pagamenti effettuati oltre 30 giorni dopo il primo pagamento."
         }
       ]
     },
@@ -184,7 +194,7 @@
       "heading": "11. Entrata in vigore",
       "blocks": [
         {
-          "p": "Il presente contratto entra in vigore con l'accettazione elettronica da parte dell'Acquirente nella fase di pagamento e con il completamento del pagamento. Le registrazioni elettroniche del Venditore costituiscono prova in caso di controversia."
+          "p": "Il presente contratto entra in vigore con l'accettazione elettronica da parte dell'Acquirente nella fase di pagamento e con il completamento del pagamento. Le registrazioni elettroniche del Venditore costituiscono prova in caso di controversia. Per l'Acquirente che aveva un abbonamento prima della presente versione, le modifiche in essa contenute si applicano 30 giorni dopo la loro comunicazione all'Acquirente."
         }
       ]
     }

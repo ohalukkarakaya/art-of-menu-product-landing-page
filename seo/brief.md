@@ -46,7 +46,13 @@ Features (use exactly these; do not invent others):
   businesses; cancel in one step and keep using it until the paid period ends; data stays if you move to
   a smaller plan.
 
-Plans (prices per branch; yearly = 12 months for the price of 10):
+Plans (prices per business; yearly = 12 months for the price of 10). A business buys one main
+subscription on one plan; it covers the first branch. Each additional branch is its own subscription at
+the Menu price (399 ₺ / €9 / $12 a month, or 10× that a year), billed monthly under a monthly main
+subscription and monthly or yearly under a yearly one, and cancellable on its own. When the main
+subscription ends, every branch stops; time left on additional branches is not refunded. Every branch gets the main plan's features; upgrading
+the plan upgrades all branches and changes only the main subscription's price. Never write "per branch"
+prices:
 
 | Plan  | Turkey (TRY) | Europe (EUR) | Elsewhere (USD) | Contains |
 |-------|--------------|--------------|-----------------|----------|
@@ -84,7 +90,7 @@ extra comma clauses, no "in today's fast-paced world", no "unlock", "elevate", "
 | key | page angle | main queries (adapt per market) |
 |-----|-----------|----------------------------------|
 | `qr-menu` | Hub: what a QR menu is, what ArtOfMenu's QR menu does, who it is for, links to every other page. | qr menü / qr code menu / QR-Code-Speisekarte / menú QR, carta QR / menu QR code / menu QR code |
-| `pricing` | "How much does a QR menu cost": what drives price, what each plan includes, per branch, yearly saving, honest comparison of paying for software vs printing menus. Value for money (uygun fiyatlı / affordable). | qr menü fiyatları, qr menu pricing, Preise, precio, prezzi, prix |
+| `pricing` | "How much does a QR menu cost": what drives price, what each plan includes, first branch included + Menu price per extra branch, yearly saving, honest comparison of paying for software vs printing menus. Value for money (uygun fiyatlı / affordable). | qr menü fiyatları, qr menu pricing, Preise, precio, prezzi, prix |
 | `restaurant` | QR menu for restaurants: courses, many items, allergens, tourists, table ordering at busy lunch. | restoran qr menü, qr menu for restaurants, … |
 | `cafe` | QR menu for cafés and coffee shops (Italy: bar/caffetteria): breakfast rush, seasonal drinks, desserts pairing, weather. | kafe qr menü, qr menu for cafe |
 | `bar` | QR menu for bars and pubs (Italy: cocktail bar/pub; Spain: bar de copas/tapas): night service, rounds, calling the waiter, drinks running out. | bar qr menü, qr menu bar |
@@ -141,7 +147,7 @@ extra comma clauses, no "in today's fast-paced world", no "unlock", "elevate", "
   "langName": "Türkçe", "home": "Ana sayfa", "notify": "Çıkınca haber verelim", "pricing": "Fiyatlar",
   "soon": "Yakında", "answerLabel": "Kısaca", "featuresTitle": "ArtOfMenu'de bu sayfayla ilgili",
   "faqTitle": "Sık sorulan sorular", "relatedTitle": "İlgili sayfalar", "allPages": "Tüm sayfalar",
-  "plansTitle": "Paketler", "plansLead": "…", "perBranch": "şube başına", "from": "başlayan fiyatlarla",
+  "plansTitle": "Paketler", "plansLead": "…", "perBranch": "işletme başına", "from": "başlayan fiyatlarla",
   "footerTagline": "Kafe, restoran, bar ve pastaneler için QR menü, masadan sipariş ve akıllı fiyatlandırma.",
   "languages": "Diller", "skip": "İçeriğe geç",
   "features": {
