@@ -61,6 +61,10 @@
         var f = d.getElementsByTagName(s)[0]; f.parentNode.insertBefore(j, f);
       })(window, document, 'script', 'https://bzrcdn.openai.com/sdk/oaiq.min.js');
       window.oaiq('init', { pixelId: '4xRcQJ5LMEyLucP6C7SMai', debug: false });
+      // The SDK records no page view by itself; one per page load, after consent.
+      window.oaiq('measure', 'page_viewed', { type: 'contents', contents: [
+        { id: location.pathname || '/', name: (document.title || 'Art of Menu').slice(0, 120), content_type: 'page' }
+      ] });
     }
   }
   function banner() {
