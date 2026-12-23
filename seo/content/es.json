@@ -95,10 +95,10 @@
   "pages": {
     "qr-menu": {
       "slug": "carta-qr",
-      "title": "Carta QR y menú QR para su local | ArtOfMenu",
+      "title": "Carta digital y menú QR para restaurantes | ArtOfMenu",
       "description": "Qué es una carta QR, qué hace la de ArtOfMenu y para qué locales sirve: idiomas, alérgenos, pedidos desde la mesa y precio por negocio.",
       "eyebrow": "Carta QR",
-      "h1": "Carta QR para restaurantes, bares y cafeterías",
+      "h1": "Carta digital con QR para restaurantes, bares y cafeterías",
       "lead": "Una carta QR es la carta de su local en el móvil del cliente: escanea el código de la mesa y la ve al momento, con fotos, precios y alérgenos. ArtOfMenu le suma el idioma automático, los pedidos desde la mesa y una carta que se ordena sola según el día.",
       "answer": "Una carta QR, o menú QR, es una carta digital que el cliente abre escaneando con el móvil un código impreso en la mesa. ArtOfMenu es un servicio de carta QR para cafeterías, restaurantes, bares y pastelerías: muestra cada plato con foto y alérgenos en el idioma del teléfono del cliente, y el dueño cambia la carta cuando quiere sin reimprimir el código.",
       "sections": [
@@ -184,7 +184,8 @@
         "bar",
         "pricing",
         "how-to"
-      ]
+      ],
+      "updated": "2026-12-23"
     },
     "pricing": {
       "slug": "precio-menu-qr",
@@ -246,8 +247,8 @@
       ],
       "faq": [
         {
-          "q": "¿Hay un plan gratuito o un periodo de prueba?",
-          "a": "No. ArtOfMenu no tiene plan gratuito ni periodo de prueba: el primer periodo se cobra al empezar la suscripción. El plan más sencillo, Menu, cuesta 9 € al mes, o 90 € al año con el pago anual, e incluye ya la carta QR completa con fotos, alérgenos e idiomas."
+          "q": "¿Hay un menú QR gratis?",
+          "a": "Los generadores de QR gratuitos suelen darle un código que lleva a un PDF o a un enlace. ArtOfMenu no tiene plan gratuito ni periodo de prueba; el plan más bajo cuesta 9 € al mes. Antes de decidirse puede abrir la carta de ejemplo en su móvil, y si cambia de idea en los 30 días siguientes al primer pago, le devolvemos el dinero."
         },
         {
           "q": "¿El precio es por local o por negocio?",
@@ -275,7 +276,8 @@
         "how-to",
         "ordering",
         "smart"
-      ]
+      ],
+      "updated": "2026-12-23"
     },
     "restaurant": {
       "slug": "menu-qr-restaurante",
@@ -702,13 +704,24 @@
     },
     "ordering": {
       "slug": "pedidos-desde-la-mesa",
-      "title": "Pedidos desde la mesa con carta QR | ArtOfMenu",
-      "description": "Cómo funciona un sistema de pedidos desde la mesa: el cliente pide en la carta QR, el camarero lo ve en su móvil. Qué incluye y qué no sustituye.",
+      "title": "Sistema de pedidos para restaurantes con QR | ArtOfMenu",
+      "description": "Sistema de pedidos para restaurantes, bares y cafeterías: el cliente pide desde la mesa con el QR y el camarero lo ve en su móvil. 29 € al mes, sin cobro por mesa.",
       "eyebrow": "Pedidos",
-      "h1": "Sistema de pedidos desde la mesa",
-      "lead": "Con un sistema de pedidos desde la mesa, el cliente elige en la carta QR, envía el pedido y el camarero lo recibe al instante en su móvil. En ArtOfMenu viene en el plan Order, a 29 € al mes.",
+      "h1": "Sistema de pedidos para restaurantes con QR en la mesa",
+      "lead": "ArtOfMenu es un sistema de pedidos desde la mesa: el cliente elige en la carta QR, envía el pedido y el camarero lo ve en su móvil. Cuesta 29 € al mes, tenga las mesas que tenga.",
       "answer": "Un sistema de pedidos desde la mesa permite al cliente pedir desde la carta digital que abre con el QR de su mesa, sin esperar a que le tomen nota. En ArtOfMenu el pedido llega al momento a la pantalla del camarero en su móvil, con aviso, y el cliente también puede llamarle, pedir agua o pedir la cuenta. No sustituye al TPV ni cobra.",
       "sections": [
+        {
+          "h2": "¿TPV o sistema de pedidos con QR?",
+          "body": [
+            "Al buscar un sistema de pedidos aparecen dos tipos de producto. El TPV abre y cierra cuentas, imprime tickets y cobra. El sistema de pedidos con QR lleva el pedido de la mesa al camarero. ArtOfMenu es de este segundo tipo y funciona junto a su TPV; el camarero sigue registrando allí el pedido."
+          ],
+          "bullets": [
+            "Si necesita cuentas, tickets y cobros, lo que busca es un TPV.",
+            "Si quiere que el cliente pida con su propio móvil, le basta un sistema de pedidos con QR.",
+            "Si ya tiene un TPV que le funciona, consérvelo y añada ArtOfMenu."
+          ]
+        },
         {
           "h2": "Quién gana con los pedidos desde la mesa",
           "body": [
@@ -739,6 +752,13 @@
           "h2": "Stock e informes en el plan Smart",
           "body": [
             "El stock y los informes de ventas forman parte del plan Smart. El stock va por receta: si se acaba un ingrediente, los platos que lo llevan se marcan como agotados en la carta y nadie los puede pedir, y los informes le enseñan qué se ha vendido."
+          ]
+        },
+        {
+          "h2": "Cuánto paga una cafetería con un solo local",
+          "body": [
+            "Un local con el plan Order paga 29 € al mes o 290 € al año. No se cobra por mesa y los camareros usan sus propios móviles, así que no hay que comprar tabletas ni pulsadores. Un segundo local suma 9 €, es decir, 38 € al mes por los dos.",
+            "Si cambia de idea en los 30 días siguientes al primer pago, le devolvemos el dinero."
           ]
         }
       ],
@@ -800,7 +820,8 @@
         "bar",
         "pricing",
         "restaurant-sales"
-      ]
+      ],
+      "updated": "2026-12-23"
     },
     "multilingual": {
       "slug": "carta-multilingue",
@@ -1531,10 +1552,10 @@
     },
     "how-to": {
       "slug": "crear-menu-qr",
-      "title": "Cómo crear un menú QR paso a paso | ArtOfMenu",
+      "title": "Crear un menú digital con QR paso a paso | ArtOfMenu",
       "description": "Cómo hacer un menú QR para su restaurante o bar: monte la carta en el panel o ponga su PDF online el mismo día, imprima el código y cambie precios después.",
       "eyebrow": "Paso a paso",
-      "h1": "Cómo crear un menú QR para su local",
+      "h1": "Cómo crear un menú digital con QR para su local",
       "lead": "Para crear un menú QR necesita su carta, un servicio que la publique online y un código impreso en cada mesa. Con ArtOfMenu se registra en el panel y monta la carta allí, o pone online el PDF que ya tiene el mismo día.",
       "answer": "Crear un menú QR consiste en publicar la carta en internet y colocar en cada mesa un código QR que lleve a ella. Con ArtOfMenu puede poner online su PDF el mismo día, en cualquier plan, o montar la carta en vivo en el panel con fotos, precios y alérgenos, y después imprimir el código. El QR no cambia nunca: cuando cambia un precio o un plato, lo actualiza en la carta y las mesas lo ven al momento.",
       "sections": [
@@ -1649,7 +1670,8 @@
         "design",
         "qr-menu",
         "multilingual"
-      ]
+      ],
+      "updated": "2026-12-23"
     }
   }
 }

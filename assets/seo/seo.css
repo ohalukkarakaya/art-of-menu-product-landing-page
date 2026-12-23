@@ -201,3 +201,34 @@ a { color: inherit; }
 }
 @media (max-width: 560px) { .top-nav .cta span.l { display: none; } .top-nav .cta.small { padding: 0 6px; } .foot-pages ul { grid-template-columns: 1fr; } }
 @media (prefers-reduced-motion: reduce) { .hero-art img { animation: none; } .js [data-reveal] { opacity: 1; transform: none; transition: none; } .cta { transition: none; } }
+
+/* ---------- Calorie calculator ---------- */
+.kcal { padding: 24px 0 56px; }
+.kcal h2 { font-size: clamp(26px, 3.4vw, 34px); letter-spacing: -.02em; line-height: 1.15; }
+.kcal p { margin-top: 14px; color: var(--ink-2); }
+.kcal-form { margin-top: 24px; padding: 20px; border: 1px solid var(--line); border-radius: 20px; background: #fff; }
+.kcal table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+.kcal th { padding: 0 6px 8px; text-align: left; font-size: 13px; font-weight: 600; color: var(--muted); vertical-align: bottom; }
+.kcal th:first-child { width: 36%; } .kcal th:last-child { width: 40px; }
+.kcal td { padding: 4px 6px; }
+.kcal input { width: 100%; min-width: 0; padding: 9px 10px; border: 1px solid rgba(0, 0, 0, .16); border-radius: 10px; background: #fff; color: var(--ink); font: inherit; font-size: 16px; }
+.kcal-sum { font-variant-numeric: tabular-nums; }
+.kcal td button { width: 32px; height: 32px; padding: 0; border: 0; border-radius: 8px; background: none; color: var(--muted); font-size: 20px; line-height: 1; cursor: pointer; }
+.kcal td button:hover { background: var(--bg-2); color: var(--ink); }
+.kcal-add { margin: 12px 6px 0; padding: 8px 0; border: 0; background: none; color: var(--brand); font: inherit; font-weight: 600; cursor: pointer; }
+.kcal-portions { display: flex; align-items: center; gap: 12px; margin: 14px 6px 0; }
+.kcal-portions input { width: 88px; }
+.kcal .kcal-total { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin: 18px 6px 0; padding-top: 16px; border-top: 1px solid var(--line); color: var(--ink); }
+.kcal-total output { font-size: 28px; font-weight: 700; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+.kcal .kcal-note, .body .sources { font-size: 14px; color: var(--muted); }
+.kcal-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+@media (max-width: 560px) { .kcal-form { padding: 16px 10px; } .kcal td, .kcal th { padding-inline: 3px; } .kcal th { font-size: 12px; } .kcal input { padding-inline: 7px; } .kcal th:last-child { width: 32px; } }
+
+/* ---------- Tables in guides ---------- */
+.data-table { margin-top: 20px; overflow-x: auto; }
+.data-table table { width: 100%; border-collapse: collapse; font-size: 16px; }
+.data-table th, .data-table td { padding: 12px 14px 12px 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.data-table thead th { font-size: 13px; font-weight: 600; color: var(--muted); }
+.data-table tbody th { font-weight: 600; }
+.data-table td { color: var(--ink-2); font-variant-numeric: tabular-nums; }
+@media (max-width: 480px) { [data-cost] tbody input { padding-inline: 8px; } }

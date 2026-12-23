@@ -96,10 +96,10 @@
   "pages": {
     "qr-menu": {
       "slug": "qr-code-speisekarte",
-      "title": "QR-Code-Speisekarte für die Gastronomie | ArtOfMenu",
+      "title": "Digitale Speisekarte mit QR-Code | ArtOfMenu",
       "description": "Gäste scannen, die Karte öffnet sich in ihrer Sprache, mit Fotos und Allergenen. Sie ändern Inhalte, der QR-Code bleibt. Ab 9 € im Monat.",
       "eyebrow": "Speisekarte per QR-Code",
-      "h1": "Die QR-Code-Speisekarte für Café, Restaurant und Bar",
+      "h1": "Digitale Speisekarte mit QR-Code für Café, Restaurant und Bar",
       "lead": "Eine QR-Code-Speisekarte ist Ihre Karte auf dem Handy des Gastes: Er scannt den Code am Tisch und sieht sofort Gerichte, Preise, Fotos und Allergene. Mit ArtOfMenu öffnet sie sich in der Sprache seines Telefons, und Sie ändern Inhalte, ohne je einen neuen Code zu drucken.",
       "answer": "Eine QR-Code-Speisekarte ist eine digitale Speisekarte, die Gäste über einen QR-Code am Tisch auf dem eigenen Smartphone öffnen. ArtOfMenu ist eine solche Speisekarte für Cafés, Restaurants, Bars und Bäckereien. Sie öffnet sich automatisch in der Sprache des Gastes, zeigt Produktfotos und Allergene und lässt sich jederzeit ändern, während der gedruckte Code derselbe bleibt. Das Menu-Paket kostet 9 € im Monat.",
       "sections": [
@@ -185,14 +185,15 @@
         "multilingual",
         "ordering",
         "design"
-      ]
+      ],
+      "updated": "2026-12-23"
     },
     "pricing": {
       "slug": "qr-code-speisekarte-preise",
-      "title": "QR-Code-Speisekarte Preise: ab 9 € im Monat | ArtOfMenu",
-      "description": "Was kostet eine digitale Speisekarte? Menu 9 €, Order 29 €, Smart 59 € im Monat, weitere Filialen zum Menu-Preis. Bei jährlicher Zahlung zahlen Sie 10 statt 12 Monate.",
+      "title": "Digitale Speisekarte: Kosten ab 9 € im Monat | ArtOfMenu",
+      "description": "Was kostet eine digitale Speisekarte? Menu 9 €, Order 29 €, Smart 59 € im Monat, weitere Filialen zum Menu-Preis. Jährlich zahlen Sie 10 statt 12 Monate.",
       "eyebrow": "Preise und Pakete",
-      "h1": "Was kostet eine QR-Code-Speisekarte?",
+      "h1": "Was kostet eine digitale Speisekarte mit QR-Code?",
       "lead": "Bei ArtOfMenu kostet die QR-Code-Speisekarte 9 € im Monat, mit Bestellen am Tisch 29 € und mit smarten Tagespreisen 59 €. Das gilt für die erste Filiale, jede weitere kostet den Menu-Preis. Bei jährlicher Zahlung bekommen Sie zwölf Monate zum Preis von zehn.",
       "answer": "Was eine QR-Code-Speisekarte kostet, hängt vor allem davon ab, was sie können soll: nur zeigen, auch Bestellungen annehmen oder zusätzlich Preise und Bestand steuern. ArtOfMenu bietet dafür drei Pakete pro Betrieb an. Menu kostet 9 €, Order 29 € und Smart 59 € im Monat, die erste Filiale ist enthalten. Jede weitere Filiale kostet den Menu-Preis von 9 € im Monat und nutzt dasselbe Paket. Wer jährlich zahlt, zahlt zehn Monatspreise für zwölf Monate.",
       "sections": [
@@ -244,8 +245,8 @@
       ],
       "faq": [
         {
-          "q": "Gibt es eine Testphase?",
-          "a": "Nein. ArtOfMenu hat keine Testphase und kein Paket ohne Gebühr. Das kleinste Paket, Menu, kostet 9 € im Monat, und der erste Zeitraum wird mit Beginn des Abos berechnet. Da Sie jederzeit im Panel kündigen können und bis zum Ende des bezahlten Zeitraums weiter nutzen, bleibt das Risiko überschaubar."
+          "q": "Gibt es die digitale Speisekarte kostenlos?",
+          "a": "Kostenlose QR-Code-Generatoren liefern meist einen Code, der auf eine PDF oder einen Link führt. ArtOfMenu hat kein kostenloses Paket und keine Testphase, das kleinste Paket kostet 9 € im Monat. Die Beispielkarte können Sie vorher auf Ihrem Handy öffnen. Wenn Sie es sich innerhalb von 30 Tagen nach der ersten Zahlung anders überlegen, erstatten wir Ihr Geld."
         },
         {
           "q": "Was kostet ArtOfMenu bei mehreren Filialen?",
@@ -273,7 +274,8 @@
         "ordering",
         "smart",
         "how-to"
-      ]
+      ],
+      "updated": "2026-12-23"
     },
     "restaurant": {
       "slug": "digitale-speisekarte-restaurant",
@@ -696,11 +698,11 @@
     },
     "ordering": {
       "slug": "bestellen-am-tisch",
-      "title": "Bestellen am Tisch per QR-Code | ArtOfMenu",
-      "description": "Gäste bestellen aus der digitalen Speisekarte, die Bedienung sieht es sofort auf dem Handy. Wie Bestellen am Tisch funktioniert und für wen es passt.",
+      "title": "Bestellsystem Gastronomie per QR-Code, 29 € | ArtOfMenu",
+      "description": "Bestellsystem für Restaurant, Café und Bar: Gäste bestellen am Tisch per QR-Code, die Bedienung sieht es auf dem eigenen Handy. 29 € im Monat, unabhängig von der Tischzahl.",
       "eyebrow": "Bestellen am Tisch",
-      "h1": "Bestellen am Tisch: die digitale Speisekarte mit Bestellfunktion",
-      "lead": "Beim Bestellen am Tisch wählt der Gast Speisen und Getränke direkt in der digitalen Speisekarte und schickt die Bestellung ab, und die Bedienung sieht sie im selben Moment auf ihrem Handy. Bei ArtOfMenu gehört das zum Order-Paket für 29 € im Monat.",
+      "h1": "Bestellsystem für die Gastronomie: Bestellen am Tisch per QR-Code",
+      "lead": "ArtOfMenu ist ein QR-Code-Bestellsystem für die Gastronomie: Der Gast bestellt aus der digitalen Speisekarte, und die Bestellung erscheint auf dem Handy der Bedienung. Es kostet 29 € im Monat, egal wie viele Tische Sie haben.",
       "answer": "Bestellen am Tisch bedeutet, dass Gäste ihre Bestellung selbst über eine digitale Speisekarte aufgeben, meist nach dem Scan eines QR-Codes. Bei ArtOfMenu landet sie sofort auf dem Live-Bildschirm der Bedienung, mit Benachrichtigung aufs Handy. Gäste können außerdem die Bedienung rufen, Wasser oder die Rechnung anfordern. Ein Kassensystem oder Zahlungsterminal ersetzt ArtOfMenu nicht.",
       "steps": {
         "h2": "So läuft eine Bestellung ab",
@@ -724,6 +726,17 @@
         ]
       },
       "sections": [
+        {
+          "h2": "Kassensystem oder QR-Bestellsystem: Was suchen Sie?",
+          "body": [
+            "Wer nach einem Bestellsystem sucht, findet zwei Arten von Produkten. Ein Kassensystem führt Rechnungen, druckt Bons und wickelt Zahlungen ab. Ein QR-Bestellsystem bringt die Bestellung vom Tisch zur Bedienung. ArtOfMenu gehört zur zweiten Art und läuft neben Ihrer Kasse; dort gibt Ihre Bedienung die Bestellung weiterhin ein."
+          ],
+          "bullets": [
+            "Für Rechnungen, Bons und Zahlungen brauchen Sie ein Kassensystem.",
+            "Sollen Gäste mit dem eigenen Handy bestellen, reicht ein QR-Bestellsystem.",
+            "Ihre vorhandene Kasse können Sie behalten und ArtOfMenu dazunehmen."
+          ]
+        },
         {
           "h2": "Der Live-Bildschirm für Ihre Bedienung",
           "body": [
@@ -753,6 +766,13 @@
           "body": [
             "ArtOfMenu ist kein Kassensystem und kein Zahlungsterminal. Abrechnung, Bons und Bezahlung laufen weiter über Ihre Kasse und Ihr Team.",
             "Auch die Bedienung bleibt wichtig. Die Technik übernimmt das Aufschreiben, Begrüßen, Beraten und Servieren bleiben bei Ihren Leuten. Bestand nach Rezeptur und Verkaufsberichte gehören zum Smart-Paket."
+          ]
+        },
+        {
+          "h2": "Was ein einzelnes Café bezahlt",
+          "body": [
+            "Eine Filiale im Order-Paket kostet 29 € im Monat oder 290 € im Jahr. Der Preis hängt nicht von der Zahl der Tische ab, und die Bedienung nutzt ihre eigenen Handys. Tablets oder Rufknöpfe müssen Sie nicht kaufen. Eine zweite Filiale kommt mit 9 € dazu, zusammen also 38 € im Monat.",
+            "Wenn Sie es sich innerhalb von 30 Tagen nach der ersten Zahlung anders überlegen, erstatten wir Ihr Geld."
           ]
         }
       ],
@@ -793,7 +813,8 @@
         "bar",
         "pricing",
         "restaurant-sales"
-      ]
+      ],
+      "updated": "2026-12-23"
     },
     "multilingual": {
       "slug": "mehrsprachige-speisekarte",

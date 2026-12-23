@@ -1,6 +1,7 @@
 # ArtOfMenu SEO pages: content brief
 
-Every language gets the same 15 pages, one per search intent. Pages are linked to each other across
+Every language gets the same 15 pages, one per search intent. Turkish has a 16th, `labelling` (calorie and
+allergen rules), because the law it explains is Turkish; `ONLY` in `tools/build.mjs` keeps it to that language. Pages are linked to each other across
 languages with hreflang, so the **intent key** is fixed and the **slug** is localized.
 The generator (`tools/build.mjs`) turns `seo/content/<lang>.json` into `/<lang>/<slug>/index.html`
 using the Apple-style design of `classic.html`.
@@ -9,11 +10,31 @@ Google penalises "scaled content" (many near-identical pages made to rank). So e
 its own query with its own angle, sections and FAQ. Never reuse a paragraph between pages, and never
 make a page that only swaps one keyword.
 
+## Who we write for: owners about to buy
+
+The reader owns or runs the business. Diners also search "qr menü" and "digital menu", and they never buy.
+Owners give themselves away with words like system, software, ordering, price, create:
+
+| Page | Main phrases |
+|------|--------------|
+| ordering | masadan sipariş sistemi, restoran / cafe sipariş sistemi · table ordering system, qr code ordering system · bestellsystem gastronomie · logiciel de prise de commande restaurant · sistema de pedidos para restaurantes · sistema comande ristorante |
+| pricing | qr menü fiyatları · qr menu pricing · digitale speisekarte kosten |
+| how-to | qr menü oluşturma · qr menu maker · digitale speisekarte erstellen · crear menú digital |
+| qr-menu | qr menü sistemi, restoran qr menü · qr code menu for restaurants · digitale speisekarte · carta digital restaurante · menu digitale ristorante |
+| multilingual | çok dilli qr menü |
+| labelling (tr) | menülerde kalori zorunluluğu, menü kalori hesaplama, alerjen tablosu |
+
+Skip diner phrases (qr menü okutma, menü karekod okutma), hardware (digital menu boards) and adisyon / POS
+phrases as page targets: we are not a POS, and the ordering page says so in its first section.
+
+When you edit a page's copy, set `"updated": "YYYY-MM-DD"` on it: the sitemap and the guides' dates read it.
+Prices do not depend on the number of tables; do not write "unlimited tables".
+
 ## Product facts (the only claims allowed)
 
-ArtOfMenu is a B2B SaaS for cafés, restaurants, bars and bakeries. **It has not launched yet**: the
-call to action everywhere is "notify me at launch" (a form: name, email, the business's Google Maps
-link, plan of interest). There are no customers, reviews, ratings or results yet, so never claim any.
+ArtOfMenu is a B2B SaaS for cafés, restaurants, bars and bakeries. **It is live**: the
+call to action is sign-up in the panel (https://app.artofmenu.com/#/signup). The first payment is refunded on
+request within 30 days. Never claim customers, reviews, ratings or results we cannot show.
 No invented numbers ("increases sales by 23%"), no testimonials, no "trusted by", no "#1", no
 "free" (there is no free plan or trial), no design service, no ready-made themes, no HTML/CSS theme upload.
 
@@ -22,6 +43,8 @@ Features (use exactly these; do not invent others):
 - **QR menu**: guests scan the QR on the table; the menu opens automatically in the guest's language,
   with product photos and allergen information. The QR on the table never changes; the owner updates the menu.
 - **Multiple languages**: the menu opens in the guest's phone language.
+- **Labelling**: ingredients, allergens and kcal per serving on each item, typed in by the owner; allergens are
+  bold in the ingredient list. ArtOfMenu does not calculate calories.
 - **PDF upload** (all plans): upload the PDF menu you already have and go live the same day.
 - **Own domain**: the menu opens on the business's own domain.
 - **216 countries, own currency**: currency, tax display and price rounding set up per country.
@@ -29,7 +52,7 @@ Features (use exactly these; do not invent others):
   items opened but never ordered.
 - **Table ordering** (Order plan): guests send orders from the menu; the waiter sees them instantly on
   their phone (live waiter screen and notifications). Calling a waiter, asking for water or the bill from the
-  table ("call from table") is part of the **Smart** plan.
+  table is in the **Order** plan too.
 - **Weather-aware menu order**: when it gets cold, hot drinks move up; cold drinks and items about to run
   out move down. During the day only the order changes, never the price.
 - **"Goes well with" suggestions** (Smart): when a guest adds an item, the menu shows the item most often
@@ -163,3 +186,14 @@ extra comma clauses, no "in today's fast-paced world", no "unlock", "elevate", "
 ```
 
 Feature card text: title ≤ 6 words, description one sentence ≤ 22 words.
+
+## Shop-opening guides (Turkish only, added 2026-12-23)
+
+Six pages: `opening-docs`, `open-cafe` (also covers butik cafe), `open-doner`, `open-waffle`, `open-pizza`, `open-burger`. They reach owners before they open and need a menu.
+
+- Every price names its source and date. If a figure cannot be opened at its source, leave it out and say so.
+- Permits are explained once, on `opening-docs`. The shop pages only link to it.
+- Each shop page has its own angle: cafe = cups per day to cover fixed costs, doner = cooking loss and grams, waffle = cream, pizza = mozzarella and equipment, burger = patty grams.
+- `pg.cost` drives the calculator (`assets/seo/cost.js`). Figures in the copy come from the same rows, so change both together.
+- Ingredient prices are retail shelf prices from marketfiyati.org.tr. Refresh them, the equipment prices and `updated` about every three months.
+- Do not cite other QR menu or POS vendors as a source.

@@ -95,10 +95,10 @@
   "pages": {
     "qr-menu": {
       "slug": "menu-qr-code",
-      "title": "Menu QR code per bar e ristoranti | ArtOfMenu",
+      "title": "Menu digitale con QR code per ristoranti | ArtOfMenu",
       "description": "Il menu QR code di ArtOfMenu si apre nella lingua dell'ospite, con foto e allergeni. Se cambia piatti e prezzi, il QR sul tavolo resta lo stesso.",
       "eyebrow": "Menu digitale",
-      "h1": "Menu QR code: il menu digitale del Suo locale",
+      "h1": "Menu digitale con QR code per ristoranti e bar",
       "lead": "Un menu QR code è un menu digitale che l'ospite apre inquadrando un codice sul tavolo con la fotocamera del telefono. Con ArtOfMenu si apre nella sua lingua, mostra foto e allergeni e lo aggiorna Lei quando vuole.",
       "answer": "Un menu QR code è la versione digitale del menu di un locale: l'ospite inquadra il codice stampato sul tavolo e il menu si apre sul telefono, senza installare app. ArtOfMenu è un menu QR pensato per bar, ristoranti, cocktail bar e pasticcerie. Si apre nella lingua del telefono, mostra foto e allergeni e si aggiorna senza ristampare il QR.",
       "sections": [
@@ -182,11 +182,12 @@
         "multilingual",
         "ordering",
         "design"
-      ]
+      ],
+      "updated": "2026-12-23"
     },
     "pricing": {
       "slug": "menu-qr-code-prezzi",
-      "title": "Menu QR code prezzi: quanto costa | ArtOfMenu",
+      "title": "Menu QR code prezzi: da 9 € al mese | ArtOfMenu",
       "description": "Quanto costa un menu QR code? Con ArtOfMenu da 9 € al mese, sedi in più al prezzo Menu. Cosa include ogni piano, il risparmio annuale e il confronto con la stampa.",
       "eyebrow": "Prezzi",
       "h1": "Quanto costa un menu QR code",
@@ -249,8 +250,8 @@
           "a": "Con ArtOfMenu si parte da 9 € al mese con il piano Menu. Per le ordinazioni dal tavolo serve Order a 29 €, per prezzi del giorno e stock da ricetta Smart a 59 €. L'abbonamento annuale costa come 10 mesi."
         },
         {
-          "q": "C'è un periodo di prova?",
-          "a": "No, ArtOfMenu non ha un periodo di prova né un piano senza costi: il primo periodo viene addebitato all'attivazione dell'abbonamento. La disdetta però si fa quando vuole dal pannello e il servizio resta attivo fino alla fine del periodo pagato, quindi può partire con un mese e decidere dopo."
+          "q": "Esiste un menu digitale gratis?",
+          "a": "I generatori di QR gratuiti di solito danno un codice che porta a un PDF o a un link. ArtOfMenu non ha un piano gratuito né un periodo di prova; il piano più basso costa 9 € al mese. Prima di decidere può aprire il menu di esempio sul telefono e, se cambia idea entro 30 giorni dal primo pagamento, Le rimborsiamo la spesa."
         },
         {
           "q": "Il prezzo è per attività o per sede?",
@@ -274,7 +275,8 @@
         "how-to",
         "ordering",
         "smart"
-      ]
+      ],
+      "updated": "2026-12-23"
     },
     "restaurant": {
       "slug": "menu-qr-code-ristorante",
@@ -709,13 +711,24 @@
     },
     "ordering": {
       "slug": "ordinazioni-al-tavolo",
-      "title": "Ordinazioni al tavolo con menu QR | ArtOfMenu",
-      "description": "Ordinazioni al tavolo dal menu QR: l'ospite ordina dal telefono e il cameriere riceve l'ordine subito. Come funziona e cosa non sostituisce.",
+      "title": "Sistema comande ristorante con QR al tavolo | ArtOfMenu",
+      "description": "Sistema comande per ristorante, bar e caffetteria: l'ospite ordina dal tavolo con il QR e il cameriere vede la comanda sul telefono. 29 € al mese, senza costi per tavolo.",
       "eyebrow": "Ordini dal tavolo",
-      "h1": "Ordinazioni al tavolo dal menu QR",
-      "lead": "Con le ordinazioni al tavolo l'ospite sceglie dal menu sul telefono e invia l'ordine, che arriva subito sul telefono del cameriere. In ArtOfMenu è il piano Order, a 29 € al mese.",
+      "h1": "Sistema comande per ristorante con ordinazioni al tavolo dal QR",
+      "lead": "ArtOfMenu è un sistema comande per ristoranti e bar: l'ospite ordina dal menu QR e la comanda arriva sul telefono del cameriere. Costa 29 € al mese, qualunque sia il numero dei tavoli.",
       "answer": "Un sistema di ordinazioni al tavolo permette all'ospite di ordinare direttamente dal menu digitale, senza aspettare il cameriere. Con ArtOfMenu l'ospite inquadra il QR, sceglie e invia l'ordine. Il cameriere lo vede subito sul proprio telefono, con il numero del tavolo e una notifica. Pagamento e cassa restano quelli che il locale usa già.",
       "sections": [
+        {
+          "h2": "Gestionale di cassa o ordini dal QR: cosa Le serve?",
+          "body": [
+            "Chi cerca un software per le comande trova due tipi di prodotto. Il gestionale di cassa apre e chiude i conti, stampa gli scontrini e gestisce i pagamenti. Il sistema di ordini dal QR porta la comanda dal tavolo al cameriere. ArtOfMenu è del secondo tipo e lavora accanto alla Sua cassa, dove il cameriere continua a registrare la comanda."
+          ],
+          "bullets": [
+            "Per conti, scontrini e pagamenti Le serve un gestionale di cassa.",
+            "Se vuole che l'ospite ordini dal proprio telefono, basta un sistema di ordini dal QR.",
+            "Se la cassa che ha va bene, la tenga e aggiunga ArtOfMenu."
+          ]
+        },
         {
           "h2": "Come funziona, dal tavolo al cameriere",
           "body": [
@@ -753,6 +766,13 @@
           "h2": "Ordini, scorte e report",
           "body": [
             "Scorte e report fanno parte del piano Smart. Lo stock da ricetta segna esauriti i piatti quando finisce un ingrediente, e i report di vendita mostrano a fine settimana cosa è uscito di più e cosa riordinare."
+          ]
+        },
+        {
+          "h2": "Quanto paga un bar con una sola sede",
+          "body": [
+            "Una sede con il piano Order paga 29 € al mese o 290 € all'anno. Il prezzo non dipende dal numero dei tavoli e i camerieri usano il proprio telefono, quindi non ci sono tablet o pulsanti di chiamata da comprare. Una seconda sede aggiunge 9 €, per un totale di 38 € al mese.",
+            "Se cambia idea entro 30 giorni dal primo pagamento, Le rimborsiamo la spesa."
           ]
         }
       ],
@@ -793,7 +813,8 @@
         "bar",
         "pricing",
         "inventory"
-      ]
+      ],
+      "updated": "2026-12-23"
     },
     "multilingual": {
       "slug": "menu-multilingua",

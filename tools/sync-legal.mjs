@@ -35,12 +35,14 @@ const previous = JSON.parse(fs.readFileSync(path.join(target, 'data', 'manifest.
 const siteOnly = ['about']
 for (const key of siteOnly) if (previous[key]) manifest[key] = previous[key]
 fs.writeFileSync(path.join(target, 'data', 'manifest.json'), JSON.stringify(manifest, null, 2) + '\n')
+// Contracts and notices stay one click away but out of search results; only these two are worth finding.
+const indexed = new Set(['about', 'company'])
 const page = (key = '') => `<!doctype html>
 <html lang="tr">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="index,follow">
+  <meta name="robots" content="${indexed.has(key) ? 'index,follow' : 'noindex,follow'}">${indexed.has(key) ? `\n  <link rel="canonical" href="https://artofmenu.com/legal/${key}/">` : ''}
   <meta name="description" content="Art of Menu — şirket bilgileri, sözleşmeler ve gizlilik bildirimleri.">
   <title>Yasal Bilgiler · Art of Menu</title>
   <link rel="icon" href="/favicon.ico" sizes="48x48">

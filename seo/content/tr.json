@@ -97,10 +97,10 @@
   "pages": {
     "qr-menu": {
       "slug": "qr-menu",
-      "title": "QR Menü: Misafirin Dilinde Açılan Menü | ArtOfMenu",
-      "description": "QR menü nedir, nasıl çalışır, kimler için uygun? ArtOfMenu'de masadaki kodu okutan misafir menüyü kendi dilinde, fotoğraf ve alerjenlerle görür.",
+      "title": "QR Menü Sistemi: Kafe, Restoran ve Bar | ArtOfMenu",
+      "description": "Kafe, restoran ve bar için QR menü sistemi, aylık 399 ₺'den. Menü misafirin dilinde, fotoğraf ve alerjenlerle açılır. Fiyat değişir, masadaki kod değişmez.",
       "eyebrow": "QR menü",
-      "h1": "QR menü: masadaki kod aynı kalır, menünüz hep güncel",
+      "h1": "Kafe, restoran ve barlar için QR menü sistemi",
       "lead": "QR menü, misafirin masadaki kodu telefon kamerasıyla okutup menüyü tarayıcıda açtığı dijital menüdür. ArtOfMenu'de menü misafirin telefon dilinde açılır, ürün fotoğrafları ve alerjen bilgisiyle birlikte gelir.",
       "answer": "QR menü, masadaki karekodun telefonla okutulmasıyla açılan dijital menüdür. Misafir uygulama indirmez, menü tarayıcıda açılır. ArtOfMenu kafe, restoran, bar ve pastaneler için bir QR menü hizmetidir: menü misafirin telefon dilinde açılır, fotoğraf ve alerjen bilgisi gösterir, işletmenin kendi alan adında çalışır. Fiyat ya da ürün değiştiğinde menüyü siz güncellersiniz, masadaki QR aynı kalır.",
       "sections": [
@@ -181,19 +181,21 @@
         "lead": "Panelden kaydolun, menünüzü oluşturun ve QR kodu bastırın."
       },
       "related": [
+        "labelling",
         "how-to",
         "pricing",
         "restaurant",
         "multilingual",
-        "design"
-      ]
+        "opening-docs"
+      ],
+      "updated": "2026-12-23"
     },
     "pricing": {
       "slug": "qr-menu-fiyatlari",
-      "title": "QR Menü Fiyatları: Uygun Fiyatlı Paketler | ArtOfMenu",
-      "description": "Uygun fiyatlı QR menü: ArtOfMenu aylık 399 ₺'den başlar, ek şubeler Menu fiyatına. Paketlerde ne var, yıllık ödemede ne kadar tutar, baskıyla dürüst bir kıyas.",
+      "title": "QR Menü Fiyatları 2026: Aylık 399 ₺'den | ArtOfMenu",
+      "description": "QR menü fiyatları açık: Menu 399 ₺, masadan siparişli Order 999 ₺, Smart 1.999 ₺. Yıllıkta 12 ay 10 ay fiyatına. İlk ödemede 30 gün iade.",
       "eyebrow": "Fiyatlar",
-      "h1": "QR menü fiyatları: uygun fiyatlı, işletme başına net paketler",
+      "h1": "QR menü fiyatları 2026",
       "lead": "ArtOfMenu'de QR menü aylık 399 ₺'dir; masadan sipariş isterseniz 999 ₺, akıllı fiyatlandırma isterseniz 1.999 ₺. Bu fiyat ilk şubeyi kapsar, her ek şube Menu fiyatına eklenir. Yıllık ödemede 12 ay, 10 ay fiyatına gelir.",
       "answer": "QR menü fiyatı çoğunlukla üç şeye bağlıdır: şube sayısı, menünün yalnızca ürünleri gösterip göstermediği ya da sipariş de aldığı, ve fiyatlandırma ya da stok gibi ek özellikler. ArtOfMenu'de Menu paketi aylık 399 ₺, Order 999 ₺, Smart 1.999 ₺'dir ve bu fiyat ilk şubeyi kapsar; her ek şube Menu fiyatına, aylık 399 ₺'ye eklenir. Yıllık ödemede 12 ay, 10 ay fiyatına gelir; Menu için bu yılda 3.990 ₺ eder.",
       "sections": [
@@ -260,8 +262,8 @@
           "a": "Fiyatlar firmaya ve özelliklere göre değişir. ArtOfMenu'de aylık Menu 399 ₺, Order 999 ₺, Smart 1.999 ₺'dir; bu fiyat ilk şubeyi kapsar, her ek şube aylık 399 ₺'dir. Yıllık ödemede 12 ay, 10 ay fiyatına gelir; örneğin Menu yılda 3.990 ₺ tutar."
         },
         {
-          "q": "Deneme süresi ya da ödeme gerektirmeyen bir paket var mı?",
-          "a": "Hayır. ArtOfMenu'de deneme süresi ya da ödeme gerektirmeyen bir paket yok; ilk dönemin ücreti abonelik başlarken alınır. Bunun yerine çıkışı kolay tuttuk: aboneliği panelden istediğiniz zaman iptal edersiniz, ödediğiniz dönemin sonuna kadar menünüz açık kalır ve sonraki dönem için ücret alınmaz."
+          "q": "Ücretsiz QR menü var mı?",
+          "a": "İnternetteki ücretsiz QR oluşturucular genellikle hazır bir PDF'e ya da bağlantıya giden bir kod verir. ArtOfMenu'de ücretsiz paket ya da deneme süresi yoktur, en düşük paket aylık 399 ₺'dir. Karar vermeden önce örnek menüyü telefonunuzda açabilirsiniz. İlk ödemenizden sonraki 30 gün içinde vazgeçerseniz paranızı iade ediyoruz."
         },
         {
           "q": "Fiyat değiştirdiğimde ek ücret ödüyor muyum?",
@@ -285,11 +287,13 @@
         "lead": "Panelden kaydolun, size uyan paketi seçin ve menünüzü yayına alın."
       },
       "related": [
+        "labelling",
         "qr-menu",
         "how-to",
         "ordering",
         "smart"
-      ]
+      ],
+      "updated": "2026-12-23"
     },
     "restaurant": {
       "slug": "restoran-qr-menu",
@@ -370,11 +374,12 @@
         "lead": "Panelden kaydolun, menünüzü oluşturun ve bir sonraki servise hazır olun."
       },
       "related": [
+        "labelling",
         "ordering",
         "multilingual",
         "restaurant-sales",
         "menu-engineering",
-        "pricing"
+        "opening-docs"
       ]
     },
     "cafe": {
@@ -455,10 +460,12 @@
         "lead": "Panelden kaydolun, mevsim içeceklerinizi bugün ekleyin."
       },
       "related": [
+        "labelling",
         "cafe-sales",
         "smart",
         "design",
-        "how-to"
+        "how-to",
+        "open-cafe"
       ]
     },
     "bar": {
@@ -748,11 +755,11 @@
     },
     "ordering": {
       "slug": "masadan-siparis-sistemi",
-      "title": "Masadan Sipariş Sistemi: QR ile Sipariş | ArtOfMenu",
-      "description": "Masadan sipariş sistemi nasıl çalışır? Misafir QR menüden sipariş verir, garson anında telefonunda görür. Kimlere uygun, neyin yerini tutmaz?",
+      "title": "Masadan Sipariş Sistemi: Restoran ve Cafe | ArtOfMenu",
+      "description": "Restoran ve cafe için QR kodla masadan sipariş sistemi, aylık 999 ₺. Garson siparişi ve çağrıları kendi telefonunda görür. Masa sayısı fiyatı değiştirmez.",
       "eyebrow": "Masadan sipariş",
-      "h1": "Masadan sipariş sistemi: sipariş masadan, bildirim garsonun cebine",
-      "lead": "Masadan sipariş sistemi, misafirin QR menüden seçtiği ürünleri doğrudan garsona gönderdiği sistemdir. ArtOfMenu Order paketinde garson siparişi kendi telefonunda anında görür ve bildirim alır.",
+      "h1": "Restoran ve cafe için masadan sipariş sistemi",
+      "lead": "ArtOfMenu, misafirin masadaki QR koddan sipariş verdiği, garsonun siparişi kendi telefonunda gördüğü bir restoran sipariş sistemidir. Aylık 999 ₺'dir, masa sayısı fiyatı değiştirmez.",
       "answer": "Masadan sipariş sistemi, misafirin masadaki QR kodla açtığı menüden sipariş verebildiği ve siparişin anında personele ulaştığı sistemdir. Garsonun not alma turunu kısaltır, yoğun saatte bekleyen masaları azaltır. ArtOfMenu'nun Order paketinde siparişler garsonun telefonuna canlı ekran ve bildirimle gelir. Sistem bir POS ya da ödeme terminali değildir; ödeme mevcut kasanızda kalır.",
       "steps": {
         "h2": "Bir siparişin yolu",
@@ -776,6 +783,17 @@
         ]
       },
       "sections": [
+        {
+          "h2": "Adisyon programı mı, masadan sipariş sistemi mi?",
+          "body": [
+            "Sipariş sistemi ararken iki ayrı ürünle karşılaşırsınız. Adisyon programı hesabı açıp kapatır, fiş ve ödeme tarafını tutar. Masadan sipariş sistemi, siparişin masadan garsona ulaşmasını hızlandırır. ArtOfMenu ikinci gruptadır ve bugün kullandığınız kasanın yanında çalışır; siparişi adisyona yine garsonunuz işler."
+          ],
+          "bullets": [
+            "Hesap, fiş ve ödeme takibi arıyorsanız size adisyon programı gerekir.",
+            "Misafir kendi telefonundan sipariş versin istiyorsanız masadan sipariş sistemi yeter.",
+            "Kasanız zaten varsa değiştirmeden ArtOfMenu'yu ekleyebilirsiniz."
+          ]
+        },
         {
           "h2": "Kimler için uygun?",
           "body": [
@@ -806,6 +824,13 @@
           "h2": "Stok ve satış raporları",
           "body": [
             "Stok ve raporlar Smart paketindedir. Reçeteye bağlı stokla, biten malzemeyle yapılan ürünler menüde kendiliğinden tükendi görünür; satış raporları da neyin satıldığını gösterir. Bir sonraki alışverişinizi buna göre planlarsınız."
+          ]
+        },
+        {
+          "h2": "Tek şubeli bir cafe ne öder?",
+          "body": [
+            "Tek şube için Order paketi aylık 999 ₺, yıllık ödemede 9.990 ₺'dir. Fiyat masa sayısına göre artmaz, garsonlar kendi telefonlarını kullanır, bu yüzden tablet ya da çağrı butonu almanız gerekmez. İkinci şube 399 ₺ ekler, iki şube aylık 1.398 ₺ tutar.",
+            "İlk ödemenizden sonraki 30 gün içinde vazgeçerseniz paranızı iade ediyoruz."
           ]
         }
       ],
@@ -846,14 +871,15 @@
         "bar",
         "pricing",
         "smart"
-      ]
+      ],
+      "updated": "2026-12-23"
     },
     "multilingual": {
       "slug": "cok-dilli-menu",
-      "title": "Çok Dilli Menü: Turist İçin QR Menü | ArtOfMenu",
+      "title": "Çok Dilli QR Menü: Turist Kendi Dilinde Okur | ArtOfMenu",
       "description": "Yabancı turiste kendi dilinde menü: ArtOfMenu menüyü misafirin telefon diline göre açar, alerjenleri gösterir, fiyatı ülkenize göre biçimlendirir.",
       "eyebrow": "Çok dilli menü",
-      "h1": "Çok dilli menü: yabancı turist menüyü kendi dilinde okur",
+      "h1": "Çok dilli QR menü: yabancı turist menüyü kendi dilinde okur",
       "lead": "Çok dilli menü, aynı menünün misafirin anladığı dilde gösterilmesidir; ArtOfMenu'de menü, misafirin telefonu hangi dildeyse o dilde kendiliğinden açılır. Misafir dil seçmek için bayrak aramaz.",
       "answer": "Çok dilli menü, bir restoran ya da kafe menüsünün birden fazla dilde sunulmasıdır. Basılı menüde bu ayrı baskılar demektir; QR menüde tek bir kod yeterlidir. ArtOfMenu'de menü misafirin telefon dilinde otomatik açılır, alerjen bilgisi her ürünün yanında durur ve fiyatlar işletmenin para birimi ve ülke kurallarıyla gösterilir.",
       "sections": [
@@ -934,7 +960,8 @@
         "qr-menu",
         "ordering",
         "design"
-      ]
+      ],
+      "updated": "2026-12-23"
     },
     "restaurant-sales": {
       "slug": "restoran-ciro-artirma",
@@ -1326,7 +1353,8 @@
         "cafe",
         "menu-engineering",
         "inventory",
-        "smart"
+        "smart",
+        "open-cafe"
       ]
     },
     "menu-engineering": {
@@ -1478,7 +1506,9 @@
         "restaurant-sales",
         "inventory",
         "smart",
-        "design"
+        "design",
+        "open-pizza",
+        "open-burger"
       ]
     },
     "inventory": {
@@ -1619,15 +1649,16 @@
         "menu-engineering",
         "restaurant-sales",
         "bar-sales",
-        "ordering"
+        "ordering",
+        "open-doner"
       ]
     },
     "how-to": {
       "slug": "qr-menu-nasil-yapilir",
-      "title": "QR Menü Nasıl Yapılır? Hızlı QR Menü Rehberi | ArtOfMenu",
-      "description": "Hızlı QR menü: menünüzü panelde kurun ya da PDF'inizi aynı gün yayına alın. QR kodu bastırma, masa standı seçimi ve fiyat değiştirme adım adım anlatılıyor.",
+      "title": "QR Menü Oluşturma: Adım Adım Nasıl Yapılır? | ArtOfMenu",
+      "description": "QR menü oluşturma adımları: ürünleri panelde girin ya da PDF'inizi aynı gün yayına alın. QR kodu bastırma, stant seçimi ve fiyat değiştirme.",
       "eyebrow": "Adım adım",
-      "h1": "QR menü nasıl yapılır? PDF'ten aynı gün yayına hızlı QR menü",
+      "h1": "QR menü oluşturma: adım adım nasıl yapılır?",
       "lead": "QR menü yapmanın en hızlı yolu, menünüzü panelde kurup size verilen QR kodu masalara koymaktır. Acele ediyorsanız elinizdeki PDF menüyü yükleyebilirsiniz; ArtOfMenu'de PDF menü bütün paketlerde var ve QR kod aynı gün onu açar. Fotoğrafları, alerjenleri ve diğer ayrıntıları canlı menüye kendi hızınızda eklersiniz.",
       "answer": "QR menü oluşturmak için önce menünüzü dijital hale getirir, sonra bu menüye giden bir QR kodu masalara koyarsınız. ArtOfMenu'de panelden kaydolup ürünlerinizi fotoğraf ve alerjenleriyle girersiniz; mevcut PDF menünüzü de bütün paketlerde yükleyip aynı gün yayına alabilirsiniz. QR kod sabit kalır; fiyatları ve ürünleri sonradan siz güncellersiniz.",
       "steps": {
@@ -1738,10 +1769,1495 @@
         "lead": "Panelden kaydolun; PDF menünüzü yükleyip aynı gün yayına geçin ya da canlı menünüzü kurun."
       },
       "related": [
+        "labelling",
         "qr-menu",
         "pricing",
         "design",
-        "restaurant"
+        "restaurant",
+        "opening-docs"
+      ],
+      "updated": "2026-12-23"
+    },
+    "labelling": {
+      "slug": "menude-kalori-ve-alerjen-zorunlulugu",
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "title": "Menüde Kalori ve Alerjen Zorunluluğu 2026 | ArtOfMenu",
+      "description": "Restoran ve kafeler için içindekiler, alerjen ve kalori zorunluluğu: hangi işletme hangi tarihe kadar uymalı, karekod yeter mi? Kalori hesaplama aracıyla.",
+      "eyebrow": "Menü zorunlulukları",
+      "h1": "Menüde kalori ve alerjen zorunluluğu: işletmeniz için tarihler",
+      "lead": "Tek şubeli bir kafe ya da restoran, menüsündeki ürünlerin içindekilerini en geç 31 Aralık 2026'da, kalorisini en geç 31 Aralık 2027'de göstermek zorunda. Alerjen bildirimi ise şimdiden zorunlu.",
+      "answer": "Tarım ve Orman Bakanlığı'nın 10 Mart 2026'da güncellediği etiketleme kılavuzuna göre restoran ve kafeler, sundukları yemeklerin içindekilerini ve enerji değerini tüketiciye bildirir. Ulusal zincirler için süre 1 Temmuz 2026'da doldu. Aynı ilde üç ve üzeri şubesi olanlar 31 Aralık 2026'ya kadar uyar. Diğer işletmelerde içindekiler için son tarih 31 Aralık 2026, kalori için 31 Aralık 2027'dir.",
+      "kcal": {
+        "h2": "Menü kalori hesaplama",
+        "lead": "Bir porsiyona giren malzemeleri, gramlarını ve 100 gramdaki kalorilerini yazın. Tablo, kılavuzdaki et yemeği örneğiyle dolu geliyor; satırları kendi reçetenizle değiştirin.",
+        "name": "Malzeme",
+        "grams": "Gram",
+        "per100": "100 g kcal",
+        "add": "Malzeme ekle",
+        "remove": "Satırı sil",
+        "portions": "Kaç porsiyon çıkıyor?",
+        "total": "Bir porsiyon",
+        "note": "Yazdıklarınız tarayıcınızda kalır, bize gönderilmez. Sonuç, girdiğiniz değerlere dayanan bir hesaptır; 100 gram değerleri için Bakanlığın TÜRKOMP veri tabanını ya da ürün etiketini kullanın.",
+        "rows": [
+          [
+            "Dana eti (kemiksiz)",
+            120,
+            136
+          ],
+          [
+            "Kuru soğan",
+            100,
+            40
+          ],
+          [
+            "Domates",
+            100,
+            19
+          ],
+          [
+            "Sivri biber",
+            20,
+            28
+          ],
+          [
+            "Tereyağı",
+            10,
+            753
+          ],
+          [
+            "Pul kırmızıbiber",
+            1,
+            286
+          ],
+          [
+            "Karabiber",
+            1,
+            297
+          ],
+          [
+            "Kekik",
+            1,
+            288
+          ],
+          [
+            "Tuz",
+            0.5,
+            0
+          ]
+        ]
+      },
+      "sections": [
+        {
+          "h2": "Hangi işletme hangi tarihe kadar uymalı?",
+          "body": [
+            "Kılavuzun 47. maddesi işletmeleri üçe ayırır. Restoran, kafe, kantin, mobil araç ve tezgâh gibi yemeği hazırlayıp sunan yerlerin hepsi kapsama girer."
+          ],
+          "bullets": [
+            "Ulusal zincirler: içindekiler ve kalori için süre 1 Temmuz 2026'da doldu.",
+            "Yalnızca bir ilde faaliyet gösteren, üç ve üzeri şubesi olan işletmeler: ikisi için de son tarih 31 Aralık 2026.",
+            "Diğer bütün işletmeler: içindekiler için 31 Aralık 2026, kalori için 31 Aralık 2027."
+          ]
+        },
+        {
+          "h2": "Alerjen tablosu: bildirilmesi gereken 14 madde",
+          "body": [
+            "Kılavuz, alerjen bildiriminde şu 14 maddeyi esas alır. Yemekte bulunan alerjeni yemeğin adıyla birlikte göstermeniz, içindekiler listesinde de kalın yazı ya da farklı zemin rengiyle ayırmanız gerekir. Alkol ve domuz kaynaklı bileşenler için de aynı kural geçerlidir."
+          ],
+          "bullets": [
+            "Gluten içeren tahıllar",
+            "Süt",
+            "Yumurta",
+            "Balık",
+            "Kabuklular (karides, yengeç gibi)",
+            "Yumuşakçalar (midye, kalamar gibi)",
+            "Yer fıstığı",
+            "Sert kabuklu meyveler (fındık, ceviz, badem gibi)",
+            "Soya",
+            "Susam",
+            "Hardal",
+            "Kereviz",
+            "Acı bakla",
+            "Kükürt dioksit ve sülfitler"
+          ]
+        },
+        {
+          "h2": "Karekod tek başına yeter mi?",
+          "body": [
+            "İçindekiler ve kalori bilgisini karekodla verebilirsiniz, ama yanında görünür bir yazı da olmalı. Kılavuz bu yazıda iki şeyin geçmesini istiyor: bilgiye karekodla ulaşılabildiği ve cihazı olmayan müşteriye istediğinde bilginin verileceği.",
+            "Masa kartına ya da girişe şöyle bir not koyabilirsiniz: \"Ürünlerimizin içindekiler, alerjen ve kalori bilgisine bu karekodla ulaşabilirsiniz. Karekod okutamıyorsanız personelimizden isteyebilirsiniz.\" Talep edildiğinde göstermek için kasada güncel bir çıktı bulundurun.",
+            "Alerjenlerde bir ayrıntı var: kılavuzun 20. maddesi afiş ya da yazı tahtasını sayıyor, karekodu buna ek olarak anıyor. İşi sağlama almak için alerjen tablosunu duvarda da asılı tutun."
+          ]
+        },
+        {
+          "h2": "Kalori nasıl yazılır?",
+          "body": [
+            "Müşteriye bir porsiyonun toplam kalorisini vermeniz yeterli. Malzemelerin tek tek kalorisini yazmanız gerekmiyor. Hesap için her malzemenin porsiyondaki gramını 100 gramdaki kalorisiyle çarpıp 100'e bölersiniz, sonra hepsini toplarsınız.",
+            "Kılavuzdaki örnekte 120 gram dana eti, sebzeler ve 10 gram tereyağıyla yapılan bir porsiyon yemek 312 kcal çıkıyor. 10 gram tereyağı tek başına 75 kcal ettiği için yağları tartmadan yazmak sonucu en çok bozan hatadır."
+          ]
+        },
+        {
+          "h2": "Paket servis ve internetten satış",
+          "body": [
+            "Yemeği internetten ya da telefonla satıyorsanız içindekiler ve kaloriyi müşteri satın alırken göstermeniz gerekir. Kendi siteniz ve sipariş aldığınız platformlardaki ürün açıklamaları da buna dahildir."
+          ]
+        },
+        {
+          "h2": "ArtOfMenu bu işin neresinde?",
+          "body": [
+            "ArtOfMenu'de her ürüne içindekiler, alerjenler ve porsiyon kalorisi girersiniz; misafir QR menüde ürünü açınca hepsini görür. Alerjenler içindekiler listesinde kalın yazılır ve menüyle birlikte misafirin diline çevrilir. Reçete değiştiğinde bilgiyi panelden düzeltirsiniz, basılı kodu değiştirmezsiniz.",
+            "Değerleri siz girersiniz, kalori hesabını ArtOfMenu sizin yerinize yapmaz. Masadaki bilgilendirme notunu ve alerjen afişini de sizin hazırlamanız gerekir."
+          ]
+        }
+      ],
+      "features": [
+        "multilingual",
+        "pdf",
+        "domain"
+      ],
+      "faq": [
+        {
+          "q": "Menüde kalori yazmak zorunlu mu?",
+          "a": "Evet, ama tarih işletmeye göre değişir. Ulusal zincirlerde 1 Temmuz 2026'dan beri zorunlu. Aynı ilde üç ve üzeri şubesi olanlar için son tarih 31 Aralık 2026, tek şubeli kafe ve restoranlar dahil diğer işletmeler için 31 Aralık 2027."
+        },
+        {
+          "q": "Alerjen bildirimi ne zaman başlıyor?",
+          "a": "Zaten yürürlükte. Kılavuz, yemekte bulunan alerjen, alkol ve domuz kaynaklı bileşenlerin yemeğin adıyla birlikte bildirilmesini zorunlu sayıyor. 31 Aralık 2026 tarihi, içindekiler listesinin tamamını göstermekle ilgili."
+        },
+        {
+          "q": "QR menü kullanmak zorunda mıyım?",
+          "a": "Hayır. Bilgiyi basılı menüde, yazı tahtasında, broşürde ya da dijital ekranda da verebilirsiniz. Karekod bu yollardan biridir; seçerseniz yanına bilgilendirme notu koymanız ve isteyen müşteriye bilgiyi vermeniz gerekir."
+        },
+        {
+          "q": "Protein, yağ ve karbonhidrat da yazılacak mı?",
+          "a": "Kılavuzun restoran ve kafelerle ilgili 41. maddesi yalnızca içindekilerden ve enerji değerinden söz eder. Protein, yağ ve karbonhidrat için bir zorunluluk yazmaz."
+        },
+        {
+          "q": "Uymazsam ne olur?",
+          "a": "Denetim yetkisi Tarım ve Orman Bakanlığı'nda. Kılavuzda ceza tutarı yazmıyor, o yüzden burada bir rakam vermiyoruz. İşletmenize özel durum için il ya da ilçe tarım ve orman müdürlüğüne danışın."
+        }
+      ],
+      "sourcesLabel": "Kaynak",
+      "sources": [
+        {
+          "t": "Tarım ve Orman Bakanlığı, Gıda Etiketleme ve Tüketicileri Bilgilendirme Yönetmeliği Kılavuzu, Revizyon 002 (10.03.2026)",
+          "url": "https://www.tekirdagtso.org.tr/upfiles/article-files/Toplu-Tuketim-Yerlerinde-Mevzuat-Degisik_41.pdf"
+        }
+      ],
+      "cta": {
+        "h2": "İçindekiler, alerjen ve kalori menünüzde görünsün",
+        "lead": "Ürünlerinizi panelde açın, bilgileri girin, misafir QR menüde görsün."
+      },
+      "related": [
+        "qr-menu",
+        "pricing",
+        "how-to",
+        "multilingual",
+        "opening-docs"
+      ]
+    },
+    "opening-docs": {
+      "slug": "kafe-restoran-acmak-icin-gerekli-belgeler",
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "title": "Kafe ve Restoran Açmak İçin Gerekli Belgeler 2026 | ArtOfMenu",
+      "description": "Kafe, restoran, dönerci ya da pizzacı açarken hangi belge nereden alınır, hangi sırayla? Ruhsat, gıda kaydı, hijyen, ustalık ve itfaiye raporu.",
+      "eyebrow": "İşletme açma rehberi",
+      "h1": "Kafe ve restoran açmak için gerekli belgeler",
+      "lead": "Alkolsüz bir kafe ya da lokantada işin merkezinde belediyeden alınan işyeri açma ve çalışma ruhsatı var. Diğer belgelerin bir kısmı ruhsattan önce, bir kısmı sonra geliyor.",
+      "answer": "Alkolsüz kafe, restoran, dönerci, pizzacı, hamburgerci ya da waffleci açmak için vergi kaydı, esnaf ya da ticaret sicili kaydı, belediyeden işyeri açma ve çalışma ruhsatı, ruhsattan sonraki 30 gün içinde gıda işletmesi kayıt başvurusu ve çalışanlar için hijyen eğitimi belgesi gerekir. Mutfağında aşçı çalıştırması gereken lokantalarda ustalık belgesi, bazı binalarda itfaiye raporu ve kat maliklerinin kararı da istenir.",
+      "sections": [
+        {
+          "h2": "Belgeler hangi sırayla alınır?",
+          "body": [
+            "Dükkânı tutmadan önce tapudaki niteliğine ve yönetim planına bakın. Kira sözleşmesini imzaladıktan sonra çıkan bir kat maliki itirazı, diğer bütün belgelerden daha pahalıya gelir."
+          ],
+          "table": {
+            "head": [
+              "Belge",
+              "Nereden",
+              "Ne zaman"
+            ],
+            "rows": [
+              [
+                "Vergi kaydı (işe başlama bildirimi)",
+                "Vergi dairesi",
+                "Şahıs işletmesinde işe başladıktan sonraki 10 gün içinde"
+              ],
+              [
+                "Esnaf ya da ticaret sicili kaydı",
+                "Esnaf ve sanatkârlar sicili ya da ticaret sicili",
+                "Ruhsat başvurusunda sicil numarası sorulur"
+              ],
+              [
+                "İşyeri açma ve çalışma ruhsatı",
+                "İlçe belediyesi, belediye sınırı dışında il özel idaresi",
+                "Kapıyı açmadan önce"
+              ],
+              [
+                "Gıda işletmesi kayıt belgesi",
+                "İl ya da ilçe tarım ve orman müdürlüğü",
+                "Ruhsattan sonraki 30 gün içinde başvuru"
+              ],
+              [
+                "Hijyen eğitimi belgesi",
+                "Halk eğitim merkezi",
+                "Kişi çalışmaya başlamadan önce"
+              ],
+              [
+                "SGK işyeri bildirgesi",
+                "SGK",
+                "En geç ilk sigortalının işe başladığı gün"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "İşyeri açma ruhsatı kaç günde çıkar?",
+          "body": [
+            "Alkolsüz bir kafe ya da lokanta sıhhi işyeri sayılır. Yönetmeliğe göre başvuru uygunsa ruhsat aynı gün verilir, belediye kontrolü sonradan yapar. Eksik bulursa düzeltmeniz için bir kereye mahsus 15 gün tanır.",
+            "Başvuru formunda kira sözleşmesi ya da tapu, vergi numarası, sicil numarası ve varsa ustalık belgesi numarası sorulur. Yönetmelik, kendi saydığı belgeler dışında belge istenemeyeceğini yazar. Harç tutarı ilçeye ve metrekareye göre değiştiği için rakamı belediyenin ruhsat biriminden alın."
+          ]
+        },
+        {
+          "h2": "Kafe açmak için ustalık belgesi şart mı?",
+          "body": [
+            "Lokantalar için cevap net: yönetmelik ikinci ve üçüncü sınıf lokantada ustalık belgesi olan en az bir aşçı, birinci sınıfta iki aşçı ister. Belge sizin adınıza olmak zorunda değil, çalışanınızda da olabilir.",
+            "Kafeterya, ayakta yemek yenilen yer ve paket servis dükkânları için yazılan bölümde böyle bir satır yok. Buna rağmen belediyeler dükkânın faaliyet konusuna göre belge sorabiliyor. Dönerci, pizzacı ve waffleci için ustalık listesinde ayrı bir isim bulamadık; kira sözleşmesinden önce ruhsat birimine \"bu faaliyet için ustalık belgesi istiyor musunuz\" diye sorun.",
+            "Ustalık belgesi yerine alanla ilgili meslek lisesi, ön lisans ya da lisans diploması da kabul edilir."
+          ]
+        },
+        {
+          "h2": "İtfaiye raporu her dükkândan istenir mi?",
+          "body": [
+            "Ruhsat yönetmeliği raporu her kafeden istemez. Umuma açık eğlence yerleri, 30'dan fazla kişinin çalıştığı yerler ve sokağa doğrudan kapısı olmayan iş hanı ve çarşı dükkânları kapsama girer. İçkili lokanta ve içkili kafe de umuma açık yer sayıldığı için rapor alır.",
+            "Rapor gerekmeyen dükkânın da yangın önlemi alması gerekir. Belediyenizin ek bir uygulaması olup olmadığını ruhsat biriminden öğrenin."
+          ]
+        },
+        {
+          "h2": "Apartmanın altında açıyorsanız",
+          "body": [
+            "Tapuda mesken yazan bir yerde lokanta, pastane ve benzeri açmak için kat maliklerinin oy birliği gerekir. Tapuda işyeri yazıyorsa, ruhsat yönetmeliği kat maliki kararını yalnızca umuma açık eğlence yerleri için arar ve oy çokluğunu yeterli görür.",
+            "Yönetim planı bundan daha sıkı bir kural koyabilir, bu yüzden planı kira sözleşmesinden önce okuyun. Pişirme yapılan yerde buharı, kokuyu ve dumanı dışarı atan bir baca sistemi de zorunlu. Bacanın nereden çıkacağı belli değilse o dükkânda döner ya da ızgara planlamayın."
+          ]
+        },
+        {
+          "h2": "Açıldıktan sonra uymanız gereken kurallar",
+          "body": [
+            "Bunlar için ayrı bir belge alınmaz, ama denetimde bakılır."
+          ],
+          "bullets": [
+            "Fiyat listesi hem giriş kapısının önünde hem masalarda olmalı. Masadaki liste karekodla gösterilebilir, müşteri isterse listeyi ayrıca vermeniz gerekir.",
+            "30 Ocak 2026'dan beri servis, masa ve kuver ücreti adıyla ek ödeme istenemez.",
+            "Menüde alerjen bildirimi zorunlu. Tek şubeli işletmelerde içindekiler için son tarih 31 Aralık 2026.",
+            "Kaldırıma masa koymak belediyenin iznine ve işgal harcına bağlı.",
+            "Müzik çalıyorsanız eser sahipleri ya da meslek birlikleriyle sözleşme yapmanız gerekir."
+          ]
+        },
+        {
+          "h2": "ArtOfMenu bu işin neresinde?",
+          "body": [
+            "ArtOfMenu masadaki fiyat listesini ve ürün bilgisini karekodla açılan bir menüye çevirir. Fiyatı panelden değiştirdiğinizde masadaki menü de değişir, alerjen ve içindekiler aynı sayfada görünür. Kapı önündeki listeyi ve isteyen müşteriye vereceğiniz basılı menüyü sizin hazırlamanız gerekir. Ruhsat ve kayıt işlemlerinde ise bir rolümüz yok."
+          ]
+        }
+      ],
+      "features": [
+        "multilingual",
+        "pdf",
+        "domain"
+      ],
+      "faq": [
+        {
+          "q": "Kafe açmak için ne gerekli?",
+          "a": "Alkolsüz bir kafede temel olarak vergi kaydı, sicil kaydı, belediyeden işyeri açma ve çalışma ruhsatı, ruhsattan sonra gıda işletmesi kaydı ve çalışanlar için hijyen eğitimi belgesi gerekir."
+        },
+        {
+          "q": "Hijyen belgesini işletme sahibi de alır mı?",
+          "a": "Dükkânda çalışıyorsa alır. Eğitim en az sekiz saattir ve belge, kişi o işi yaptığı sürece geçerlidir."
+        },
+        {
+          "q": "Alkol satmak için ne gerekiyor?",
+          "a": "Dükkânın belediyece belirlenen içkili yer bölgesinde olması, umuma açık yer ruhsatı ve açık alkollü içki satış belgesi gerekir. Bu ruhsatta karar süresi bir ayı bulabilir."
+        },
+        {
+          "q": "Kafe açmak için KOSGEB desteği var mı?",
+          "a": "KOSGEB'in desteklediği sektörler kararında yiyecek hizmetleri var, içecek sunum hizmetleri (NACE 56.30) hariç tutuluyor. Bu yüzden kafenizin hangi NACE koduyla açıldığı sonucu değiştirir. Şirketi kurmadan önce KOSGEB müdürlüğüne sorun."
+        },
+        {
+          "q": "Karekod menü, fiyat listesi yerine geçer mi?",
+          "a": "Masada geçer, müşteri istediğinde listeyi ayrıca verirsiniz. Kapı önündeki liste için yönetmelik karekoddan söz etmiyor, oraya görünür bir liste koyun."
+        }
+      ],
+      "sourcesLabel": "Kaynaklar",
+      "sources": [
+        {
+          "t": "İşyeri Açma ve Çalışma Ruhsatlarına İlişkin Yönetmelik, Mevzuat Bilgi Sistemi",
+          "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=20059207&MevzuatTur=21&MevzuatTertip=5"
+        },
+        {
+          "t": "Gıda İşletmelerinin Kayıt ve Onay İşlemlerine Dair Yönetmelik, Resmî Gazete 17.12.2011",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2011/12/20111217-6.htm"
+        },
+        {
+          "t": "Hijyen Eğitimi Yönetmeliği, Resmî Gazete 05.07.2013",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2013/07/20130705-3.htm"
+        },
+        {
+          "t": "Fiyat Etiketi Yönetmeliği değişikliği, Resmî Gazete 11.10.2025 (masada karekod)",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2025/10/20251011-6.htm"
+        },
+        {
+          "t": "Fiyat Etiketi Yönetmeliği değişikliği, Resmî Gazete 30.01.2026 (servis ve kuver ücreti)",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/01/20260130-2.htm"
+        },
+        {
+          "t": "Kat Mülkiyeti Kanunu, madde 24",
+          "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.634.pdf"
+        },
+        {
+          "t": "Vergi Usul Kanunu, madde 168",
+          "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.4.213.pdf"
+        },
+        {
+          "t": "KOSGEB, desteklenecek sektörler kararı (2025)",
+          "url": "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/Mevzuat/2025/KOSGEB_Taraf%C4%B1ndan_Desteklenecek_Sekt%C3%B6rler_Hakk%C4%B1nda_Karar.pdf"
+        }
+      ],
+      "cta": {
+        "h2": "Masadaki fiyat listesini karekodla açın",
+        "lead": "Ürünlerinizi ve fiyatlarınızı panelde girin, misafir menüyü telefonunda görsün."
+      },
+      "related": [
+        "labelling",
+        "open-cafe",
+        "open-doner",
+        "open-pizza",
+        "how-to"
+      ]
+    },
+    "open-cafe": {
+      "slug": "kafe-acma-maliyeti",
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "title": "Kafe Açma Maliyeti 2026: Butik Cafe Bütçesi | ArtOfMenu",
+      "description": "Küçük bir kafe ya da butik cafe açmak kaç lira tutar? Kalem kalem bütçe, bir latte'nin maliyeti, günde kaç kahve satmanız gerektiği ve örnek menü.",
+      "eyebrow": "İşletme açma rehberi",
+      "h1": "Kafe açma maliyeti: butik cafe için kalem kalem bütçe",
+      "lead": "Büyükşehirde 35 m² civarında küçük bir kahve dükkânı için 2026 sonunda 780.000 ile 1.403.000 TL arası kurulum bütçesi hesaplanıyor. Üç aylık kira ve maaşı da kenara koyunca rakam 1,3 ile 2 milyon TL'ye çıkıyor.",
+      "answer": "35 m² bir kahve dükkânının kurulumu Kasım 2026 fiyatlarıyla yaklaşık 780.000 ile 1.403.000 TL arasında. İlk üç ayın sabit giderini karşılayacak 486.000 ile 546.000 TL eklendiğinde başlangıç bütçesi 1.270.000 ile 1.950.000 TL olur. Masalı, 80 ile 100 m² bir kafede aynı kaynak 3 ile 5 milyon TL veriyor. Devir bedeli bu rakamlara dahil değil.",
+      "cost": {
+        "h2": "Bir latte'nin maliyetini hesaplayın",
+        "lead": "Tablo 18 gram kahve ve 180 ml sütle yapılan bir latte ile dolu geliyor. Satırları americano, sandviç ya da tatlı için kendi reçetenizle değiştirebilirsiniz. Bardak ve şeker gibi sabit bir tutarı eklemek için miktara 1, fiyata tutarın 1.000 katını yazın.",
+        "name": "Malzeme",
+        "amount": "Gram / ml",
+        "price": "Kg / litre fiyatı (₺)",
+        "sum": "Tutar",
+        "remove": "Satırı sil",
+        "add": "Malzeme ekle",
+        "waste": "Fire (%)",
+        "wasteValue": 5,
+        "target": "Malzemenin net fiyattaki payı (%)",
+        "targetValue": 30,
+        "vat": "KDV (%)",
+        "vatValue": 10,
+        "total": "Bir porsiyonun malzeme maliyeti",
+        "sell": "KDV dahil menü fiyatı",
+        "note": "Fiyatlar 23 Aralık 2026'da marketfiyati.org.tr'de gördüğümüz perakende raf fiyatlarından seçilip tam liraya yuvarlanmış örneklerdir, gramajlar da örnek reçetedir. Toptan alışta rakam değişir, kendi fiyatınızı yazın. Hesap kira, personel, enerji ve komisyonu içermez. Yazdıklarınız tarayıcınızda kalır, bize gönderilmez.",
+        "rows": [
+          [
+            "Kahve",
+            18,
+            850
+          ],
+          [
+            "Süt",
+            180,
+            49
+          ],
+          [
+            "Bardak, şeker",
+            1,
+            0
+          ]
+        ]
+      },
+      "sections": [
+        {
+          "h2": "Kafe açma maliyeti tablosu",
+          "body": [
+            "Tablo, bir kahve tedarikçisinin yayımladığı örnek bütçeden. Varsayım: büyükşehirde 35 m² dükkân, aylık 60.000 TL kira, iki barista ve sıfırdan tadilat."
+          ],
+          "table": {
+            "head": [
+              "Kalem",
+              "En az",
+              "En çok"
+            ],
+            "rows": [
+              [
+                "Depozito ve ilk kira",
+                "180.000 TL",
+                "180.000 TL"
+              ],
+              [
+                "Tadilat ve dekorasyon",
+                "245.000 TL",
+                "455.000 TL"
+              ],
+              [
+                "İki gruplu espresso makinesi",
+                "130.000 TL",
+                "205.000 TL"
+              ],
+              [
+                "Espresso değirmeni",
+                "45.000 TL",
+                "130.000 TL"
+              ],
+              [
+                "Bardak yıkama makinesi",
+                "21.000 TL",
+                "48.000 TL"
+              ],
+              [
+                "Soğutma, su arıtma, tezgâh ve diğer ekipman",
+                "100.000 TL",
+                "250.000 TL"
+              ],
+              [
+                "Yazar kasa POS",
+                "4.000 TL",
+                "20.000 TL"
+              ],
+              [
+                "Ruhsat ve harçlar",
+                "5.000 TL",
+                "15.000 TL"
+              ],
+              [
+                "İlk stok",
+                "50.000 TL",
+                "100.000 TL"
+              ],
+              [
+                "Kurulum toplamı",
+                "780.000 TL",
+                "1.403.000 TL"
+              ],
+              [
+                "Üç aylık sabit gider",
+                "486.000 TL",
+                "546.000 TL"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Bütçeyi en çok ne değiştirir?",
+          "body": [
+            "En geniş aralık tadilatta. Aynı kaynak standart bir konseptte metrekareye 7.000 ile 13.000 TL hesaplıyor. Suyu, gideri ve elektriği hazır bir dükkân tutarsanız bu kalem küçülür. Bu yüzden iki dükkânı karşılaştırırken kiranın yanına tadilat farkını da yazın.",
+            "Espresso makinesinde tek bir satıcıya bakmayın. 23 Aralık 2026'da iki gruplu Iberital IB7'nin KDV dahil fiyatı Mutbex'te 187.052 TL idi. İkinci el makine alacaksanız servis geçmişini ve yedek parça durumunu sorun."
+          ]
+        },
+        {
+          "h2": "Günde kaç kahve satmanız gerekir?",
+          "body": [
+            "Örnek bütçede aylık sabit gider 162.000 ile 182.000 TL. Yukarıdaki hesaplayıcının ilk değerleriyle bir latte'nin malzemesi 25,39 TL, KDV hariç satış fiyatı 84,63 TL çıkıyor. Bardak başına 59 TL kalıyor.",
+            "Bu durumda yalnızca kirayı, maaşları ve faturaları ödemek için ayda 30 gün açık bir dükkânın günde 91 ile 102 latte satması gerekir. Bardak, şeker, POS komisyonu ve kendi maaşınız bu hesapta yok, onlar sayıyı yukarı çeker. Tatlı ve sandviç eklemek, aynı müşteriden kalan parayı artırdığı için hedefi düşürür."
+          ]
+        },
+        {
+          "h2": "Butik cafe için menü örneği",
+          "body": [
+            "İlk menüyü kısa tutun. Az ürün, az stok ve daha az fire demek. Üç ay sonra satmayanı çıkarıp yerine yenisini koyarsınız."
+          ],
+          "bullets": [
+            "Sıcak kahveler: espresso, americano, latte, cappuccino, flat white, Türk kahvesi, filtre kahve",
+            "Soğuk kahveler: buzlu latte, buzlu americano, cold brew",
+            "Kahve dışı: çay, bitki çayı, sıcak çikolata, ev yapımı limonata",
+            "Tatlılar: cheesecake, brownie, günün kurabiyesi",
+            "Tuzlular: kruvasan, peynirli tost, günün sandviçi"
+          ]
+        },
+        {
+          "h2": "Cafe isimleri: nasıl seçilir, birkaç fikir",
+          "body": [
+            "Telefonda bir kez duyan birinin doğru yazabildiği ad işinizi kolaylaştırır. Haritada arandığında başka bir şehirdeki kafeye gitmemesi de önemli. Sokağın adı, dükkânın eski işlevi ya da menüdeki tek bir ürün iyi başlangıç noktalarıdır.",
+            "Beğendiğiniz adı tabelaya vermeden önce TürkPatent'in marka araştırmasında, Google Haritalar'da ve Instagram'da arayın. Aşağıdakiler fikir vermek için yazıldı, kullanımda olup olmadıklarını kontrol etmedik."
+          ],
+          "bullets": [
+            "Mahalleden: Köşebaşı Kahve, Yokuş Kahve, Çınaraltı Kahve",
+            "Eski dükkândan: Terzihane, Kırtasiye Kahve, Tamirhane",
+            "Üründen: Tek Demlik, Çift Shot, Tarçın ve Kakule",
+            "Saatten: Yedi Buçuk, Öğleden Sonra, İlk Fincan"
+          ]
+        },
+        {
+          "h2": "Belgeler",
+          "body": [
+            "Kafe için belediyeden işyeri açma ruhsatı, ardından gıda işletmesi kaydı ve çalışanlar için hijyen belgesi alırsınız. Kafeteryalar için yazılan bölümde ustalık belgesi satırı yok, yine de belediyenizin ruhsat birimine sorun. Belgelerin tamamı ve sırası, gerekli belgeler sayfamızda."
+          ]
+        },
+        {
+          "h2": "Menüyü açılıştan önce kurun",
+          "body": [
+            "Masalara fiyat listesi koymak zorunlu, liste karekodla da gösterilebilir. ArtOfMenu'de ürünleri ve fiyatları panelden girersiniz, süt zamlandığında yeni fiyatı aynı yerden yazarsınız. Menu paketi ayda 399 TL ve fiyat masa sayısına göre değişmez. Kapı önündeki listeyi ayrıca asmanız gerekir."
+          ]
+        }
+      ],
+      "features": [
+        "weather",
+        "stock",
+        "pdf"
+      ],
+      "faq": [
+        {
+          "q": "Küçük bir kafe açmak kaç para?",
+          "a": "35 m² bir kahve dükkânı için Kasım 2026 fiyatlarıyla hazırlanmış örnek bütçe, kurulumda 780.000 ile 1.403.000 TL veriyor. Üç aylık sabit giderle birlikte 1.270.000 ile 1.950.000 TL ayırmak gerekiyor."
+        },
+        {
+          "q": "Bir latte'nin maliyeti ne kadar?",
+          "a": "18 gram kahve ve 180 ml sütle, perakende raf fiyatlarından ve yüzde 5 fireyle yaklaşık 25 TL. Bardak, kapak ve şeker buna eklenir. Kendi alış fiyatınızla sonucu hesaplayıcıda görebilirsiniz."
+        },
+        {
+          "q": "Hazır kafe devralmak daha mı ucuz?",
+          "a": "Tadilat ve ekipman kaleminden kazandırabilir, ama devir bedeli bazı yerlerde milyonları bulur. Devralmadan önce ekipmanın yaşını, kira sözleşmesinin kalan süresini ve ruhsatın sizin adınıza düzenlenmesi için gereken işlemleri hesaba katın."
+        },
+        {
+          "q": "Kafede KDV oranı kaç?",
+          "a": "Kafe ve restoranlarda yemek ve alkolsüz içecek için 2026'da yüzde 10, alkollü içecek için yüzde 20 uygulanıyor. Kendi durumunuzu mali müşavirinize teyit ettirin."
+        }
+      ],
+      "sourcesLabel": "Kaynaklar",
+      "sources": [
+        {
+          "t": "Perk Up Coffee, 35 m² kahve dükkânı bütçesi (Kasım 2026 fiyatları)",
+          "url": "https://perkupcoffee.co/blogs/faydali-bilgiler/kafe-acma-maliyeti-kalem-kalem-butce"
+        },
+        {
+          "t": "TÜBİTAK Market Fiyatı, malzeme raf fiyatları (23.12.2026)",
+          "url": "https://marketfiyati.org.tr/"
+        },
+        {
+          "t": "Mutbex, Iberital IB7 2 gruplu espresso makinesi (erişim 23.12.2026)",
+          "url": "https://www.mutbex.com/iberital-ib7-tam-otomatik-espresso-kahve-makinesi-2-gruplu"
+        },
+        {
+          "t": "İşyeri Açma ve Çalışma Ruhsatlarına İlişkin Yönetmelik, Mevzuat Bilgi Sistemi",
+          "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=20059207&MevzuatTur=21&MevzuatTertip=5"
+        },
+        {
+          "t": "Fiyat Etiketi Yönetmeliği değişikliği, Resmî Gazete 11.10.2025 (masada karekod)",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2025/10/20251011-6.htm"
+        }
+      ],
+      "cta": {
+        "h2": "Kafenizin menüsü açılış gününe hazır olsun",
+        "lead": "Ürünleri ve fiyatları panelde girin, karekodu masalara koyun."
+      },
+      "related": [
+        "opening-docs",
+        "cafe",
+        "open-waffle",
+        "cafe-sales",
+        "pricing"
+      ]
+    },
+    "open-doner": {
+      "slug": "donerci-acma-maliyeti",
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "title": "Dönerci Açma Maliyeti 2026: Ekipman ve Porsiyon | ArtOfMenu",
+      "description": "Dönerci açmak ne kadar tutar? Döner ocağı fiyatı, bayilik bütçeleri, tavuk ve et dönerin porsiyon maliyeti, baca konusu ve örnek menü.",
+      "eyebrow": "İşletme açma rehberi",
+      "h1": "Dönerci açma maliyeti ve bir dürümün hesabı",
+      "lead": "Dönercide kurulum parasını baca ve dükkân belirler, her gün kazanıp kazanmadığınızı ise ocaktan çıkan etin gramı.",
+      "answer": "Döner zincirlerinin bayilik ilanlarında 2026 sonunda toplam yatırım 600.000 ile 3.500.000 TL arasında yazıyor. Dört radyanlı elektrikli bir döner ocağı tek başına yaklaşık 52.000 TL. Bir tavuk dürümün malzemesi perakende fiyatlarla 37 TL civarında. Aynı gramajda dana eti kullanıldığında yalnızca etin maliyeti 109 TL'ye çıkıyor.",
+      "cost": {
+        "h2": "Bir dürümün maliyetini hesaplayın",
+        "lead": "Tablo 100 gram pişmiş tavuklu bir dürümle dolu geliyor; 125 gram, etin çiğ ağırlığıdır. Et döner için ilk satırdaki fiyatı değiştirmeniz yeterli.",
+        "name": "Malzeme",
+        "amount": "Gram / ml",
+        "price": "Kg / litre fiyatı (₺)",
+        "sum": "Tutar",
+        "remove": "Satırı sil",
+        "add": "Malzeme ekle",
+        "waste": "Fire (%)",
+        "wasteValue": 5,
+        "target": "Malzemenin net fiyattaki payı (%)",
+        "targetValue": 30,
+        "vat": "KDV (%)",
+        "vatValue": 10,
+        "total": "Bir porsiyonun malzeme maliyeti",
+        "sell": "KDV dahil menü fiyatı",
+        "note": "Fiyatlar 23 Aralık 2026'da marketfiyati.org.tr'de gördüğümüz perakende raf fiyatlarından seçilip tam liraya yuvarlanmış örneklerdir, gramajlar da örnek reçetedir. Toptan alışta rakam değişir, kendi fiyatınızı yazın. Hesap kira, personel, enerji ve komisyonu içermez. Yazdıklarınız tarayıcınızda kalır, bize gönderilmez.",
+        "rows": [
+          [
+            "Tavuk but",
+            125,
+            139
+          ],
+          [
+            "Lavaş",
+            90,
+            101
+          ],
+          [
+            "Domates",
+            30,
+            89
+          ],
+          [
+            "Patates",
+            40,
+            110
+          ],
+          [
+            "Yoğurt",
+            20,
+            80
+          ]
+        ]
+      },
+      "sections": [
+        {
+          "h2": "Dönerci açmak için ne kadar sermaye gerekir?",
+          "body": [
+            "Bağımsız bir dönerci için kaynağını güvenilir bulduğumuz bir toplam rakam yok. Eldeki en somut ölçü bayiliklerin istediği yatırım. Bayilik rakamları bir bayilik ilan sitesinden alındı, markaların kendi açıklaması değildir. Görüşmede markadan yazılı ve kalem kalem liste isteyin."
+          ],
+          "table": {
+            "head": [
+              "Örnek",
+              "Toplam yatırım",
+              "Ciro payı"
+            ],
+            "rows": [
+              [
+                "King Döner bayiliği",
+                "600.000 ile 1.500.000 TL",
+                "%4"
+              ],
+              [
+                "1453 Osmanlı bayiliği",
+                "1.500.000 ile 3.500.000 TL",
+                "%5"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Kendi dükkânınız için bütçe kalemleri",
+          "body": [
+            "Markasız açıyorsanız aşağıdaki listeyi bir kâğıda geçirin ve her satır için iki teklif alın. Atalay'ın dört radyanlı elektrikli ocağı (ADE-4A) 23 Aralık 2026'da Cafemarkt'ta 52.075,75 TL idi. Üstten motorlu, gazlı ya da robotlu modellerde fiyat çok değişir."
+          ],
+          "bullets": [
+            "Depozito, ilk kira ve varsa devir bedeli",
+            "Baca, davlumbaz ve havalandırma",
+            "Döner ocağı, kesme bıçağı, fritöz, benmari",
+            "Dondurucu, buzdolabı ve hazırlık tezgâhı",
+            "Su, gider, elektrik ve gaz tesisatı",
+            "Ruhsat, tabela, yazar kasa POS ve ilk stok",
+            "En az üç aylık kira ve maaş"
+          ]
+        },
+        {
+          "h2": "Önce baca, sonra kira sözleşmesi",
+          "body": [
+            "Ruhsat yönetmeliği, yiyecek pişirilen bölümde buharı, kokuyu ve dumanı atan bir baca sistemi ister. Bacası olmayan bir dükkânda çatıya kadar hat çekmek gerekebilir ve bunun için apartmanın onayına ihtiyaç duyabilirsiniz.",
+            "Dükkânı gezerken eski kiracının ne iş yaptığını sorun. Daha önce mutfağı olan bir yer, boş bir butikten daha az masraf çıkarır. Belediyenin baca için ayrı bir uygunluk belgesi isteyip istemediğini de ruhsat biriminden öğrenin."
+          ]
+        },
+        {
+          "h2": "Tavuk döner mi, et döner mi?",
+          "body": [
+            "100 gram pişmiş et için yaklaşık 125 gram çiğ et gerekir; burada pişerken yüzde 20 kayıp varsaydık. Kemiksiz tavuk but kilosu 139 TL'den bu miktar 17 TL tutar. Dana kuşbaşı 875 TL'den aynı porsiyon 109 TL eder.",
+            "Pişme kaybını kendi ocağınızda ölçün: takarken şişi tartın, gün sonunda satılan porsiyonların toplam gramını ve kalan eti çıkarın. Bir hafta tuttuğunuz not, hazır oranlardan daha doğru sonuç verir.",
+            "Porsiyonu gözle kesmek de pahalıya gelir. Her dürüme 20 gram fazla pişmiş et koyan bir dükkân, tavukta porsiyon başına 3,48 TL, dana ette 22 TL fazladan verir. Günde 150 dürümde bu, dana ette günlük 3.281 TL demek."
+          ]
+        },
+        {
+          "h2": "Dönerci menü örneği",
+          "body": [
+            "Dönerde gramajı menüye yazmak hem müşterinin sorusunu azaltır hem ustanın elini sabitler."
+          ],
+          "bullets": [
+            "Dürüm: tavuk 100 g, et 100 g, bol etli seçenek",
+            "Ekmek arası: yarım ekmek, çeyrek ekmek, tombik",
+            "Tabak: porsiyon döner, pilav üstü, iskender",
+            "Yan ürünler: patates kızartması, çoban salata, turşu",
+            "İçecekler: ayran, şalgam, kutu içecek, su",
+            "Set: dürüm, patates ve ayran"
+          ]
+        },
+        {
+          "h2": "Dönerci için isim fikirleri",
+          "body": [
+            "Tabelada ne sattığınız okunuyorsa adınız kısa ve sade olabilir.",
+            "Beğendiğiniz adı tabelaya vermeden önce TürkPatent'in marka araştırmasında, Google Haritalar'da ve Instagram'da arayın. Aşağıdakiler fikir vermek için yazıldı, kullanımda olup olmadıklarını kontrol etmedik."
+          ],
+          "bullets": [
+            "Ustanın adıyla: Kemal Usta Döner, Dürümcü Hasan",
+            "Mahalleyle: Çarşı Döner, İstasyon Dürüm",
+            "İşin kendisiyle: Şişten, Son Porsiyon, Odun ve Köz"
+          ]
+        },
+        {
+          "h2": "Belgeler ve menü",
+          "body": [
+            "Ruhsat, gıda kaydı ve hijyen belgesi dönerci için de geçerli. Lokanta sınıfında açıyorsanız ustalık belgesi olan bir aşçı istenir. Kendi dükkânınızda sattığınız döneri değil de başka işletmelere satılacak döneri üretecekseniz gıda tarafında kayıt yerine onay gerekebilir, ilçe tarım müdürlüğüne sorun.",
+            "Masada fiyat listesi zorunlu ve karekodla gösterilebiliyor. ArtOfMenu'de porsiyon seçeneklerini ayrı fiyatla girersiniz, et zamlandığında panelden değiştirirsiniz. Menu paketi ayda 399 TL."
+          ]
+        }
+      ],
+      "features": [
+        "ordering",
+        "stock",
+        "pdf"
+      ],
+      "faq": [
+        {
+          "q": "Bir tavuk dönerin maliyeti ne kadar?",
+          "a": "100 gram pişmiş et, lavaş, domates, patates ve sosla, perakende raf fiyatlarından yaklaşık 37 TL. Toptan et alıyorsanız düşer. Kira, personel ve paket servis komisyonu bu rakamda yok."
+        },
+        {
+          "q": "Döner ocağı kaç TL?",
+          "a": "Dört radyanlı elektrikli Atalay ADE-4A 23 Aralık 2026'da 52.075,75 TL'ye listeleniyordu. Gazlı ve robotlu modellerin fiyatı farklıdır."
+        },
+        {
+          "q": "1 kilo dönerden kaç dürüm çıkar?",
+          "a": "Yüzde 20 pişme kaybıyla 1 kilo çiğ etten 800 gram pişmiş döner kalır. Dürüme 100 gram koyarsanız sekiz dürüm eder."
+        },
+        {
+          "q": "Dönerci açmak için ustalık belgesi gerekir mi?",
+          "a": "Lokanta olarak ruhsat alıyorsanız ustalık belgeli en az bir aşçı istenir. Ayakta yemek yenilen yerler ve paket servis için yazılan bölümde bu şart yok. Belediyenizin uygulamasını önceden sorun."
+        }
+      ],
+      "sourcesLabel": "Kaynaklar",
+      "sources": [
+        {
+          "t": "Bayilik Yatırım, fast food bayilikleri listesi (erişim 23.12.2026)",
+          "url": "https://www.bayilikyatirim.com/bayilikler/fast-food"
+        },
+        {
+          "t": "Cafemarkt, Atalay ADE-4A döner ocağı (erişim 23.12.2026)",
+          "url": "https://www.cafemarkt.com/atalay-ade-4a-doner-kebab-machine-bottom-motor-4-heater-electrical"
+        },
+        {
+          "t": "TÜBİTAK Market Fiyatı, malzeme raf fiyatları (23.12.2026)",
+          "url": "https://marketfiyati.org.tr/"
+        },
+        {
+          "t": "İşyeri Açma ve Çalışma Ruhsatlarına İlişkin Yönetmelik, Mevzuat Bilgi Sistemi",
+          "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=20059207&MevzuatTur=21&MevzuatTertip=5"
+        },
+        {
+          "t": "Fiyat Etiketi Yönetmeliği değişikliği, Resmî Gazete 11.10.2025 (masada karekod)",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2025/10/20251011-6.htm"
+        }
+      ],
+      "cta": {
+        "h2": "Dönerci menünüzü karekodla açın",
+        "lead": "Gramajları ve porsiyon fiyatlarını panelden girin, zam geldiğinde aynı yerden değiştirin."
+      },
+      "related": [
+        "opening-docs",
+        "open-burger",
+        "inventory",
+        "restaurant",
+        "pricing"
+      ]
+    },
+    "open-waffle": {
+      "slug": "waffle-dukkani-acma-maliyeti",
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "title": "Waffle Dükkanı Açma Maliyeti 2026 ve Kâr Hesabı | ArtOfMenu",
+      "description": "Waffle dükkanı açmak ne kadar tutar, 1 waffle kaça mal olur? Makine fiyatı, bayilik bütçesi, gerekli ekipman, örnek menü ve maliyet hesaplayıcı.",
+      "eyebrow": "İşletme açma rehberi",
+      "h1": "Waffle dükkanı açma maliyeti ve 1 waffle'ın hesabı",
+      "lead": "Waffle, 25 m² gibi küçük bir alanda başlanabilen işlerden. Porsiyon maliyetinin yarısından fazlasını üstüne koyduğunuz krema ve meyve oluşturur.",
+      "answer": "25 m² kiosk alanı isteyen bir waffle bayiliğinde toplam yatırım 600.000 ile 1.500.000 TL, giriş bedeli 120.000 TL artı KDV olarak ilan ediliyor. İkili profesyonel waffle makinesi yaklaşık 34.500 TL. Fındık kremalı ve muzlu bir waffle'ın malzemesi perakende fiyatlarla 31 TL civarında, bunun yalnızca 13 TL'si hamur.",
+      "cost": {
+        "h2": "1 waffle'ın maliyetini hesaplayın",
+        "lead": "Tablo fındık kremalı ve muzlu bir waffle ile dolu geliyor. Adetle aldığınız malzemede miktara adedi, fiyata 1.000 adedin tutarını yazın; yumurta satırı böyle dolduruldu. Bardak ya da kova waffle için gramları değiştirin.",
+        "name": "Malzeme",
+        "amount": "Gram / ml",
+        "price": "Kg / litre fiyatı (₺)",
+        "sum": "Tutar",
+        "remove": "Satırı sil",
+        "add": "Malzeme ekle",
+        "waste": "Fire (%)",
+        "wasteValue": 5,
+        "target": "Malzemenin net fiyattaki payı (%)",
+        "targetValue": 30,
+        "vat": "KDV (%)",
+        "vatValue": 10,
+        "total": "Bir porsiyonun malzeme maliyeti",
+        "sell": "KDV dahil menü fiyatı",
+        "note": "Fiyatlar 23 Aralık 2026'da marketfiyati.org.tr'de gördüğümüz perakende raf fiyatlarından seçilip tam liraya yuvarlanmış örneklerdir, gramajlar da örnek reçetedir. Toptan alışta rakam değişir, kendi fiyatınızı yazın. Hesap kira, personel, enerji ve komisyonu içermez. Yazdıklarınız tarayıcınızda kalır, bize gönderilmez.",
+        "rows": [
+          [
+            "Un",
+            45,
+            35
+          ],
+          [
+            "Süt",
+            60,
+            49
+          ],
+          [
+            "Yumurta",
+            0.3,
+            6500
+          ],
+          [
+            "Tereyağı",
+            10,
+            600
+          ],
+          [
+            "Toz şeker",
+            8,
+            48
+          ],
+          [
+            "Fındık kreması",
+            40,
+            298
+          ],
+          [
+            "Muz",
+            60,
+            80
+          ]
+        ]
+      },
+      "sections": [
+        {
+          "h2": "Waffle dükkanı için ne kadar sermaye gerekir?",
+          "body": [
+            "Bağımsız bir waffle dükkanı için doğrulayabildiğimiz bir toplam rakam bulamadık. Elimizdeki ölçü, Lorenz's Waffles için ilan edilen bayilik bütçesi. Bayilik rakamları bir bayilik ilan sitesinden alındı, markaların kendi açıklaması değildir. Görüşmede markadan yazılı ve kalem kalem liste isteyin."
+          ],
+          "table": {
+            "head": [
+              "Kalem",
+              "Lorenz's Waffles bayiliği"
+            ],
+            "rows": [
+              [
+                "Toplam yatırım",
+                "600.000 ile 1.500.000 TL"
+              ],
+              [
+                "Giriş bedeli",
+                "120.000 TL + KDV"
+              ],
+              [
+                "En küçük alan",
+                "25 m² kiosk"
+              ],
+              [
+                "Aylık ciro payı",
+                "%5"
+              ],
+              [
+                "Kira",
+                "Dahil değil"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Waffle dükkanında olması gerekenler",
+          "body": [
+            "Öztiryakiler'in ikili kare modeli (WKM 25) 23 Aralık 2026'da Cafemarkt'ta 34.495,64 TL'ye listeleniyordu. Yoğun saatte waffle'ı bekleten makinenin sayısıdır, bu yüzden ikinci makineyi baştan hesaba katın."
+          ],
+          "bullets": [
+            "En az bir ikili waffle makinesi ve yedek plaka",
+            "Hamur için mikser ve kapaklı saklama kapları",
+            "Krema ve sos için benmari ya da ısıtıcı",
+            "Meyve için soğutmalı tezgâh ve kesme alanı",
+            "Dondurma satacaksanız dondurma dolabı",
+            "Paket servis için buharı dışarı veren kutu",
+            "Lavabo, su ve gider bağlantısı, havalandırma"
+          ]
+        },
+        {
+          "h2": "1 waffle kaça mal olur?",
+          "body": [
+            "Örnek reçetede hamur 12,85 TL, 40 gram fındık kreması 11,92 TL tutuyor. Yani tezgâhtaki kişinin sıktığı krema, hamurun tamamı kadar para. Kremayı 40 gram yerine 60 gram koymak porsiyonu 5,96 TL artırır.",
+            "Kaşık yerine gramajlı pompa ya da küçük bir ölçü kabı kullanın. Müşteri çok malzeme istiyorsa bunu ücretli ekstra olarak menüye yazın. Çilek gibi mevsimi olan meyvelerde fiyat yıl içinde değiştiği için tabloyu ayda bir güncelleyin."
+          ]
+        },
+        {
+          "h2": "Bardak, kova ve çubuk waffle",
+          "body": [
+            "Bardak waffle'da hamur azalır, krema ve meyve oranı artar. Bu yüzden küçük göründüğü halde maliyeti düz waffle'a yaklaşabilir. Kova waffle paylaşım için satılır, kutusu da ayrı bir gider kalemidir. Çubuk waffle elde yendiği için sokak ve AVM trafiğine uyar.",
+            "Her birini hesaplayıcıya ayrı girin. Üçünün de fiyatını düz waffle'a bakarak koyarsanız en az birinde para kaybedebilirsiniz."
+          ]
+        },
+        {
+          "h2": "Waffle menü örneği",
+          "body": [
+            "Hazır kombinasyonlar sırayı hızlandırır, kendin seç seçeneği sepeti büyütür. İkisini birlikte sunun."
+          ],
+          "bullets": [
+            "Klasik: fındık kreması ve muz",
+            "Meyveli: beyaz çikolata, çilek, muz, kivi",
+            "Çıtır: fındık kreması, bisküvi, fındık",
+            "Tuzlu: kaşar, hindi füme, domates",
+            "Kendin seç: bir sos, iki meyve, bir kuruyemiş",
+            "Ekstra: dondurma topu, ek sos, ek meyve",
+            "İçecek: limonata, milkshake, filtre kahve"
+          ]
+        },
+        {
+          "h2": "Waffle dükkanı için isim fikirleri",
+          "body": [
+            "Waffle kelimesini tabelada tutmak, sokaktan geçenin ne sattığınızı anlaması için yeterli.",
+            "Beğendiğiniz adı tabelaya vermeden önce TürkPatent'in marka araştırmasında, Google Haritalar'da ve Instagram'da arayın. Aşağıdakiler fikir vermek için yazıldı, kullanımda olup olmadıklarını kontrol etmedik."
+          ],
+          "bullets": [
+            "Kare Kare Waffle",
+            "Tatlı Izgara",
+            "Muzlu Köşe",
+            "Üstüne Ne Koyalım",
+            "Pazar Waffle"
+          ]
+        },
+        {
+          "h2": "Belgeler ve mevsim",
+          "body": [
+            "Ruhsat, gıda kaydı ve hijyen belgesi waffle dükkanı için de gerekli. AVM kioskunda yönetimin kendi şartları da olur, sözleşmeden önce isteyin.",
+            "Yazın ve kışın farklı satan bir iş bu. Menünüzü mevsime göre değiştirmek için her seferinde kart bastırmak yerine ArtOfMenu panelinden ürünü kapatıp açabilirsiniz. Smart pakette hava soğuyunca sıcak içecekler menüde üste çıkar."
+          ]
+        }
+      ],
+      "features": [
+        "weather",
+        "pairing",
+        "stock"
+      ],
+      "faq": [
+        {
+          "q": "1 waffle maliyeti ne kadar?",
+          "a": "Fındık kremalı ve muzlu bir waffle, örnek reçetemizle ve perakende raf fiyatlarıyla yaklaşık 31 TL. Krema ve meyve miktarı sonucu en çok değiştiren iki kalem."
+        },
+        {
+          "q": "Waffle makinesi kaç TL?",
+          "a": "Öztiryakiler'in ikili kare waffle makinesi 23 Aralık 2026'da 34.495,64 TL'ye listeleniyordu. Tekli ve ithal modellerin fiyatı farklıdır."
+        },
+        {
+          "q": "Waffle dükkanı kârlı mı?",
+          "a": "Örnek hesapta malzeme 31 TL, KDV hariç satış 104 TL. Aradaki 73 TL'den kira, maaş, ambalaj ve komisyon ödenir. Kâr, günde kaç waffle sattığınıza ve kiranıza bağlı."
+        },
+        {
+          "q": "Waffle dükkanı için KOSGEB desteği var mı?",
+          "a": "KOSGEB'in desteklediği sektörlerde yiyecek hizmetleri var, içecek sunumu (NACE 56.30) hariç. Şirketi kurmadan önce hangi NACE koduyla açacağınızı ve güncel programı KOSGEB müdürlüğüne sorun."
+        }
+      ],
+      "sourcesLabel": "Kaynaklar",
+      "sources": [
+        {
+          "t": "Bayilik Yatırım, Lorenz's Waffles bayilik şartları (kaynak kontrolü 18.05.2026)",
+          "url": "https://www.bayilikyatirim.com/bayilikler/tatli-pastane/lorenz-waffles"
+        },
+        {
+          "t": "Cafemarkt, Öztiryakiler WKM 25 ikili waffle makinesi (erişim 23.12.2026)",
+          "url": "https://www.cafemarkt.com/oztiryakiler-wkm-25-kare-model-waffle-makinesi-ciftli"
+        },
+        {
+          "t": "TÜBİTAK Market Fiyatı, malzeme raf fiyatları (23.12.2026)",
+          "url": "https://marketfiyati.org.tr/"
+        },
+        {
+          "t": "İşyeri Açma ve Çalışma Ruhsatlarına İlişkin Yönetmelik, Mevzuat Bilgi Sistemi",
+          "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=20059207&MevzuatTur=21&MevzuatTertip=5"
+        }
+      ],
+      "cta": {
+        "h2": "Waffle menünüz mevsime göre değişsin",
+        "lead": "Çilek bitince panelden kapatın, masadaki karekod aynı kalsın."
+      },
+      "related": [
+        "opening-docs",
+        "open-cafe",
+        "cafe",
+        "cafe-sales",
+        "pricing"
+      ]
+    },
+    "open-pizza": {
+      "slug": "pizza-dukkani-acma-maliyeti",
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "title": "Pizza Dükkanı Açma Maliyeti 2026: Fırın ve Kâr | ArtOfMenu",
+      "description": "Pizzacı açmak kaç lira? Fırın ve hamur makinesi fiyatları, bayilik bütçesi, bir margherita'nın maliyeti, kâr marjı hesabı ve örnek pizza menüsü.",
+      "eyebrow": "İşletme açma rehberi",
+      "h1": "Pizza dükkanı açma maliyeti, fırından kâr marjına",
+      "lead": "Pizzacıda ekipman bütçesini fırın, hamur makinesi ve soğutmalı hazırlık tezgâhı belirler. Porsiyon tarafında ise tek kalem öne çıkıyor: peynir.",
+      "answer": "En az 50 m² isteyen bir pizza bayiliğinde toplam yatırım 1.200.000 ile 2.500.000 TL, giriş bedeli 180.000 TL artı KDV olarak ilan ediliyor ve kira buna dahil değil. 8 pizza alan iki katlı elektrikli bir fırın yaklaşık 63.000 TL. Bir margherita'nın malzemesi perakende fiyatlarla yaklaşık 74 TL, bunun 58 TL'si mozzarella.",
+      "cost": {
+        "h2": "Bir pizzanın maliyetini hesaplayın",
+        "lead": "Tablo 250 gram hamurlu bir margherita ile dolu geliyor; bu hamura yaklaşık 160 gram un girer. Maya ve tuz satırını kendi tutarınızla doldurun. Sucuklu ya da karışık pizza için malzeme satırı ekleyin.",
+        "name": "Malzeme",
+        "amount": "Gram / ml",
+        "price": "Kg / litre fiyatı (₺)",
+        "sum": "Tutar",
+        "remove": "Satırı sil",
+        "add": "Malzeme ekle",
+        "waste": "Fire (%)",
+        "wasteValue": 5,
+        "target": "Malzemenin net fiyattaki payı (%)",
+        "targetValue": 30,
+        "vat": "KDV (%)",
+        "vatValue": 10,
+        "total": "Bir porsiyonun malzeme maliyeti",
+        "sell": "KDV dahil menü fiyatı",
+        "note": "Fiyatlar 23 Aralık 2026'da marketfiyati.org.tr'de gördüğümüz perakende raf fiyatlarından seçilip tam liraya yuvarlanmış örneklerdir, gramajlar da örnek reçetedir. Toptan alışta rakam değişir, kendi fiyatınızı yazın. Hesap kira, personel, enerji ve komisyonu içermez. Yazdıklarınız tarayıcınızda kalır, bize gönderilmez.",
+        "rows": [
+          [
+            "Un",
+            160,
+            35
+          ],
+          [
+            "Domates",
+            70,
+            59
+          ],
+          [
+            "Mozzarella",
+            90,
+            647
+          ],
+          [
+            "Zeytinyağı",
+            7,
+            300
+          ],
+          [
+            "Maya, tuz",
+            1,
+            0
+          ]
+        ]
+      },
+      "sections": [
+        {
+          "h2": "Pizza dükkanı ekipman fiyatları",
+          "body": [
+            "Fiyatlar 23 Aralık 2026'da satıcı sitelerinde gördüğümüz KDV dahil liste fiyatları. Montaj, nakliye ve elektrik hattı ayrıca hesaplanır."
+          ],
+          "table": {
+            "head": [
+              "Ekipman",
+              "Örnek model",
+              "Fiyat"
+            ],
+            "rows": [
+              [
+                "İki katlı elektrikli fırın, 8 pizza",
+                "Atalay APF-50-2",
+                "63.020 TL"
+              ],
+              [
+                "Spiral hamur makinesi, 25 kg",
+                "Bosfor, trifaze",
+                "192.682 TL"
+              ],
+              [
+                "Soğutmalı pizza hazırlık tezgâhı, 2 kapılı",
+                "Öztiryakiler, 141,5 cm",
+                "253.402 TL"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Bu listeden nereden kısılır?",
+          "body": [
+            "Hazırlık tezgâhı listenin en pahalısı. Günde 40 pizza yapan bir dükkân, bunun yerine normal bir tezgâh altı buzdolabı ve malzeme küvetleriyle başlayabilir. Hamuru bir süre hazır almak da hamur makinesini ilk aydan çıkarır, ama hamur başına maliyet yükselir. İki yolu da hesaplayıcıya yazıp karşılaştırın.",
+            "Fırında kısmak zor. Fırının bir seferde kaç pizza aldığı, cuma akşamı kaç müşteriyi bekletmeden doyurabileceğinizi belirler. Trifaze elektrik isteyen makinelerde dükkânın hattının yettiğini elektrikçiye baktırın."
+          ]
+        },
+        {
+          "h2": "Bayilikle açmak",
+          "body": [
+            "Pizza Wings için ilan edilen bütçe aşağıda. Bayilik rakamları bir bayilik ilan sitesinden alındı, markaların kendi açıklaması değildir. Görüşmede markadan yazılı ve kalem kalem liste isteyin."
+          ],
+          "table": {
+            "head": [
+              "Kalem",
+              "Pizza Wings bayiliği"
+            ],
+            "rows": [
+              [
+                "Toplam yatırım",
+                "1.200.000 ile 2.500.000 TL"
+              ],
+              [
+                "Giriş bedeli",
+                "180.000 TL + KDV"
+              ],
+              [
+                "En küçük alan",
+                "50 m²"
+              ],
+              [
+                "Aylık ciro payı",
+                "%5"
+              ],
+              [
+                "Kira",
+                "Dahil değil"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Pizza dükkanı kâr marjı nasıl hesaplanır?",
+          "body": [
+            "Örnek margherita'da malzeme 74 TL. Malzemenin net fiyattaki payını yüzde 30 seçince KDV hariç 246 TL, KDV dahil 270 TL menü fiyatı çıkıyor. Kalan 172 TL'den kira, maaş, enerji, kutu ve kurye ödenir.",
+            "Paket satışta platform komisyonunu ayrı bir satır olarak hesaplayın. Sözleşmenizdeki oranı KDV'li sepet tutarı üzerinden mi, net tutar üzerinden mi aldıklarını sorun. Salonda kazandıran bir pizza, komisyon ve kutudan sonra pakette kazandırmayabilir."
+          ]
+        },
+        {
+          "h2": "Peynirin gramını sabitleyin",
+          "body": [
+            "Napoli pizzasının birliği AVPN, margherita için 200 ile 280 gram hamur, 60 ile 80 gram domates ve 80 ile 100 gram mozzarella verir. Örnek hesaptaki miktarlar bu aralıkların içinden seçildi.",
+            "Mozzarellayı 90 gram yerine 120 gram koymak, pizza başına 19,41 TL ekler. Tezgâha bir terazi koyup ilk hafta her pizzayı tartmak bu farkı görünür hale getirir."
+          ]
+        },
+        {
+          "h2": "Pizzacı menü örneği",
+          "body": [
+            "Aynı beş altı malzemeyi farklı birleştiren bir menü, dolapta bekleyen malzemeyi azaltır."
+          ],
+          "bullets": [
+            "Klasikler: margherita, mantarlı, sucuklu, karışık",
+            "Etli: kavurmalı, dana jambonlu",
+            "Sebzeli: közlenmiş biber, patlıcan, zeytin",
+            "Beyaz tabanlı: dört peynirli, mantar ve kekik",
+            "Yanına: sarımsaklı ekmek, roka salatası, patates",
+            "Tatlı: tiramisu, çikolatalı pizza"
+          ]
+        },
+        {
+          "h2": "Pizzacı için isim fikirleri",
+          "body": [
+            "İtalyanca bir ad seçecekseniz müşterinizin telefonda yazabildiğinden emin olun.",
+            "Beğendiğiniz adı tabelaya vermeden önce TürkPatent'in marka araştırmasında, Google Haritalar'da ve Instagram'da arayın. Aşağıdakiler fikir vermek için yazıldı, kullanımda olup olmadıklarını kontrol etmedik."
+          ],
+          "bullets": [
+            "Taş Taban",
+            "İnce Kenar",
+            "Hamur İşi Pizza",
+            "Fırın Önü",
+            "Dilim Dilim"
+          ]
+        },
+        {
+          "h2": "Belgeler ve menü",
+          "body": [
+            "Ruhsat, gıda kaydı ve hijyen belgesi gerekli. Lokanta sınıfında ustalık belgesi olan bir aşçı da istenir. Baca konusunu odunlu ya da gazlı fırın alıyorsanız ilk gün çözün.",
+            "Boy seçenekleri ve ek malzemeler basılı menüde yer kaplar. ArtOfMenu'de küçük, orta ve büyük boyu tek ürünün altında ayrı fiyatla gösterirsiniz. Smart pakette malzemeyi reçeteye bağlarsanız mozzarella bittiğinde onunla yapılan pizzalar menüde tükendi görünür."
+          ]
+        }
+      ],
+      "features": [
+        "stock",
+        "ordering",
+        "pairing"
+      ],
+      "faq": [
+        {
+          "q": "Pizzacı açmak kaç para?",
+          "a": "Bayilikte ilan edilen örnek bütçe 1.200.000 ile 2.500.000 TL ve kira hariç. Bağımsız dükkân için doğrulayabildiğimiz bir toplam yok; fırın, hamur makinesi ve hazırlık tezgâhının üçü yukarıdaki örnek modellerle 509.104 TL tutuyor."
+        },
+        {
+          "q": "Pizza fırını kaç TL?",
+          "a": "8 pizza alan iki katlı elektrikli Atalay APF-50-2, 23 Aralık 2026'da KDV dahil 63.020 TL'ye listeleniyordu."
+        },
+        {
+          "q": "Bir pizzanın maliyeti ne kadar?",
+          "a": "250 gram hamurlu bir margherita'da malzeme, perakende raf fiyatlarıyla yaklaşık 74 TL. Toptan peynir alımı bu rakamı en çok düşüren kalemdir. Kutu ve kurye hariçtir."
+        },
+        {
+          "q": "Pizza dükkanı kaç metrekare olmalı?",
+          "a": "Bayilikler arasında örnek verdiğimiz marka en az 50 m² istiyor. Salonsuz, yalnızca paket çalışan bir dükkân daha küçük olabilir. Fırın, hazırlık ve bulaşık alanını kâğıda çizmeden sözleşme yapmayın."
+        }
+      ],
+      "sourcesLabel": "Kaynaklar",
+      "sources": [
+        {
+          "t": "Mutbex, Atalay APF-50-2 pizza fırını (erişim 23.12.2026)",
+          "url": "https://www.mutbex.com/atalay-cift-katli-elektrikli-pizza-firini-8-pizza-kapasiteli-apf-50-2"
+        },
+        {
+          "t": "Mutbex, Öztiryakiler pizza hazırlık tezgâhı (erişim 23.12.2026)",
+          "url": "https://www.mutbex.com/oztiryakiler-2-door-pizza-preparation-cabinet"
+        },
+        {
+          "t": "Cafemarkt, Bosfor 25 kg spiral hamur makinesi (erişim 23.12.2026)",
+          "url": "https://www.cafemarkt.com/bosfor-spiral-dough-kneading-machine-three-phase-25-kg-en"
+        },
+        {
+          "t": "Bayilik Yatırım, Pizza Wings bayilik şartları (kaynak kontrolü 18.05.2026)",
+          "url": "https://www.bayilikyatirim.com/bayilikler/pizza/pizza-wings"
+        },
+        {
+          "t": "AVPN, Napoli pizzası şartnamesi 2024 (İngilizce PDF)",
+          "url": "https://www.pizzanapoletana.org/public/pdf/Disciplinare-2024-ENG.pdf"
+        },
+        {
+          "t": "TÜBİTAK Market Fiyatı, malzeme raf fiyatları (23.12.2026)",
+          "url": "https://marketfiyati.org.tr/"
+        },
+        {
+          "t": "İşyeri Açma ve Çalışma Ruhsatlarına İlişkin Yönetmelik, Mevzuat Bilgi Sistemi",
+          "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=20059207&MevzuatTur=21&MevzuatTertip=5"
+        }
+      ],
+      "cta": {
+        "h2": "Pizza menünüzü boy ve malzemeyle birlikte gösterin",
+        "lead": "Boyları ve fiyatları panelden girin, misafir telefonunda seçsin."
+      },
+      "related": [
+        "opening-docs",
+        "open-burger",
+        "menu-engineering",
+        "restaurant",
+        "ordering"
+      ]
+    },
+    "open-burger": {
+      "slug": "hamburgerci-acma-maliyeti",
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "title": "Hamburgerci Açma Maliyeti 2026 ve Köfte Hesabı | ArtOfMenu",
+      "description": "Hamburger dükkanı açmak ne kadar tutar, 1 hamburger kaça mal olur? Izgara ve fritöz fiyatları, bayilik bütçeleri, köfte gramajı ve örnek menü.",
+      "eyebrow": "İşletme açma rehberi",
+      "h1": "Hamburgerci açma maliyeti ve 1 hamburgerin hesabı",
+      "lead": "Hamburger dükkanında ızgara ve fritöz bir kere alınır. Köftenin gramı ise her siparişte yeniden ödenir, menü fiyatını da o belirler.",
+      "answer": "Hamburger bayiliklerinde ilan edilen toplam yatırım, küçük konseptte 700.000 ile 1.500.000 TL, büyük konseptte 3.000.000 ile 6.000.000 TL. Elektrikli ızgara ve çift hazneli fritöz birlikte yaklaşık 124.000 TL. 120 gram köfteli, cheddarlı ve patatesli bir menünün malzemesi perakende fiyatlarla 167 TL civarında.",
+      "cost": {
+        "h2": "1 hamburgerin maliyetini hesaplayın",
+        "lead": "Tablo 120 gram köfteli bir cheeseburger ve patatesle dolu geliyor. Marul adetle alındığı için miktarı adet, fiyatı 1.000 adedin tutarıdır. Köfte gramını değiştirip menü fiyatının nasıl oynadığına bakın.",
+        "name": "Malzeme",
+        "amount": "Gram / ml",
+        "price": "Kg / litre fiyatı (₺)",
+        "sum": "Tutar",
+        "remove": "Satırı sil",
+        "add": "Malzeme ekle",
+        "waste": "Fire (%)",
+        "wasteValue": 5,
+        "target": "Malzemenin net fiyattaki payı (%)",
+        "targetValue": 30,
+        "vat": "KDV (%)",
+        "vatValue": 10,
+        "total": "Bir porsiyonun malzeme maliyeti",
+        "sell": "KDV dahil menü fiyatı",
+        "note": "Fiyatlar 23 Aralık 2026'da marketfiyati.org.tr'de gördüğümüz perakende raf fiyatlarından seçilip tam liraya yuvarlanmış örneklerdir, gramajlar da örnek reçetedir. Toptan alışta rakam değişir, kendi fiyatınızı yazın. Hesap kira, personel, enerji ve komisyonu içermez. Yazdıklarınız tarayıcınızda kalır, bize gönderilmez.",
+        "rows": [
+          [
+            "Dana kıyma",
+            120,
+            825
+          ],
+          [
+            "Ekmek",
+            85,
+            293
+          ],
+          [
+            "Cheddar",
+            20,
+            725
+          ],
+          [
+            "Domates",
+            35,
+            89
+          ],
+          [
+            "Soğan",
+            13,
+            35
+          ],
+          [
+            "Marul",
+            0.05,
+            70000
+          ],
+          [
+            "Patates",
+            120,
+            110
+          ]
+        ]
+      },
+      "sections": [
+        {
+          "h2": "Hamburger dükkanı açmak için ne kadar sermaye gerekir?",
+          "body": [
+            "Bağımsız dükkân için doğrulayabildiğimiz bir toplam bulamadık, bu yüzden iki bayilik ilanını ölçü olarak veriyoruz. Bayilik rakamları bir bayilik ilan sitesinden alındı, markaların kendi açıklaması değildir. Görüşmede markadan yazılı ve kalem kalem liste isteyin."
+          ],
+          "table": {
+            "head": [
+              "Örnek",
+              "Toplam yatırım",
+              "Ciro payı"
+            ],
+            "rows": [
+              [
+                "Betro Burger (kiosk formatına uygun)",
+                "700.000 ile 1.500.000 TL",
+                "%5"
+              ],
+              [
+                "Harvey Burger",
+                "3.000.000 ile 6.000.000 TL",
+                "%5"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Mutfak ekipmanı",
+          "body": [
+            "İki ana cihazın 23 Aralık 2026'daki liste fiyatları aşağıda. Davlumbaz, soğutma, köfte presi ve ekmek kızartma için ayrıca teklif alın."
+          ],
+          "table": {
+            "head": [
+              "Ekipman",
+              "Örnek model",
+              "Fiyat"
+            ],
+            "rows": [
+              [
+                "Elektrikli düz ızgara, 80x60 cm krom",
+                "Atalay EAEI-860CR",
+                "52.809 TL"
+              ],
+              [
+                "Çift hazneli elektrikli fritöz, 2x12 litre",
+                "Atalay AEF-870",
+                "71.146 TL"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Köfte kaç gram olmalı?",
+          "body": [
+            "Dana kıymanın kilosu 825 TL iken köftedeki her 10 gram 8,25 TL eder. 120 gram köfteyle örnek menünün malzemesi 167 TL, 200 gram köfteyle 237 TL oluyor. Malzeme payını yüzde 30'da tutarsanız menü fiyatı 612 TL'den 867 TL'ye çıkar.",
+            "Gramajı bölgenizdeki müşterinin ödeyeceği fiyattan geriye doğru seçin. Önce menü fiyatını yazın, sonra hesaplayıcıda kıyma satırını o fiyata ulaşana kadar değiştirin. Çiğ gramajı menüye yazarsanız müşteri iki dükkânı karşılaştırırken neye para verdiğini görür."
+          ]
+        },
+        {
+          "h2": "Smash, klasik ya da ıslak hamburger",
+          "body": [
+            "Smash burgerde köfte ince ve küçüktür, ızgarada kısa kalır. İki ince köfte koymak, tek kalın köfteye göre pişirme süresini kısaltır ve öğle yoğunluğunda işe yarar. Klasik kalın köfte daha uzun pişer, bu da aynı ızgaradan saatte daha az sipariş çıkması demektir.",
+            "Islak hamburgerde köfte küçük, sos ve ekmek öndedir. Buharlı bir dolapta bekletildiği için gece satışına ve ayakta tüketime uyar. Maliyetini hesaplayıcıda kıymayı azaltıp sos satırı ekleyerek bulabilirsiniz."
+          ]
+        },
+        {
+          "h2": "Hamburgerci menü örneği",
+          "body": [
+            "Dört beş burgerle başlayın. Her yeni burger yeni bir sos ve yeni bir fire kalemi getirir."
+          ],
+          "bullets": [
+            "Burgerler: klasik, cheeseburger, mantarlı, acılı, tavuk burger",
+            "Sebzeli seçenek: hellim ya da mantar burger",
+            "Yanına: patates kızartması, soğan halkası, coleslaw",
+            "Soslar: ev sosu, barbekü, acı mayonez",
+            "İçecekler: ayran, limonata, kutu içecek, milkshake",
+            "Menü: burger, patates ve içecek"
+          ]
+        },
+        {
+          "h2": "Hamburgerci için isim fikirleri",
+          "body": [
+            "Burger kelimesi tabelada zaten işi anlattığı için ad kısmında rahat davranabilirsiniz.",
+            "Beğendiğiniz adı tabelaya vermeden önce TürkPatent'in marka araştırmasında, Google Haritalar'da ve Instagram'da arayın. Aşağıdakiler fikir vermek için yazıldı, kullanımda olup olmadıklarını kontrol etmedik."
+          ],
+          "bullets": [
+            "Yüz Yirmi Gram",
+            "Çift Kat Burger",
+            "Izgara Başı",
+            "Sokak Arası Burger"
+          ]
+        },
+        {
+          "h2": "Belgeler ve menü",
+          "body": [
+            "Ruhsat, gıda kaydı ve hijyen belgesi gerekli. Izgara kullandığınız için baca sistemi dükkân seçiminin ilk şartı. Lokanta sınıfında ustalık belgesi olan bir aşçı da istenir.",
+            "Ek köfte, ek peynir ve menü yapma seçeneği hamburgercide sepeti büyüten satırlardır. ArtOfMenu'nün Order paketinde misafir masadan sipariş verir, Smart pakette o şubede birlikte en çok alınan ürün önerilir. Yalnızca QR menü isteyen dükkân için Menu paketi ayda 399 TL."
+          ]
+        }
+      ],
+      "features": [
+        "ordering",
+        "pairing",
+        "stock"
+      ],
+      "faq": [
+        {
+          "q": "1 hamburger maliyeti ne kadar?",
+          "a": "120 gram köfteli, cheddarlı burger ve 120 gram patates, perakende raf fiyatlarıyla ve yüzde 5 fireyle yaklaşık 167 TL. Sos, ambalaj, kira ve personel hariç."
+        },
+        {
+          "q": "Hamburger dükkanı açmak için hangi ekipman gerekir?",
+          "a": "Izgara, fritöz, davlumbaz ve baca, buzdolabı, dondurucu, hazırlık tezgâhı, ekmek kızartıcı, köfte presi, terazi ve yazar kasa POS. Köfteyi kendiniz çekecekseniz kıyma makinesi de eklenir."
+        },
+        {
+          "q": "Hazır köfte mi, kendi köftem mi?",
+          "a": "Hazır köftede gramaj sabittir ve ilk ekipman bütçesi küçülür. Kendi köftenizde kilo maliyeti ve tat sizin elinizde olur, ama soğuk zincir ve günlük hazırlık işi eklenir. İki kilo fiyatını hesaplayıcıda karşılaştırın."
+        },
+        {
+          "q": "Kuver ya da servis ücreti alabilir miyim?",
+          "a": "30 Ocak 2026'dan beri kafe ve restoranlarda servis, masa ve kuver ücreti adıyla ek ödeme istenemiyor. Bu gideri ürün fiyatınıza yansıtmanız gerekir."
+        }
+      ],
+      "sourcesLabel": "Kaynaklar",
+      "sources": [
+        {
+          "t": "Bayilik Yatırım, fast food bayilikleri listesi (erişim 23.12.2026)",
+          "url": "https://www.bayilikyatirim.com/bayilikler/fast-food"
+        },
+        {
+          "t": "Cafemarkt, Atalay EAEI-860CR ızgara (erişim 23.12.2026)",
+          "url": "https://www.cafemarkt.com/atalay-600-seri-duz-pleyt-izgara-80x60-cm-elektrikli-krom-yuzey"
+        },
+        {
+          "t": "Cafemarkt, Atalay AEF-870 fritöz (erişim 23.12.2026)",
+          "url": "https://www.cafemarkt.com/atalay-700-serisi-fritoz-cift-hazneli-2x12-l-elektrikli"
+        },
+        {
+          "t": "TÜBİTAK Market Fiyatı, malzeme raf fiyatları (23.12.2026)",
+          "url": "https://marketfiyati.org.tr/"
+        },
+        {
+          "t": "İşyeri Açma ve Çalışma Ruhsatlarına İlişkin Yönetmelik, Mevzuat Bilgi Sistemi",
+          "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=20059207&MevzuatTur=21&MevzuatTertip=5"
+        },
+        {
+          "t": "Fiyat Etiketi Yönetmeliği değişikliği, Resmî Gazete 30.01.2026 (servis ve kuver ücreti)",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/01/20260130-2.htm"
+        }
+      ],
+      "cta": {
+        "h2": "Burger menünüzü ek malzemeleriyle gösterin",
+        "lead": "Köfte gramını, ekstraları ve menü seçeneğini panelden girin."
+      },
+      "related": [
+        "opening-docs",
+        "open-doner",
+        "open-pizza",
+        "menu-engineering",
+        "ordering"
       ]
     }
   }

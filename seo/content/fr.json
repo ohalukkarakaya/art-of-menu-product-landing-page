@@ -99,7 +99,7 @@
       "title": "Menu QR code pour restaurant, café et bar | ArtOfMenu",
       "description": "Un menu QR code qui s'ouvre dans la langue du client, avec photos et allergènes. Le QR reste le même, la carte change quand vous voulez.",
       "eyebrow": "Menu QR code",
-      "h1": "Un menu QR code dans la langue de chaque client",
+      "h1": "Menu QR code pour restaurant, café et bar",
       "lead": "Un menu QR code est une carte que le client ouvre sur son téléphone en scannant le code posé sur sa table. Avec ArtOfMenu, elle s'affiche dans la langue du téléphone, avec la photo et les allergènes de chaque plat.",
       "answer": "Un menu QR code remplace la lecture de la carte papier par une page web ouverte depuis un code imprimé sur la table. ArtOfMenu est un logiciel de menu QR code pour cafés, restaurants, bars et boulangeries : la carte s'ouvre dans la langue du client, montre photos et allergènes, et se met à jour sans réimprimer le code. Le service est disponible dès aujourd'hui.",
       "sections": [
@@ -186,7 +186,8 @@
         "restaurant",
         "multilingual",
         "ordering"
-      ]
+      ],
+      "updated": "2026-12-23"
     },
     "pricing": {
       "slug": "prix-menu-qr-code",
@@ -245,8 +246,8 @@
       ],
       "faq": [
         {
-          "q": "Existe-t-il une période d'essai ?",
-          "a": "Non, ArtOfMenu ne propose ni période d'essai ni formule sans abonnement. La formule la plus simple, Menu, coûte 9 € par mois, et la première période est facturée au démarrage de l'abonnement. Vous résiliez quand vous voulez depuis votre espace."
+          "q": "Existe-t-il un menu QR code gratuit ?",
+          "a": "Les générateurs de QR code gratuits donnent en général un code qui mène à un PDF ou à un lien. ArtOfMenu n'a ni formule gratuite ni période d'essai ; la première formule coûte 9 € par mois. Vous pouvez ouvrir le menu d'exemple sur votre téléphone avant de choisir, et si vous changez d'avis dans les 30 jours qui suivent votre premier paiement, nous vous remboursons."
         },
         {
           "q": "Le prix est-il par établissement ou par entreprise ?",
@@ -274,7 +275,8 @@
         "how-to",
         "ordering",
         "smart"
-      ]
+      ],
+      "updated": "2026-12-23"
     },
     "restaurant": {
       "slug": "menu-qr-code-restaurant",
@@ -717,13 +719,24 @@
     },
     "ordering": {
       "slug": "commande-a-table",
-      "title": "Commande à table par QR code | ArtOfMenu",
-      "description": "Le client commande depuis la carte QR, le serveur reçoit la commande sur son téléphone. Fonctionnement, limites et établissements concernés.",
+      "title": "Logiciel de prise de commande restaurant par QR | ArtOfMenu",
+      "description": "Prise de commande à table par QR code pour restaurant, café et bar : le serveur reçoit la commande sur son téléphone. 29 € par mois, sans supplément par table.",
       "eyebrow": "Commande à table",
-      "h1": "La commande à table depuis le menu QR code",
-      "lead": "La commande à table permet au client d'envoyer sa commande depuis la carte ouverte sur son téléphone, sans attendre le serveur. Avec la formule Order d'ArtOfMenu, le serveur la reçoit aussitôt sur son téléphone, avec une notification.",
+      "h1": "Logiciel de prise de commande pour restaurant, par QR code à table",
+      "lead": "ArtOfMenu est un logiciel de prise de commande pour restaurant : le client commande depuis le menu QR code et le serveur reçoit la commande sur son téléphone. Il coûte 29 € par mois, quel que soit le nombre de tables.",
       "answer": "Un système de commande à table permet aux clients de choisir et d'envoyer leur commande depuis le menu QR code, pendant que le personnel la reçoit en direct. ArtOfMenu l'inclut dans la formule Order, à 29 € par mois : écran serveur en direct, notifications et appels du serveur, de l'eau ou de l'addition. Ce n'est ni une caisse ni un terminal de paiement.",
       "sections": [
+        {
+          "h2": "Logiciel de caisse ou commande par QR code : que cherchez-vous ?",
+          "body": [
+            "Quand on cherche un logiciel de commande pour restaurant, on trouve deux types de produits. Le logiciel de caisse gère les additions, les tickets et les paiements. La commande par QR code transmet la commande de la table au serveur. ArtOfMenu fait partie du second type et fonctionne à côté de votre caisse, où votre serveur continue de saisir la commande."
+          ],
+          "bullets": [
+            "Pour les additions, les tickets et les paiements, il vous faut un logiciel de caisse.",
+            "Pour que le client commande avec son propre téléphone, la commande par QR code suffit.",
+            "Si votre caisse vous convient, gardez-la et ajoutez ArtOfMenu."
+          ]
+        },
         {
           "h2": "Ce que la commande à table change en salle",
           "body": [
@@ -760,6 +773,13 @@
           "h2": "Le stock et les rapports de ventes",
           "body": [
             "Le stock et les rapports font partie de la formule Smart. Le stock par recette marque un plat épuisé quand un ingrédient manque, et les rapports de ventes montrent ce qui se commande pour préparer vos achats. La formule Order se concentre sur la commande et les appels depuis la table."
+          ]
+        },
+        {
+          "h2": "Ce que paie un café avec un seul établissement",
+          "body": [
+            "Un établissement avec la formule Order paie 29 € par mois ou 290 € par an. Le prix ne dépend pas du nombre de tables et les serveurs utilisent leur propre téléphone : pas de tablette ni de bouton d'appel à acheter. Un deuxième établissement ajoute 9 €, soit 38 € par mois pour les deux.",
+            "Si vous changez d'avis dans les 30 jours qui suivent votre premier paiement, nous vous remboursons."
           ]
         }
       ],
@@ -822,7 +842,8 @@
         "bar",
         "pricing",
         "restaurant-sales"
-      ]
+      ],
+      "updated": "2026-12-23"
     },
     "multilingual": {
       "slug": "menu-multilingue-restaurant",

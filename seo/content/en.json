@@ -48,10 +48,10 @@
   "pages": {
     "qr-menu": {
       "slug": "qr-code-menu",
-      "title": "QR Code Menu for Cafés, Restaurants & Bars | ArtOfMenu",
+      "title": "QR Code Menu for Restaurants, Cafés & Bars | ArtOfMenu",
       "description": "A QR code menu that opens in each guest's language, with photos and allergens. Or put your PDF online the same day. Plans from $12 a month.",
       "eyebrow": "QR code menu",
-      "h1": "A QR code menu that speaks your guest's language.",
+      "h1": "QR code menu for restaurants, cafés and bars",
       "lead": "A QR code menu is a digital menu guests open by scanning a code on the table with their phone camera. With ArtOfMenu you build one in the panel, or put the menu you already have online as a PDF.",
       "answer": "A QR code menu is a digital version of your menu that guests open by scanning a code on the table, without downloading an app. ArtOfMenu builds a live menu that opens in each guest's phone language with photos and allergen details, and lets you change items and prices at any time while the printed code stays the same. You can also put your existing PDF online the same day.",
       "sections": [
@@ -108,14 +108,17 @@
         { "q": "Can I use my current PDF menu?", "a": "Yes. On every plan you can upload the PDF you already have, one per language, and the branch's QR opens it the same day. While a PDF is on, ordering, suggestions and daily prices are paused, though waiter calls still work. When you are ready, build the live menu with photos and allergens in the panel." },
         { "q": "Can I start using ArtOfMenu today?", "a": "Yes, ArtOfMenu is available now. Sign up in the panel at app.artofmenu.com, create your menu and print the QR code for your tables. The first period is charged when your subscription starts, and you can cancel any time in the panel." }
       ],
-      "cta": { "h2": "Put your menu online today.", "lead": "Sign up in the panel, create your menu and print the QR code." },
-      "related": ["pricing", "how-to", "restaurant", "ordering", "multilingual"]
+      "cta": {
+        "h2": "Put your menu online today.",
+        "lead": "Sign up in the panel, create your menu and print the QR code."
+      },
+      "related": ["pricing", "how-to", "restaurant", "ordering", "multilingual"],
+      "updated": "2026-12-23"
     },
-
     "pricing": {
       "slug": "qr-menu-pricing",
-      "title": "QR Menu Pricing: Plans from $12 a Month | ArtOfMenu",
-      "description": "What a QR menu costs and why. Menu $12, Order $35, Smart $69 a month, extra branches at the Menu price, and yearly billing costs 10 months. Compared with reprinting.",
+      "title": "QR Menu Pricing 2026: From $12 a Month | ArtOfMenu",
+      "description": "QR menu prices in full: Menu $12, Order with table ordering $35, Smart $69 a month. Pay yearly for 10 months. 30-day refund on your first payment.",
       "eyebrow": "Pricing",
       "h1": "QR menu pricing, plainly explained.",
       "lead": "A QR menu from ArtOfMenu costs $12, $35 or $69 a month, depending on how much it does. That covers your first branch, and each extra branch adds the Menu price. Pay yearly and you pay for 10 months instead of 12.",
@@ -169,15 +172,21 @@
       "features": ["pdf", "ordering", "pricing", "global", "domain"],
       "faq": [
         { "q": "How much does a QR code menu cost?", "a": "With ArtOfMenu, a QR code menu costs $12 a month on the Menu plan. Table ordering is on the Order plan at $35, and smart pricing with recipe-based stock is on the Smart plan at $69. Yearly billing costs 10 months' price." },
-        { "q": "Is there a trial or a plan with no monthly fee?", "a": "No. ArtOfMenu has no trial and no unpaid plan. The lowest plan is Menu at $12 a month, and the first period is charged when your subscription starts. You can cancel any time in the panel and keep using it until the end of the period you paid for." },
+        {
+          "q": "Is there a free QR menu?",
+          "a": "Free QR code generators usually give you a code that points to a PDF or a link you host yourself. ArtOfMenu has no free plan and no trial; the lowest plan is $12 a month. You can open the sample menu on your phone before you decide, and if you change your mind within 30 days of your first payment, we refund it."
+        },
         { "q": "Do I pay per branch or per business?", "a": "Per business, plus the Menu price for each extra branch. Your plan covers your first branch. Each additional branch is its own subscription at $12 a month or $120 a year and gets every feature of your plan. If your main subscription is monthly, additional branches are monthly; if it is yearly, each one can be monthly or yearly. Two cafés on the Order plan cost $35 + $12 a month. If a branch closes, you cancel its subscription on its own. In Europe an additional branch costs €9 a month." },
         { "q": "Can I change plans later?", "a": "Yes, you can move between plans as your needs change. A plan change applies to all your branches, and only the main subscription's price changes. If you move to a smaller plan, your menu and data stay in place, so nothing has to be rebuilt." },
         { "q": "What happens if I cancel?", "a": "Cancelling takes one step. Your menu keeps working for guests until the paid period ends, so you are never cut off halfway through a month or year you have already paid for." }
       ],
-      "cta": { "h2": "Pick a plan and start today.", "lead": "Sign up in the panel, choose the plan that fits and put your menu online." },
-      "related": ["qr-menu", "how-to", "ordering", "smart"]
+      "cta": {
+        "h2": "Pick a plan and start today.",
+        "lead": "Sign up in the panel, choose the plan that fits and put your menu online."
+      },
+      "related": ["qr-menu", "how-to", "ordering", "smart"],
+      "updated": "2026-12-23"
     },
-
     "restaurant": {
       "slug": "qr-menu-for-restaurants",
       "title": "QR Menu for Restaurants with Table Ordering | ArtOfMenu",
@@ -230,10 +239,12 @@
         { "q": "Will the QR code change when I update the menu?", "a": "No. The QR code on the table stays the same. You update dishes, prices and photos in the menu itself, and every new scan shows the latest version, so you never pay to reprint table stands." },
         { "q": "How much does a restaurant QR menu cost?", "a": "$12 a month on the Menu plan, $35 on Order with table ordering and $69 on Smart. Yearly billing costs 10 months' price. In Europe the plans cost €9, €29 and €59." }
       ],
-      "cta": { "h2": "Ready for your next lunch rush?", "lead": "Sign up in the panel and have your menu ready before the next service." },
+      "cta": {
+        "h2": "Ready for your next lunch rush?",
+        "lead": "Sign up in the panel and have your menu ready before the next service."
+      },
       "related": ["ordering", "multilingual", "restaurant-sales", "pricing"]
     },
-
     "cafe": {
       "slug": "qr-menu-for-cafes",
       "title": "QR Menu for Cafés and Coffee Shops | ArtOfMenu",
@@ -285,10 +296,12 @@
         { "q": "What does weather-aware menu order do?", "a": "When it gets cold, hot drinks move up the menu, and cold drinks and items about to run out move down. During the day only the order of items changes, never the price." },
         { "q": "Is there an affordable QR menu for small coffee shops?", "a": "ArtOfMenu's Menu plan costs $12 a month, or $120 a year. It includes photos, allergens, automatic language, your own domain and PDF upload. In Europe it costs €9 a month." }
       ],
-      "cta": { "h2": "Your next season starts on the menu.", "lead": "Sign up in the panel and add this season's drinks today." },
+      "cta": {
+        "h2": "Your next season starts on the menu.",
+        "lead": "Sign up in the panel and add this season's drinks today."
+      },
       "related": ["cafe-sales", "smart", "design", "pricing"]
     },
-
     "bar": {
       "slug": "qr-menu-for-bars",
       "title": "QR Menu for Bars and Pubs | ArtOfMenu",
@@ -340,10 +353,12 @@
         { "q": "Does a QR menu work for a pub?", "a": "Yes. Pubs with table service can use it for ordering rounds and food. If guests order at the bar, a QR menu still lets them read the full list of beers and food while they wait their turn." },
         { "q": "How much does a QR menu for a bar cost?", "a": "The Menu plan is $12 a month. Table ordering and calling a waiter from the table are on Order at $35. Recipe-based stock and sales reports are on Smart at $69." }
       ],
-      "cta": { "h2": "Keep the next round moving.", "lead": "Sign up in the panel and have the menu on your tables tonight." },
+      "cta": {
+        "h2": "Keep the next round moving.",
+        "lead": "Sign up in the panel and have the menu on your tables tonight."
+      },
       "related": ["bar-sales", "ordering", "inventory", "pricing"]
     },
-
     "design": {
       "slug": "qr-menu-design",
       "title": "QR Menu Design: Stylish, Clear and Yours | ArtOfMenu",
@@ -406,10 +421,12 @@
         { "q": "How should the printed QR code look on the table?", "a": "Keep the code large and high-contrast so it scans in low light, add a short line such as “Scan for the menu” and put your colors around the code rather than on it. Test it with a few phones before printing a batch." },
         { "q": "Does the menu show my business name?", "a": "Yes. It opens on your own domain, so your name is in the address bar from the moment the menu loads. Guests who hesitate before tapping an unfamiliar link can see at a glance that the menu is yours." }
       ],
-      "cta": { "h2": "Make the menu look like you.", "lead": "Sign up in the panel and start with your photos." },
+      "cta": {
+        "h2": "Make the menu look like you.",
+        "lead": "Sign up in the panel and start with your photos."
+      },
       "related": ["how-to", "menu-engineering", "qr-menu", "cafe"]
     },
-
     "smart": {
       "slug": "smart-qr-menu",
       "title": "Smart QR Menu: Weather, Pairings, Daily Prices | ArtOfMenu",
@@ -467,17 +484,19 @@
         { "q": "Does smart pricing use other restaurants' prices?", "a": "No. It learns from anonymized behavior coefficients of similar businesses, never from their prices. Your prices are never shared with other businesses, and theirs are never used to set yours." },
         { "q": "Can I turn smart pricing off?", "a": "Yes. Choose off and the menu uses your base prices. You can also approve every price by hand, and any price you do not approve falls back to the base price." }
       ],
-      "cta": { "h2": "Let the menu do the watching.", "lead": "Sign up in the panel and choose the Smart plan." },
+      "cta": {
+        "h2": "Let the menu do the watching.",
+        "lead": "Sign up in the panel and choose the Smart plan."
+      },
       "related": ["menu-engineering", "pricing", "ordering", "cafe-sales"]
     },
-
     "ordering": {
       "slug": "table-ordering-system",
-      "title": "Table Ordering System for Restaurants & Cafés | ArtOfMenu",
-      "description": "QR table ordering: guests order from the menu and the waiter sees it instantly on their phone. What it suits, what it does not replace, and the price.",
+      "title": "Table Ordering System with QR Codes, $35/mo | ArtOfMenu",
+      "description": "A QR code ordering system for restaurants, cafés and bars. Guests order from the table and waiters see it on their own phones. $35 a month, same price for any number of tables.",
       "eyebrow": "Table ordering",
-      "h1": "A table ordering system that keeps staff on the floor.",
-      "lead": "A table ordering system lets guests send their order from a QR menu on their phone, so staff receive it without walking over to take it. ArtOfMenu's Order plan sends each order straight to the waiter's phone.",
+      "h1": "QR code table ordering system for restaurants and cafés",
+      "lead": "ArtOfMenu is a table ordering system that runs on QR codes: guests scan, choose and send, and the order appears on the waiter's phone. It costs $35 a month, however many tables you have.",
       "answer": "A QR table ordering system lets guests scan the code on their table, choose items in the digital menu and send the order. With ArtOfMenu's Order plan, the waiter sees it instantly on a live waiter screen on their phone, with a notification. It works alongside your POS and payment terminal and does not replace them. It costs $35 a month.",
       "steps": {
         "h2": "From scan to plate",
@@ -489,6 +508,17 @@
         ]
       },
       "sections": [
+        {
+          "h2": "POS or QR ordering system: which one are you looking for?",
+          "body": [
+            "Searches for a restaurant ordering system turn up two kinds of product. A POS opens and closes checks, prints receipts and takes payment. A QR ordering system gets the order from the table to your staff. ArtOfMenu is the second kind and works next to the till you have; your waiter still enters the order there."
+          ],
+          "bullets": [
+            "If you need checks, receipts and payments, you need a POS.",
+            "If you want guests to order from their own phones, a QR ordering system is enough.",
+            "If you already have a till you like, keep it and add ArtOfMenu."
+          ]
+        },
         {
           "h2": "What the waiter sees",
           "body": [
@@ -524,6 +554,13 @@
           "body": [
             "Stock and reports are part of the Smart plan. Recipe-based stock marks items sold out when an ingredient runs out, which stops guests ordering something the kitchen cannot make, and sales reports show what was ordered so you can plan your next purchase."
           ]
+        },
+        {
+          "h2": "What one café pays",
+          "body": [
+            "One location on the Order plan costs $35 a month, or $350 a year. The price stays the same however many tables you have, and waiters use the phones they already carry, so there are no tablets or call buttons to buy. A second location adds $12, which makes $47 a month for two.",
+            "If you change your mind within 30 days of your first payment, we refund it."
+          ]
         }
       ],
       "features": ["ordering", "multilingual", "stock", "reports"],
@@ -534,10 +571,13 @@
         { "q": "Can guests call a waiter or ask for the bill?", "a": "Yes, on the Order plan. Guests can call a waiter, ask for water or ask for the bill from the menu, and staff are notified on their phones. The bill request only tells the waiter; payment happens at the till as usual." },
         { "q": "How much does a table ordering system cost?", "a": "Table ordering is part of ArtOfMenu's Order plan at $35 a month, or $350 a year with yearly billing, including calls for a waiter, water or the bill. In Europe it costs €29 a month. Smart, at $69, adds daily pricing, recipe-based stock and sales reports." }
       ],
-      "cta": { "h2": "Spend service on the floor, not at the notepad.", "lead": "Sign up in the panel and add your tables today." },
-      "related": ["restaurant", "bar", "smart", "pricing"]
+      "cta": {
+        "h2": "Spend service on the floor, not at the notepad.",
+        "lead": "Sign up in the panel and add your tables today."
+      },
+      "related": ["restaurant", "bar", "smart", "pricing"],
+      "updated": "2026-12-23"
     },
-
     "multilingual": {
       "slug": "multilingual-restaurant-menu",
       "title": "Multilingual Restaurant Menu for Tourists | ArtOfMenu",
@@ -597,16 +637,18 @@
         { "q": "Which currency do guests see?", "a": "Your local currency. ArtOfMenu sets currency, tax display and price rounding per country, across 216 countries, so a tourist sees the same price your regulars see. The language changes with each guest, while the prices stay those of your business." },
         { "q": "Is a multilingual menu useful outside tourist areas?", "a": "Yes, in any city with international students, business travelers or communities that prefer another language. If even a few tables a night struggle with your menu, automatic language helps them order with confidence." }
       ],
-      "cta": { "h2": "Welcome every guest in their language.", "lead": "Sign up in the panel and put your menu online today." },
+      "cta": {
+        "h2": "Welcome every guest in their language.",
+        "lead": "Sign up in the panel and put your menu online today."
+      },
       "related": ["restaurant", "qr-menu", "design", "how-to"]
     },
-
     "how-to": {
       "slug": "how-to-make-a-qr-menu",
-      "title": "How to Make a QR Menu Fast, Step by Step | ArtOfMenu",
+      "title": "QR Menu Maker: Create a QR Code Menu | ArtOfMenu",
       "description": "Make a QR code menu step by step: add your items or put your PDF online, check prices and allergens, print the code, place table stands and update prices any time.",
       "eyebrow": "How to",
-      "h1": "How to make a QR menu, fast.",
+      "h1": "QR menu maker: create a QR code menu step by step",
       "lead": "To make a QR menu, put your menu online, link a QR code to it and place that code on your tables. With ArtOfMenu you sign up in the panel and build the menu there, or put the PDF you already have online.",
       "answer": "Making a QR code menu takes four basic steps: put the menu online, check prices and allergens, print a QR code that links to it and place the code where guests sit. With ArtOfMenu you can put your existing PDF online the same day on any plan, or build the live menu with items, photos and allergens in the panel. The printed code never changes; you update the menu behind it.",
       "steps": {
@@ -659,10 +701,13 @@
         { "q": "What size should a QR code be on a table?", "a": "Print a test sheet at a few sizes and scan each one from a seat in your dining room's evening light. Choose the smallest size that scans on the first try with every phone you test, then go a little bigger." },
         { "q": "Do I need to reprint the QR code when the menu changes?", "a": "No. The QR code on the table stays the same. You change items, prices and photos in ArtOfMenu, and the next guest who scans sees the update. Stands and stickers you print once can stay on the tables." }
       ],
-      "cta": { "h2": "Your PDF is already half the work.", "lead": "Sign up in the panel and put your menu online the same day." },
-      "related": ["qr-menu", "pricing", "design", "multilingual"]
+      "cta": {
+        "h2": "Your PDF is already half the work.",
+        "lead": "Sign up in the panel and put your menu online the same day."
+      },
+      "related": ["qr-menu", "pricing", "design", "multilingual"],
+      "updated": "2026-12-23"
     },
-
     "restaurant-sales": {
       "slug": "how-to-increase-restaurant-sales",
       "title": "How to Increase Restaurant Sales | ArtOfMenu Guide",
@@ -743,10 +788,12 @@
         { "q": "How do I know which dishes to remove?", "a": "Compare each dish's popularity with its contribution margin. Dishes that sell little and earn little are the first candidates. Our menu engineering guide explains the full method, including the stars, plowhorses, puzzles and dogs matrix." },
         { "q": "Does a QR menu increase restaurant sales?", "a": "A QR menu on its own guarantees nothing. It helps when you use it well: putting profitable dishes where guests look, showing photos, suggesting pairings and letting guests order without waiting. On the Smart plan, ArtOfMenu adds sales reports that show which items barely sell." }
       ],
-      "cta": { "h2": "Put these levers on your menu.", "lead": "Sign up in the panel and start with your menu today." },
+      "cta": {
+        "h2": "Put these levers on your menu.",
+        "lead": "Sign up in the panel and start with your menu today."
+      },
       "related": ["menu-engineering", "inventory", "ordering", "smart", "restaurant"]
     },
-
     "bar-sales": {
       "slug": "how-to-increase-bar-sales",
       "title": "How to Increase Bar Sales: A Practical Guide | ArtOfMenu",
@@ -824,10 +871,12 @@
         { "q": "How can I serve drinks faster on busy nights?", "a": "Batch cocktail prep before service, set up stations around your top sellers, keep glassware stocked and let table guests order from their phones. On ArtOfMenu's Order plan, those orders reach staff phones instantly." },
         { "q": "How often should I count bar inventory?", "a": "Weekly for spirits and wine, plus a full count at the end of every month. Compare what you used with what you sold. Large gaps point to over-pouring, unrecorded comps or breakage." }
       ],
-      "cta": { "h2": "Keep the bar moving.", "lead": "Sign up in the panel and get table ordering running this week." },
+      "cta": {
+        "h2": "Keep the bar moving.",
+        "lead": "Sign up in the panel and get table ordering running this week."
+      },
       "related": ["bar", "inventory", "ordering", "menu-engineering"]
     },
-
     "cafe-sales": {
       "slug": "how-to-increase-cafe-sales",
       "title": "How to Increase Cafe Sales and Profit | ArtOfMenu Guide",
@@ -910,10 +959,12 @@
         { "q": "Do seasonal drinks increase cafe revenue?", "a": "They can. A seasonal drink gives regulars something new and carries a price that is not compared with a standard latte. Cost it properly, promote it from the first day and set an end date." },
         { "q": "What should I put next to coffee on the menu?", "a": "Items guests naturally pair: a croissant or banana bread with a latte, a cookie with a cold brew, a sandwich at lunch. Place them beside the drinks, and on a digital menu show the pairing when a guest adds a coffee." }
       ],
-      "cta": { "h2": "Turn one coffee into a bigger ticket.", "lead": "Sign up in the panel and put your menu online today." },
+      "cta": {
+        "h2": "Turn one coffee into a bigger ticket.",
+        "lead": "Sign up in the panel and put your menu online today."
+      },
       "related": ["cafe", "smart", "inventory", "menu-engineering"]
     },
-
     "menu-engineering": {
       "slug": "menu-engineering",
       "title": "Menu Engineering: Matrix, Formula and Steps | ArtOfMenu",
@@ -1009,10 +1060,12 @@
         { "q": "How often should I do menu engineering?", "a": "Every quarter is a practical rhythm, plus after any major supplier price change or menu update. If you run seasonal menus, analyze each one at the end of its season." },
         { "q": "Can I do a menu engineering worksheet in Excel?", "a": "Yes. A spreadsheet with item, category, items sold, price, portion cost and contribution margin is enough. Add two formulas for the thresholds and one column for the quadrant, then refresh it each quarter with new sales and costs." }
       ],
-      "cta": { "h2": "See what your menu is telling you.", "lead": "Sign up in the panel and build your menu today." },
+      "cta": {
+        "h2": "See what your menu is telling you.",
+        "lead": "Sign up in the panel and build your menu today."
+      },
       "related": ["restaurant-sales", "smart", "design", "inventory"]
     },
-
     "inventory": {
       "slug": "restaurant-inventory-management",
       "title": "Restaurant Inventory Management: Step by Step | ArtOfMenu",
@@ -1097,7 +1150,10 @@
         { "q": "Can I manage restaurant inventory in Excel?", "a": "Yes, for a single location with a stable menu. Use one sheet for counts, one for recipe costs and one for par levels. Software becomes more useful with several branches or a menu that changes often." },
         { "q": "Can stock levels update my menu automatically?", "a": "With ArtOfMenu's Smart plan, yes. Recipe-based stock links each item to its ingredients. When an ingredient runs out, every item made with it shows as sold out on the menu on its own." }
       ],
-      "cta": { "h2": "Stop selling what the kitchen has run out of.", "lead": "Sign up in the panel and choose the Smart plan." },
+      "cta": {
+        "h2": "Stop selling what the kitchen has run out of.",
+        "lead": "Sign up in the panel and choose the Smart plan."
+      },
       "related": ["menu-engineering", "restaurant-sales", "bar-sales", "ordering"]
     }
   }

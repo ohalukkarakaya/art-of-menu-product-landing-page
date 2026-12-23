@@ -20,8 +20,14 @@ const CURRENCY = { tr: "TRY", en: "USD", de: "EUR", es: "EUR", it: "EUR", fr: "E
 const PRICES = { TRY: { menu: 399, order: 999, smart: 1999 }, EUR: { menu: 9, order: 29, smart: 59 }, USD: { menu: 12, order: 35, smart: 69 } };
 const TODAY = new Date().toISOString().slice(0, 10);
 const INTENTS = ["qr-menu", "pricing", "restaurant", "cafe", "bar", "design", "smart", "ordering", "multilingual",
-  "restaurant-sales", "bar-sales", "cafe-sales", "menu-engineering", "inventory", "how-to"];
-const GUIDES = new Set(["restaurant-sales", "bar-sales", "cafe-sales", "menu-engineering", "inventory", "how-to"]);
+  "restaurant-sales", "bar-sales", "cafe-sales", "menu-engineering", "inventory", "how-to", "labelling",
+  "opening-docs", "open-cafe", "open-doner", "open-waffle", "open-pizza", "open-burger"];
+// pages that exist only in some languages: Turkish menu labelling rules, and shop-opening guides built on Turkish permits and prices
+const OPENING = ["opening-docs", "open-cafe", "open-doner", "open-waffle", "open-pizza", "open-burger"];
+const ONLY = Object.fromEntries(["labelling", ...OPENING].map((k) => [k, ["tr"]]));
+// first publication and last real edit of the copy; a page overrides them with "published" / "updated" in seo/content/<lang>.json
+const PUBLISHED = "2026-11-03", UPDATED_ON = "2026-11-28", HOME_UPDATED = "2026-12-23";
+const GUIDES = new Set([...OPENING, "labelling", "restaurant-sales", "bar-sales", "cafe-sales", "menu-engineering", "inventory", "how-to"]);
 const UPDATED = { tr: "Güncellendi", en: "Updated", de: "Aktualisiert", es: "Actualizado", it: "Aggiornato", fr: "Mis à jour" };
 const TEAM = { tr: "ArtOfMenu ekibi", en: "The ArtOfMenu team", de: "Das ArtOfMenu-Team", es: "El equipo de ArtOfMenu", it: "Il team di ArtOfMenu", fr: "L'équipe ArtOfMenu" };
 const TABLE = { tr: "Masa", en: "Table", de: "Tisch", es: "Mesa", it: "Tavolo", fr: "Table" };
@@ -33,7 +39,9 @@ const HERO = {
   cafe: "diorama/morning-cafe.webp", bar: "diorama/night-close.webp", design: "mino-proud.webp",
   smart: "diorama/rain-evening.webp", ordering: "story-order.webp", multilingual: "story-scan.webp",
   "restaurant-sales": "story-pair.webp", "bar-sales": "smart-night.webp", "cafe-sales": "diorama/bakery.webp",
-  "menu-engineering": "story-weather.webp", inventory: "mino-wave.webp", "how-to": "hero-phone.webp",
+  "menu-engineering": "story-weather.webp", inventory: "mino-wave.webp", "how-to": "hero-phone.webp", labelling: "mino-point.webp",
+  "opening-docs": "mino-proud.webp", "open-cafe": "diorama/morning-cafe.webp", "open-doner": "diorama/lunch-restaurant.webp",
+  "open-waffle": "diorama/bakery.webp", "open-pizza": "diorama/night-close.webp", "open-burger": "diorama/rain-evening.webp",
 };
 const FEATURE_IMG = {
   multilingual: "p-qr.webp", ordering: "p-bell.webp", weather: "p-latte.webp", pairing: "p-cheesecake.webp",
@@ -65,7 +73,7 @@ for (const l of LANGS) {
   const f = `seo/content/${l}.json`;
   if (!fs.existsSync(path.join(ROOT, f))) { console.warn(`! ${f} is missing: no topic pages for ${l}`); continue; }
   CONTENT[l] = JSON.parse(read(f));
-  const missing = INTENTS.filter((k) => !CONTENT[l].pages[k]);
+  const missing = INTENTS.filter((k) => !CONTENT[l].pages[k] && (!ONLY[k] || ONLY[k].includes(l)));
   if (missing.length) console.warn(`! ${f} has no page for: ${missing.join(", ")}`);
 }
 
@@ -111,7 +119,7 @@ function app(l) {
     description: t("meta.desc"), publisher: { "@id": ORG["@id"] },
     offers: ["menu", "order", "smart"].map((p) => ({
       "@type": "Offer", name: p[0].toUpperCase() + p.slice(1), price: String(PRICES[cur][p]), priceCurrency: cur,
-      availability: "https://schema.org/PreOrder", description: t(`p.${p}.tag`),
+      availability: "https://schema.org/InStock", description: t(`p.${p}.tag`),
       // the main subscription, billed monthly: covers the first branch; each extra branch is its own subscription at the Menu price
       priceSpecification: { "@type": "UnitPriceSpecification", price: String(PRICES[cur][p]), priceCurrency: cur, billingDuration: "P1M", unitText: "per business per month, first branch included" },
     })),
@@ -131,6 +139,7 @@ function topicPage(l, key) {
       <section data-reveal>
         <h2>${esc(s.h2)}</h2>
         ${(s.body || []).map((p) => `<p>${esc(p)}</p>`).join("\n        ")}
+        ${s.table ? `<div class="data-table"><table><thead><tr>${s.table.head.map((h) => `<th scope="col">${esc(h)}</th>`).join("")}</tr></thead><tbody>${s.table.rows.map((r) => `<tr>${r.map((c, i) => (i ? `<td>${esc(c)}</td>` : `<th scope="row">${esc(c)}</th>`)).join("")}</tr>`).join("")}</tbody></table></div>` : ""}
         ${s.bullets && s.bullets.length ? `<ul>${s.bullets.map((b) => `<li>${esc(b)}</li>`).join("")}</ul>` : ""}
       </section>`).join("");
 
@@ -141,6 +150,43 @@ function topicPage(l, key) {
       <ol>${pg.steps.items.map((s) => `<li><h3>${esc(s.t)}</h3><p>${esc(s.d)}</p></li>`).join("")}</ol>
     </div>
   </section>` : "";
+
+  // the calorie calculator (assets/seo/kcal.js fills it); its texts and sample rows come from the content file
+  const tool = pg.kcal ? `
+  <section class="kcal" aria-labelledby="kcal-title">
+    <div class="read" data-reveal>
+      <h2 id="kcal-title">${esc(pg.kcal.h2)}</h2>
+      <p>${esc(pg.kcal.lead)}</p>
+      <form class="kcal-form" data-kcal='${json(pg.kcal).replace(/'/g, "&#39;")}'>
+        <table><thead><tr><th scope="col">${esc(pg.kcal.name)}</th><th scope="col">${esc(pg.kcal.grams)}</th><th scope="col">${esc(pg.kcal.per100)}</th><th scope="col">kcal</th><th><span class="kcal-sr">${esc(pg.kcal.remove)}</span></th></tr></thead><tbody></tbody></table>
+        <button type="button" class="kcal-add">${esc(pg.kcal.add)}</button>
+        <label class="kcal-portions">${esc(pg.kcal.portions)} <input type="number" min="1" step="1" value="1" inputmode="numeric" data-portions></label>
+        <p class="kcal-total" aria-live="polite"><span>${esc(pg.kcal.total)}</span> <output>0 kcal</output></p>
+      </form>
+      <p class="kcal-note">${esc(pg.kcal.note)}</p>
+    </div>
+  </section>` : "";
+
+  // the portion cost calculator (assets/seo/cost.js) and dated price tables on the shop-opening guides
+  const cost = pg.cost ? `
+  <section class="kcal" id="maliyet" aria-labelledby="cost-title">
+    <div class="read" data-reveal>
+      <h2 id="cost-title">${esc(pg.cost.h2)}</h2>
+      <p>${esc(pg.cost.lead)}</p>
+      <form class="kcal-form" data-cost='${json(pg.cost).replace(/'/g, "&#39;")}'>
+        <table><thead><tr><th scope="col">${esc(pg.cost.name)}</th><th scope="col">${esc(pg.cost.amount)}</th><th scope="col">${esc(pg.cost.price)}</th><th scope="col">${esc(pg.cost.sum)}</th><th><span class="kcal-sr">${esc(pg.cost.remove)}</span></th></tr></thead><tbody></tbody></table>
+        <button type="button" class="kcal-add">${esc(pg.cost.add)}</button>
+        <label class="kcal-portions">${esc(pg.cost.waste)} <input type="number" min="0" max="90" step="1" value="${pg.cost.wasteValue}" inputmode="numeric" data-waste></label>
+        <label class="kcal-portions">${esc(pg.cost.target)} <input type="number" min="1" max="100" step="1" value="${pg.cost.targetValue}" inputmode="numeric" data-target></label>
+        <label class="kcal-portions">${esc(pg.cost.vat)} <input type="number" min="0" max="50" step="1" value="${pg.cost.vatValue}" inputmode="numeric" data-vat></label>
+        <p class="kcal-total" aria-live="polite"><span>${esc(pg.cost.total)}</span> <output data-out="cost">0 ₺</output></p>
+        <p class="kcal-total" aria-live="polite"><span>${esc(pg.cost.sell)}</span> <output data-out="sell">0 ₺</output></p>
+      </form>
+      <p class="kcal-note">${esc(pg.cost.note)}</p>
+    </div>
+  </section>` : "";
+
+  const sources = (pg.sources || []).length ? `<p class="sources">${esc(pg.sourcesLabel)}: ${pg.sources.map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.t)}</a>`).join(", ")}</p>` : "";
 
   const feats = (pg.features || []).filter((f) => ui.features?.[f]).map((f) => `
         <article class="feat" data-reveal>${img(FEATURE_IMG[f], "", ' loading="lazy" decoding="async"')}<h3>${esc(ui.features[f].t)}</h3><p>${esc(ui.features[f].d)}</p></article>`).join("");
@@ -162,7 +208,7 @@ function topicPage(l, key) {
     { "@type": "WebSite", "@id": `${SITE}/#site`, url: `${SITE}/`, name: "ArtOfMenu", publisher: { "@id": ORG["@id"] }, inLanguage: LANGS },
     {
       "@type": guide ? "Article" : "WebPage", "@id": `${SITE}${url}#page`, url: `${SITE}${url}`, name: pg.title,
-      ...(guide ? { headline: pg.h1, author: { "@type": "Organization", name: TEAM[l], url: `${SITE}${home(l)}` }, publisher: { "@id": ORG["@id"] }, datePublished: TODAY, dateModified: TODAY } : {}),
+      ...(guide ? { headline: pg.h1, author: { "@type": "Organization", name: TEAM[l], url: `${SITE}${home(l)}` }, publisher: { "@id": ORG["@id"] }, datePublished: pg.published || PUBLISHED, dateModified: pg.updated || UPDATED_ON } : {}),
       description: pg.description, inLanguage: l, isPartOf: { "@id": `${SITE}/#site` }, about: { "@id": `${SITE}/#app` },
       breadcrumb: { "@id": `${SITE}${url}#crumbs` }, image: [`${SITE}/assets/web/og-share.jpg`, `${SITE}/assets/web/${heroFile}`],
     },
@@ -171,7 +217,7 @@ function topicPage(l, key) {
   if (pg.faq && pg.faq.length) graph.push({ "@type": "FAQPage", "@id": `${SITE}${url}#faq`, mainEntity: pg.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) });
   if (key === "how-to" && pg.steps) graph.push({ "@type": "HowTo", name: pg.steps.h2 || pg.h1, inLanguage: l, step: pg.steps.items.map((s, i) => ({ "@type": "HowToStep", position: i + 1, name: s.t, text: s.d })) });
 
-  const date = new Intl.DateTimeFormat(l, { dateStyle: "long" }).format(new Date(TODAY));
+  const date = new Intl.DateTimeFormat(l, { dateStyle: "long" }).format(new Date(pg.updated || UPDATED_ON));
   return `<!doctype html>
 <html lang="${l}">
 <head>
@@ -259,8 +305,10 @@ function topicPage(l, key) {
     <div class="answer-card"><b>${esc(ui.answerLabel)}</b><p>${esc(pg.answer)}</p></div>
   </section>
 
+${tool}${cost}
   <article class="body read">${sections}
-      ${guide ? `<p class="updated" style="margin-top:40px;font-size:14px;color:var(--muted)">${esc(UPDATED[l])}: <time datetime="${TODAY}">${esc(date)}</time> · ${esc(TEAM[l])}</p>` : ""}
+      ${sources}
+      ${guide ? `<p class="updated" style="margin-top:40px;font-size:14px;color:var(--muted)">${esc(UPDATED[l])}: <time datetime="${pg.updated || UPDATED_ON}">${esc(date)}</time> · ${esc(TEAM[l])}</p>` : ""}
   </article>
 ${steps}
   ${feats ? `<section class="feats" aria-labelledby="feats-title">
@@ -325,7 +373,7 @@ ${footer(l, (o) => (has(o, key) ? pageUrl(o, key) : null))}
 <script src="${asset("i18n.js")}"></script>
 <script src="${asset("gun-i18n.js")}"></script>
 <script src="${asset("pricing.js")}"></script>
-<script src="${asset("assets/seo/seo.js")}"></script>
+<script src="${asset("assets/seo/seo.js")}"></script>${pg.kcal ? `\n<script src="${asset("assets/seo/kcal.js")}"></script>` : ""}${pg.cost ? `\n<script src="${asset("assets/seo/cost.js")}"></script>` : ""}
 <script src="${asset("assets/hairline/kernel.js")}"></script>
 <script type="module" src="${asset("assets/hairline/stands.js")}"></script>
 </body>
@@ -427,9 +475,9 @@ function langHome(src, l, root = false) {
 
 function sitemap() {
   const groups = [];
-  groups.push(LANGS.map((l) => ({ l, url: home(l) })).concat([{ l: "x-default", url: "/" }]));
+  groups.push(LANGS.map((l) => ({ l, url: home(l), mod: HOME_UPDATED })).concat([{ l: "x-default", url: "/", mod: HOME_UPDATED }]));
   for (const k of INTENTS) {
-    const g = LANGS.filter((l) => has(l, k)).map((l) => ({ l, url: pageUrl(l, k) }));
+    const g = LANGS.filter((l) => has(l, k)).map((l) => ({ l, url: pageUrl(l, k), mod: CONTENT[l].pages[k].updated || UPDATED_ON }));
     if (g.length) groups.push(has("en", k) ? g.concat([{ l: "x-default", url: pageUrl("en", k) }]) : g);
   }
   const entries = [];
@@ -439,7 +487,7 @@ function sitemap() {
     seen.add(e.url);
     entries.push(`  <url>
     <loc>${SITE}${e.url}</loc>
-    <lastmod>${TODAY}</lastmod>
+    <lastmod>${e.mod}</lastmod>
 ${g.map((a) => `    <xhtml:link rel="alternate" hreflang="${a.l}" href="${SITE}${a.url}"/>`).join("\n")}
   </url>`);
   }
