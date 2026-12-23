@@ -218,6 +218,10 @@ a { color: inherit; }
 .kcal-add { margin: 12px 6px 0; padding: 8px 0; border: 0; background: none; color: var(--brand); font: inherit; font-weight: 600; cursor: pointer; }
 .kcal-portions { display: flex; align-items: center; gap: 12px; margin: 14px 6px 0; }
 .kcal-portions input { width: 88px; }
+.kcal-line { justify-content: space-between; } .kcal-line input, .kcal-now input { width: 110px; flex: none; }
+.kcal-now { justify-content: space-between; margin-top: 28px; }
+.kcal-unit { margin: 0 6px 16px; }
+.kcal select { padding: 9px 10px; border: 1px solid rgba(0, 0, 0, .16); border-radius: 10px; background: #fff; color: var(--ink); font: inherit; font-size: 16px; }
 .kcal .kcal-total { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin: 18px 6px 0; padding-top: 16px; border-top: 1px solid var(--line); color: var(--ink); }
 .kcal-total output { font-size: 28px; font-weight: 700; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
 .kcal .kcal-note, .body .sources { font-size: 14px; color: var(--muted); }
@@ -232,3 +236,12 @@ a { color: inherit; }
 .data-table tbody th { font-weight: 600; }
 .data-table td { color: var(--ink-2); font-variant-numeric: tabular-nums; }
 @media (max-width: 480px) { [data-cost] tbody input { padding-inline: 8px; } }
+
+/* the monthly / yearly switch has long labels outside Turkish: stack each label over its saving on phones */
+@media (max-width: 560px) {
+  .billing { max-width: 100%; }
+  .billing button { display: inline-flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; padding-inline: 16px; }
+  .billing .billing-save { margin: 0; }
+}
+[data-cost] .kcal-portions:not(.kcal-unit) { justify-content: space-between; }
+[data-cost] .kcal-portions:not(.kcal-unit) input { width: 110px; flex: none; }

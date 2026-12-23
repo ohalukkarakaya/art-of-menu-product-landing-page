@@ -1014,6 +1014,7 @@
       },
       "related": [
         "menu-engineering",
+        "food-cost",
         "inventory",
         "restaurant",
         "smart"
@@ -1222,6 +1223,7 @@
       },
       "related": [
         "cafe",
+        "food-cost",
         "smart",
         "inventory",
         "menu-engineering"
@@ -1365,6 +1367,7 @@
       },
       "related": [
         "restaurant-sales",
+        "food-cost",
         "inventory",
         "design",
         "smart"
@@ -1510,6 +1513,7 @@
       },
       "related": [
         "menu-engineering",
+        "food-cost",
         "restaurant-sales",
         "bar-sales",
         "smart"
@@ -1631,6 +1635,155 @@
         "pricing",
         "design",
         "multilingual"
+      ]
+    },
+    "food-cost": {
+      "slug": "wareneinsatz-berechnen",
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "cost": {
+        "h2": "Wareneinsatz-Rechner",
+        "lead": "Als Beispiel steht ein Hüftsteak mit Kartoffeln in der Tabelle. Überschreiben Sie es mit Ihrer Rezeptur und Ihren Netto-Einkaufspreisen. Für Stückware oder Pauschalen lassen Sie die Menge leer und tragen nur den Betrag ein.",
+        "currency": "EUR",
+        "name": "Zutat",
+        "amount": "Gramm / ml",
+        "price": "Preis je kg / Liter (€)",
+        "sum": "Kosten",
+        "remove": "Zeile löschen",
+        "add": "Zutat hinzufügen",
+        "waste": "Putzverlust und Schwund (%)",
+        "target": "Ziel-Wareneinsatz (%)",
+        "vat": "Umsatzsteuer (%)",
+        "total": "Wareneinsatz pro Portion",
+        "sell": "Kartenpreis inkl. USt. beim Zielwert",
+        "now": "Ihr heutiger Kartenpreis (€)",
+        "share": "Ihre Wareneinsatzquote",
+        "left": "Deckungsbeitrag pro Portion",
+        "note": "Die Einkaufspreise sind frei gewählte Beispiele. Setzen Sie die Preise von Ihren Lieferscheinen ein. Miete, Personal und Energie sind nicht enthalten. Ihre Eingaben bleiben in Ihrem Browser.",
+        "rows": [
+          [
+            "Rinderhüfte",
+            220,
+            24
+          ],
+          [
+            "Kartoffeln",
+            250,
+            1.4
+          ],
+          [
+            "Kräuterbutter",
+            30,
+            10
+          ],
+          [
+            "Beilagensalat",
+            "",
+            0.5
+          ]
+        ],
+        "wasteValue": 6,
+        "targetValue": 30,
+        "vatValue": 7,
+        "nowValue": 22.9
+      },
+      "title": "Wareneinsatz berechnen: Rechner mit Formel | ArtOfMenu",
+      "description": "Wareneinsatz pro Gericht berechnen: Rechner für Gastronomen mit Formel, Beispiel, 7 % Umsatzsteuer auf Speisen und passendem Kartenpreis.",
+      "eyebrow": "Kostenloser Rechner",
+      "h1": "Wareneinsatz berechnen: Rechner und Formel für die Gastronomie",
+      "lead": "Den Wareneinsatz eines Gerichts berechnen Sie, indem Sie die Zutatenkosten einer Portion durch den Netto-Verkaufspreis teilen und mit 100 multiplizieren. Der Rechner erledigt das für Ihre Rezeptur und zeigt gleich den passenden Kartenpreis.",
+      "answer": "Wareneinsatzquote = Zutatenkosten pro Portion ÷ Netto-Verkaufspreis × 100. Ein Steak mit 6,84 € Zutatenkosten, das für 22,90 € auf der Karte steht, bringt netto 21,40 €. Die Quote liegt also bei 32,0 %. Rechnet man versehentlich mit dem Bruttopreis, kommen nur 29,9 % heraus.",
+      "sections": [
+        {
+          "h2": "Die Formel: vom Kartenpreis zur Quote",
+          "body": [
+            "Ziehen Sie zuerst die Umsatzsteuer ab. Auf Speisen gelten in Deutschland seit dem 1. Januar 2026 dauerhaft 7 %, für Getränke weiter 19 %. Aus 22,90 € werden damit 21,40 € netto.",
+            "Danach teilen Sie die Zutatenkosten durch diesen Betrag: 6,84 ÷ 21,40 = 32,0 %. Es bleiben 14,56 € Deckungsbeitrag, aus dem Personal, Miete, Energie und Gewinn kommen müssen."
+          ]
+        },
+        {
+          "h2": "Rückwärts: vom Ziel zum Kartenpreis",
+          "body": [
+            "Wenn der Wareneinsatz höchstens 30 % betragen soll, teilen Sie die Zutatenkosten durch 0,30 und schlagen die Umsatzsteuer auf. Für das Beispiel ergibt das 22,80 € netto und 24,40 € auf der Karte.",
+            "Der Betrag ist eine Rechengröße. Ob Ihre Gäste 23,90 € oder 24,50 € zahlen, hängt auch davon ab, was vergleichbare Häuser in der Nähe verlangen."
+          ]
+        },
+        {
+          "h2": "Wareneinsatz im Monat: die Inventurmethode",
+          "body": [
+            "Für den ganzen Betrieb rechnen Sie Anfangsbestand plus Einkäufe minus Endbestand und teilen das Ergebnis durch den Netto-Umsatz. Personalessen und Eigenverbrauch erfassen Sie getrennt, sonst verfälschen sie die Quote.",
+            "Liegt der Monatswert deutlich über den kalkulierten Quoten Ihrer Gerichte, gehen Sie die Portionsgrößen, den Abfall und die Lieferscheine durch."
+          ]
+        },
+        {
+          "h2": "Welche Quote ist üblich?",
+          "body": [
+            "Fachratgeber nennen für Speisen meist etwa 28 bis 35 %. Ein Steakhaus liegt eher darüber, eine Pizzeria oft darunter, weil Teig wenig kostet und dafür mehr Arbeit anfällt.",
+            "Vergleichen Sie deshalb auch die Euro-Beträge. Ein Gericht mit 38 % Wareneinsatz und 15 € Deckungsbeitrag kann für Sie besser sein als eines mit 22 % und 8 €."
+          ]
+        },
+        {
+          "h2": "Was in vielen Kalkulationen fehlt",
+          "body": [
+            "Oft stimmt die Hauptzutat, und der Rest wurde geschätzt."
+          ],
+          "bullets": [
+            "Putz- und Bratverlust beim Fleisch, denn gewogen wird häufig nur die Rohware",
+            "Brot, Butter und der Gruß aus der Küche",
+            "Frittierfett, Öl und Gewürze als Pauschale pro Portion",
+            "Preiserhöhungen des Lieferanten seit der letzten Kalkulation"
+          ]
+        },
+        {
+          "h2": "Neue Preise auf die Karte bringen",
+          "body": [
+            "Mit einer QR-Speisekarte von ArtOfMenu ändern Sie den Preis im Panel, der QR-Code auf dem Tisch bleibt derselbe. Führen Sie daneben eine gedruckte Karte, tauschen Sie beide am selben Tag aus."
+          ]
+        }
+      ],
+      "features": [
+        "reports",
+        "stock",
+        "pdf"
+      ],
+      "faq": [
+        {
+          "q": "Wie berechnet man den Wareneinsatz in Prozent?",
+          "a": "Teilen Sie die Zutatenkosten durch den Netto-Verkaufspreis und multiplizieren Sie mit 100. Bei 5 € Zutaten und 16 € netto sind das 31,25 %."
+        },
+        {
+          "q": "Brutto oder netto rechnen?",
+          "a": "Netto, und zwar auf beiden Seiten: Einkaufspreise ohne Vorsteuer und Verkaufspreis ohne Umsatzsteuer. Mit dem Bruttopreis wirkt die Quote besser, als sie ist."
+        },
+        {
+          "q": "Welche Umsatzsteuer gilt 2026 für Speisen?",
+          "a": "Für Speisen in der Gastronomie gelten seit dem 1. Januar 2026 7 %, für Getränke 19 %. Bei Menüs mit Getränk muss der Preis aufgeteilt werden. Fragen Sie dazu Ihre Steuerberatung."
+        },
+        {
+          "q": "Was ist der Unterschied zwischen Wareneinsatz und Deckungsbeitrag?",
+          "a": "Der Wareneinsatz ist das, was die Zutaten kosten. Der Deckungsbeitrag ist der Rest des Netto-Verkaufspreises, aus dem Sie alle anderen Kosten bezahlen."
+        },
+        {
+          "q": "Funktioniert der Rechner auch für Getränke?",
+          "a": "Ja. Stellen Sie die Umsatzsteuer auf 19 % und tragen Sie die Menge in Millilitern mit dem Literpreis ein."
+        }
+      ],
+      "sourcesLabel": "Quelle",
+      "sources": [
+        {
+          "t": "ZDH: Ermäßigter Umsatzsteuersatz für die Gastronomie ab 1.1.2026",
+          "url": "https://www.zdh.de/ueber-uns/fachbereich-steuern-und-finanzen/umsatzsteuer/ermaessigter-umsatzsteuersatz-fuer-die-gastronomie-ab-112026/"
+        }
+      ],
+      "cta": {
+        "h2": "Neu kalkuliert? Dann ab auf die Karte.",
+        "lead": "Registrieren Sie sich im Panel und bauen Sie Ihre Karte noch heute auf."
+      },
+      "related": [
+        "menu-engineering",
+        "inventory",
+        "restaurant-sales",
+        "pricing"
       ]
     }
   }

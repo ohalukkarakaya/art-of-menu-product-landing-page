@@ -50,7 +50,9 @@ Pricing pages: [tr](https://artofmenu.com/tr/qr-menu-fiyatlari/) · [en](https:/
 - [Menü Mühendisliği Nedir? Adım Adım Rehber](https://artofmenu.com/tr/menu-muhendisligi/): Menü mühendisliği nedir, matris nasıl kurulur? Katkı payı ve popülerlikle yıldız, at, bilmece ve köpek ürünleri bulun, menünüzü buna göre düzenleyin.
 - [Restoran Stok Takibi Nasıl Yapılır?](https://artofmenu.com/tr/restoran-stok-takibi/): Restoran stok takibi nasıl yapılır? Sayım düzeni, reçete maliyeti, minimum stok seviyesi, FIFO ve israf kaydı. Mutfağınızda bu hafta başlayın.
 - [QR Menü Oluşturma: Adım Adım Nasıl Yapılır?](https://artofmenu.com/tr/qr-menu-nasil-yapilir/): QR menü oluşturma adımları: ürünleri panelde girin ya da PDF'inizi aynı gün yayına alın. QR kodu bastırma, stant seçimi ve fiyat değiştirme.
+- [Porsiyon Maliyeti Hesaplama (Food Cost)](https://artofmenu.com/tr/porsiyon-maliyeti-hesaplama/): Yemek maliyeti hesaplama aracı: malzemeleri yazın, porsiyon maliyetini, food cost oranını ve KDV dahil menü fiyatını hemen görün.
 - [Menüde Kalori ve Alerjen Zorunluluğu 2026](https://artofmenu.com/tr/menude-kalori-ve-alerjen-zorunlulugu/): Restoran ve kafeler için içindekiler, alerjen ve kalori zorunluluğu: hangi işletme hangi tarihe kadar uymalı, karekod yeter mi? Kalori hesaplama aracıyla.
+- [Yemeksepeti, Trendyol, Getir Komisyon Hesaplama](https://artofmenu.com/tr/yemek-platformu-komisyon-hesaplama/): Yemek platformu komisyonunu kendi oranınızla hesaplayın: kesinti, hesabınıza yatan tutar, malzemeden sonra kalan ve platformda yazmanız gereken fiyat.
 - [Kafe ve Restoran Açmak İçin Gerekli Belgeler 2026](https://artofmenu.com/tr/kafe-restoran-acmak-icin-gerekli-belgeler/): Kafe, restoran, dönerci ya da pizzacı açarken hangi belge nereden alınır, hangi sırayla? Ruhsat, gıda kaydı, hijyen, ustalık ve itfaiye raporu.
 - [Kafe Açma Maliyeti 2026: Butik Cafe Bütçesi](https://artofmenu.com/tr/kafe-acma-maliyeti/): Küçük bir kafe ya da butik cafe açmak kaç lira tutar? Kalem kalem bütçe, bir latte'nin maliyeti, günde kaç kahve satmanız gerektiği ve örnek menü.
 - [Dönerci Açma Maliyeti 2026: Ekipman ve Porsiyon](https://artofmenu.com/tr/donerci-acma-maliyeti/): Dönerci açmak ne kadar tutar? Döner ocağı fiyatı, bayilik bütçeleri, tavuk ve et dönerin porsiyon maliyeti, baca konusu ve örnek menü.
@@ -75,6 +77,7 @@ Pricing pages: [tr](https://artofmenu.com/tr/qr-menu-fiyatlari/) · [en](https:/
 - [Menu Engineering: Matrix, Formula and Steps](https://artofmenu.com/en/menu-engineering/): Menu engineering explained: contribution margin, popularity, the stars, plowhorses, puzzles and dogs matrix, plus a worked step-by-step method.
 - [Restaurant Inventory Management: Step by Step](https://artofmenu.com/en/restaurant-inventory-management/): A practical guide to restaurant inventory: counting, recipe costing, par levels, FIFO and waste tracking, plus recipe stock that marks items sold out.
 - [QR Menu Maker: Create a QR Code Menu](https://artofmenu.com/en/how-to-make-a-qr-menu/): Make a QR code menu step by step: add your items or put your PDF online, check prices and allergens, print the code, place table stands and update prices any time.
+- [Food Cost Calculator: Price a Menu Item](https://artofmenu.com/en/food-cost-calculator/): Free food cost calculator for restaurants. Enter a recipe to get cost per portion, food cost percentage and the menu price that meets your target.
 
 ## Deutsch
 
@@ -93,6 +96,7 @@ Pricing pages: [tr](https://artofmenu.com/tr/qr-menu-fiyatlari/) · [en](https:/
 - [Menu Engineering in der Gastronomie erklärt](https://artofmenu.com/de/menu-engineering/): Menu Engineering Schritt für Schritt: Deckungsbeitrag, Beliebtheit, die Matrix mit Stars, Plowhorses, Puzzles und Dogs und was Sie bei jedem Feld tun.
 - [Warenwirtschaft Gastronomie: ein Leitfaden](https://artofmenu.com/de/warenwirtschaft-gastronomie/): Inventur, Wareneinsatz, Rezepturen, Meldebestand und FIFO: So behalten Sie den Bestand in Restaurant, Café oder Bar im Griff, mit oder ohne Software.
 - [Digitale Speisekarte erstellen in 6 Schritten](https://artofmenu.com/de/digitale-speisekarte-erstellen/): Zur QR-Code-Speisekarte am selben Tag: Gerichte anlegen oder PDF online stellen, ergänzen, QR-Code drucken, Tischaufsteller aufstellen und Preise jederzeit ändern.
+- [Wareneinsatz berechnen: Rechner mit Formel](https://artofmenu.com/de/wareneinsatz-berechnen/): Wareneinsatz pro Gericht berechnen: Rechner für Gastronomen mit Formel, Beispiel, 7 % Umsatzsteuer auf Speisen und passendem Kartenpreis.
 
 ## Español
 
@@ -111,6 +115,7 @@ Pricing pages: [tr](https://artofmenu.com/tr/qr-menu-fiyatlari/) · [en](https:/
 - [Ingeniería de menú: guía paso a paso](https://artofmenu.com/es/ingenieria-de-menu/): Qué es la ingeniería de menú, cómo calcular margen y popularidad, la matriz de estrellas, vacas, puzzles y perros, y un ejemplo con números.
 - [Control de inventario en un restaurante](https://artofmenu.com/es/control-inventario-restaurante/): Cómo llevar el control de inventario de un restaurante: escandallos, recuentos, stock mínimo, FIFO, merma y qué columnas poner en su hoja de Excel.
 - [Crear un menú digital con QR paso a paso](https://artofmenu.com/es/crear-menu-qr/): Cómo hacer un menú QR para su restaurante o bar: monte la carta en el panel o ponga su PDF online el mismo día, imprima el código y cambie precios después.
+- [Escandallo: calculadora, fórmula y ejemplo](https://artofmenu.com/es/escandallo/): Haga el escandallo de un plato con esta calculadora gratuita: coste por ración, merma, food cost y precio de venta con IVA, con un ejemplo resuelto.
 
 ## Italiano
 
@@ -129,6 +134,7 @@ Pricing pages: [tr](https://artofmenu.com/tr/qr-menu-fiyatlari/) · [en](https:/
 - [Menu engineering: guida pratica con esempi](https://artofmenu.com/it/menu-engineering/): Menu engineering passo per passo: margine di contribuzione, popolarità, matrice con stelle, cavalli da tiro, enigmi e cani, e cosa fare con ognuno.
 - [Gestione magazzino ristorante: guida pratica](https://artofmenu.com/it/gestione-magazzino-ristorante/): Gestione del magazzino di un ristorante: inventario, schede tecniche, scorte minime, FIFO, sprechi e food cost. Una guida passo per passo.
 - [Come creare un menu QR code per il locale](https://artofmenu.com/it/creare-menu-qr-code/): Come creare un menu QR code passo per passo: dal menu che ha già al QR sul tavolo, con misure, supporti e aggiornamento dei prezzi.
+- [Calcolo food cost: calcolatore online gratis](https://artofmenu.com/it/calcolo-food-cost/): Calcolo del food cost online e gratis: costo per porzione, percentuale e prezzo di vendita IVA inclusa, con l'esempio di una pizza margherita.
 
 ## Français
 
@@ -147,3 +153,4 @@ Pricing pages: [tr](https://artofmenu.com/tr/qr-menu-fiyatlari/) · [en](https:/
 - [Ingénierie de menu : la méthode pas à pas](https://artofmenu.com/fr/ingenierie-de-menu/): L'ingénierie de menu expliquée : marge, popularité, matrice étoiles, chevaux de labour, énigmes et poids morts, méthode Omnes et mise en page.
 - [Gestion des stocks en restaurant : la méthode](https://artofmenu.com/fr/gestion-des-stocks-restaurant/): Inventaire, fiches techniques, stock minimum et cible, premier entré premier sorti, pertes : un guide concret pour tenir les stocks de votre restaurant.
 - [Créer un menu QR code pour son restaurant](https://artofmenu.com/fr/creer-menu-qr-code/): Comment créer un menu QR code : saisir votre carte ou mettre votre PDF en ligne, ajouter photos et allergènes, imprimer le QR, choisir les supports et mettre à jour les prix.
+- [Calcul du food cost : calculateur et formule](https://artofmenu.com/fr/calcul-food-cost/): Calculez le food cost d'un plat : coût matière, ratio, coefficient multiplicateur et prix de vente TTC, avec la formule et un exemple chiffré.

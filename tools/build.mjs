@@ -20,14 +20,14 @@ const CURRENCY = { tr: "TRY", en: "USD", de: "EUR", es: "EUR", it: "EUR", fr: "E
 const PRICES = { TRY: { menu: 399, order: 999, smart: 1999 }, EUR: { menu: 9, order: 29, smart: 59 }, USD: { menu: 12, order: 35, smart: 69 } };
 const TODAY = new Date().toISOString().slice(0, 10);
 const INTENTS = ["qr-menu", "pricing", "restaurant", "cafe", "bar", "design", "smart", "ordering", "multilingual",
-  "restaurant-sales", "bar-sales", "cafe-sales", "menu-engineering", "inventory", "how-to", "labelling",
+  "restaurant-sales", "bar-sales", "cafe-sales", "menu-engineering", "inventory", "how-to", "food-cost", "labelling", "commission",
   "opening-docs", "open-cafe", "open-doner", "open-waffle", "open-pizza", "open-burger"];
-// pages that exist only in some languages: Turkish menu labelling rules, and shop-opening guides built on Turkish permits and prices
+// pages that exist only in some languages: Turkish menu labelling and delivery commission rules, and shop-opening guides built on Turkish permits and prices
 const OPENING = ["opening-docs", "open-cafe", "open-doner", "open-waffle", "open-pizza", "open-burger"];
-const ONLY = Object.fromEntries(["labelling", ...OPENING].map((k) => [k, ["tr"]]));
+const ONLY = Object.fromEntries(["labelling", "commission", ...OPENING].map((k) => [k, ["tr"]]));
 // first publication and last real edit of the copy; a page overrides them with "published" / "updated" in seo/content/<lang>.json
 const PUBLISHED = "2026-11-03", UPDATED_ON = "2026-11-28", HOME_UPDATED = "2026-12-23";
-const GUIDES = new Set([...OPENING, "labelling", "restaurant-sales", "bar-sales", "cafe-sales", "menu-engineering", "inventory", "how-to"]);
+const GUIDES = new Set([...OPENING, "food-cost", "commission", "labelling", "restaurant-sales", "bar-sales", "cafe-sales", "menu-engineering", "inventory", "how-to"]);
 const UPDATED = { tr: "Güncellendi", en: "Updated", de: "Aktualisiert", es: "Actualizado", it: "Aggiornato", fr: "Mis à jour" };
 const TEAM = { tr: "ArtOfMenu ekibi", en: "The ArtOfMenu team", de: "Das ArtOfMenu-Team", es: "El equipo de ArtOfMenu", it: "Il team di ArtOfMenu", fr: "L'équipe ArtOfMenu" };
 const TABLE = { tr: "Masa", en: "Table", de: "Tisch", es: "Mesa", it: "Tavolo", fr: "Table" };
@@ -40,6 +40,7 @@ const HERO = {
   smart: "diorama/rain-evening.webp", ordering: "story-order.webp", multilingual: "story-scan.webp",
   "restaurant-sales": "story-pair.webp", "bar-sales": "smart-night.webp", "cafe-sales": "diorama/bakery.webp",
   "menu-engineering": "story-weather.webp", inventory: "mino-wave.webp", "how-to": "hero-phone.webp", labelling: "mino-point.webp",
+  "food-cost": "mino-wave.webp", commission: "mino-point.webp",
   "opening-docs": "mino-proud.webp", "open-cafe": "diorama/morning-cafe.webp", "open-doner": "diorama/lunch-restaurant.webp",
   "open-waffle": "diorama/bakery.webp", "open-pizza": "diorama/night-close.webp", "open-burger": "diorama/rain-evening.webp",
 };
@@ -167,22 +168,42 @@ function topicPage(l, key) {
     </div>
   </section>` : "";
 
-  // the portion cost calculator (assets/seo/cost.js) and dated price tables on the shop-opening guides
+  // the portion cost calculator (assets/seo/cost.js) and dated price tables on the food cost page and the shop-opening guides
+  const zero = pg.cost && new Intl.NumberFormat(l, { style: "currency", currency: pg.cost.currency || "TRY", maximumFractionDigits: 0 }).format(0);
   const cost = pg.cost ? `
   <section class="kcal" id="maliyet" aria-labelledby="cost-title">
     <div class="read" data-reveal>
       <h2 id="cost-title">${esc(pg.cost.h2)}</h2>
       <p>${esc(pg.cost.lead)}</p>
       <form class="kcal-form" data-cost='${json(pg.cost).replace(/'/g, "&#39;")}'>
-        <table><thead><tr><th scope="col">${esc(pg.cost.name)}</th><th scope="col">${esc(pg.cost.amount)}</th><th scope="col">${esc(pg.cost.price)}</th><th scope="col">${esc(pg.cost.sum)}</th><th><span class="kcal-sr">${esc(pg.cost.remove)}</span></th></tr></thead><tbody></tbody></table>
+        ${pg.cost.units ? `<label class="kcal-portions kcal-unit">${esc(pg.cost.unitLabel)} <select data-unit>${pg.cost.units.map((u) => `<option>${esc(u.label)}</option>`).join("")}</select></label>` : ""}
+        <table><thead><tr><th scope="col">${esc(pg.cost.name)}</th><th scope="col" data-h="amount">${esc(pg.cost.amount)}</th><th scope="col" data-h="price">${esc(pg.cost.price)}</th><th scope="col">${esc(pg.cost.sum)}</th><th><span class="kcal-sr">${esc(pg.cost.remove)}</span></th></tr></thead><tbody></tbody></table>
         <button type="button" class="kcal-add">${esc(pg.cost.add)}</button>
         <label class="kcal-portions">${esc(pg.cost.waste)} <input type="number" min="0" max="90" step="1" value="${pg.cost.wasteValue}" inputmode="numeric" data-waste></label>
         <label class="kcal-portions">${esc(pg.cost.target)} <input type="number" min="1" max="100" step="1" value="${pg.cost.targetValue}" inputmode="numeric" data-target></label>
         <label class="kcal-portions">${esc(pg.cost.vat)} <input type="number" min="0" max="50" step="1" value="${pg.cost.vatValue}" inputmode="numeric" data-vat></label>
-        <p class="kcal-total" aria-live="polite"><span>${esc(pg.cost.total)}</span> <output data-out="cost">0 ₺</output></p>
-        <p class="kcal-total" aria-live="polite"><span>${esc(pg.cost.sell)}</span> <output data-out="sell">0 ₺</output></p>
+        <p class="kcal-total" aria-live="polite"><span>${esc(pg.cost.total)}</span> <output data-out="cost">${esc(zero)}</output></p>
+        <p class="kcal-total" aria-live="polite"><span>${esc(pg.cost.sell)}</span> <output data-out="sell">${esc(zero)}</output></p>
+        ${pg.cost.now ? `<label class="kcal-portions kcal-now">${esc(pg.cost.now)} <input type="number" min="0" step="any" value="${pg.cost.nowValue}" inputmode="decimal" data-now></label>
+        <p class="kcal-total" aria-live="polite"><span>${esc(pg.cost.share)}</span> <output data-out="share">–</output></p>
+        <p class="kcal-total" aria-live="polite"><span>${esc(pg.cost.left)}</span> <output data-out="left">–</output></p>` : ""}
       </form>
       <p class="kcal-note">${esc(pg.cost.note)}</p>
+    </div>
+  </section>` : "";
+
+  // delivery platform commission calculator (assets/seo/commission.js), Turkish only
+  const cm = pg.commission;
+  const commission = cm ? `
+  <section class="kcal" id="hesaplama" aria-labelledby="commission-title">
+    <div class="read" data-reveal>
+      <h2 id="commission-title">${esc(cm.h2)}</h2>
+      <p>${esc(cm.lead)}</p>
+      <form class="kcal-form" data-commission>
+        ${cm.inputs.map((i) => `<label class="kcal-portions kcal-line">${esc(i.t)} <input type="number" min="0" step="any" value="${i.v}" inputmode="decimal" data-in="${i.k}"></label>`).join("\n        ")}
+        ${cm.outputs.map((o) => `<p class="kcal-total" aria-live="polite"><span>${esc(o.t)}</span> <output data-out="${o.k}">0 ₺</output></p>`).join("\n        ")}
+      </form>
+      <p class="kcal-note">${esc(cm.note)}</p>
     </div>
   </section>` : "";
 
@@ -305,7 +326,7 @@ function topicPage(l, key) {
     <div class="answer-card"><b>${esc(ui.answerLabel)}</b><p>${esc(pg.answer)}</p></div>
   </section>
 
-${tool}${cost}
+${tool}${cost}${commission}
   <article class="body read">${sections}
       ${sources}
       ${guide ? `<p class="updated" style="margin-top:40px;font-size:14px;color:var(--muted)">${esc(UPDATED[l])}: <time datetime="${pg.updated || UPDATED_ON}">${esc(date)}</time> · ${esc(TEAM[l])}</p>` : ""}
@@ -373,7 +394,7 @@ ${footer(l, (o) => (has(o, key) ? pageUrl(o, key) : null))}
 <script src="${asset("i18n.js")}"></script>
 <script src="${asset("gun-i18n.js")}"></script>
 <script src="${asset("pricing.js")}"></script>
-<script src="${asset("assets/seo/seo.js")}"></script>${pg.kcal ? `\n<script src="${asset("assets/seo/kcal.js")}"></script>` : ""}${pg.cost ? `\n<script src="${asset("assets/seo/cost.js")}"></script>` : ""}
+<script src="${asset("assets/seo/seo.js")}"></script>${pg.kcal ? `\n<script src="${asset("assets/seo/kcal.js")}"></script>` : ""}${pg.cost ? `\n<script src="${asset("assets/seo/cost.js")}"></script>` : ""}${pg.commission ? `\n<script src="${asset("assets/seo/commission.js")}"></script>` : ""}
 <script src="${asset("assets/hairline/kernel.js")}"></script>
 <script type="module" src="${asset("assets/hairline/stands.js")}"></script>
 </body>

@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Calcul du food cost : calculateur et formule | ArtOfMenu</title>
+  <meta name="description" content="Calculez le food cost d'un plat : coût matière, ratio, coefficient multiplicateur et prix de vente TTC, avec la formule et un exemple chiffré.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://artofmenu.com/fr/calcul-food-cost/">
+  <link rel="alternate" hreflang="tr" href="https://artofmenu.com/tr/porsiyon-maliyeti-hesaplama/">
+  <link rel="alternate" hreflang="en" href="https://artofmenu.com/en/food-cost-calculator/">
+  <link rel="alternate" hreflang="de" href="https://artofmenu.com/de/wareneinsatz-berechnen/">
+  <link rel="alternate" hreflang="es" href="https://artofmenu.com/es/escandallo/">
+  <link rel="alternate" hreflang="it" href="https://artofmenu.com/it/calcolo-food-cost/">
+  <link rel="alternate" hreflang="fr" href="https://artofmenu.com/fr/calcul-food-cost/">
+  <link rel="alternate" hreflang="x-default" href="https://artofmenu.com/en/food-cost-calculator/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ArtOfMenu">
+  <meta property="og:title" content="Calcul du food cost : calculateur et formule | ArtOfMenu">
+  <meta property="og:description" content="Calculez le food cost d'un plat : coût matière, ratio, coefficient multiplicateur et prix de vente TTC, avec la formule et un exemple chiffré.">
+  <meta property="og:url" content="https://artofmenu.com/fr/calcul-food-cost/">
+  <meta property="og:image" content="https://artofmenu.com/assets/web/og-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="675">
+  <meta property="og:image:alt" content="ArtOfMenu">
+  <meta name="twitter:image" content="https://artofmenu.com/assets/web/og-share.jpg">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="it_IT">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#FBFBFD">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/brand/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" as="image" href="/assets/web/mino-wave.webp" fetchpriority="high">
+  <link rel="stylesheet" href="/assets/seo/seo.css?v=0e68f14d">
+  <script>document.documentElement.classList.add("js");</script>
+<!-- Google Ads: load on every page with Consent Mode v2 denied by default. -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      ad_storage: 'denied',
+      analytics_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      wait_for_update: 500
+    });
+    gtag('js', new Date());
+    gtag('config', 'AW-18575145707');
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18575145707"></script>
+    <script defer src="/ads-consent.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://artofmenu.com/#org","name":"ArtOfMenu","alternateName":"Art of Menu","url":"https://artofmenu.com/","description":"ArtOfMenu makes QR menu, table ordering and smart daily pricing software for cafés, restaurants, bars and bakeries. A product of Göktigin.","logo":"https://artofmenu.com/assets/brand/icon-512.png","parentOrganization":{"@type":"Organization","name":"Göktigin","url":"https://goktigin.com"}},{"@type":"SoftwareApplication","@id":"https://artofmenu.com/#app","name":"ArtOfMenu","url":"https://artofmenu.com/fr/","applicationCategory":"BusinessApplication","operatingSystem":"Web","inLanguage":"fr","description":"Votre menu prêt en 10 minutes : donnez une photo ou le PDF à l'app Art of Menu dans ChatGPT. Un menu QR dans la langue de chaque client, la commande à table et l'appel du serveur. Garantie remboursement de 30 jours.","publisher":{"@id":"https://artofmenu.com/#org"},"offers":[{"@type":"Offer","name":"Menu","price":"9","priceCurrency":"EUR","availability":"https://schema.org/InStock","description":"Votre carte digitale en quelques minutes","priceSpecification":{"@type":"UnitPriceSpecification","price":"9","priceCurrency":"EUR","billingDuration":"P1M","unitText":"per business per month, first branch included"}},{"@type":"Offer","name":"Order","price":"29","priceCurrency":"EUR","availability":"https://schema.org/InStock","description":"La commande à table, dans la poche du serveur","priceSpecification":{"@type":"UnitPriceSpecification","price":"29","priceCurrency":"EUR","billingDuration":"P1M","unitText":"per business per month, first branch included"}},{"@type":"Offer","name":"Smart","price":"59","priceCurrency":"EUR","availability":"https://schema.org/InStock","description":"L'intelligence qui fait grandir votre établissement","priceSpecification":{"@type":"UnitPriceSpecification","price":"59","priceCurrency":"EUR","billingDuration":"P1M","unitText":"per business per month, first branch included"}}]},{"@type":"WebSite","@id":"https://artofmenu.com/#site","url":"https://artofmenu.com/","name":"ArtOfMenu","publisher":{"@id":"https://artofmenu.com/#org"},"inLanguage":["tr","en","de","es","it","fr"]},{"@type":"Article","@id":"https://artofmenu.com/fr/calcul-food-cost/#page","url":"https://artofmenu.com/fr/calcul-food-cost/","name":"Calcul du food cost : calculateur et formule | ArtOfMenu","headline":"Calcul du food cost d'un plat au restaurant","author":{"@type":"Organization","name":"L'équipe ArtOfMenu","url":"https://artofmenu.com/fr/"},"publisher":{"@id":"https://artofmenu.com/#org"},"datePublished":"2026-12-23","dateModified":"2026-12-23","description":"Calculez le food cost d'un plat : coût matière, ratio, coefficient multiplicateur et prix de vente TTC, avec la formule et un exemple chiffré.","inLanguage":"fr","isPartOf":{"@id":"https://artofmenu.com/#site"},"about":{"@id":"https://artofmenu.com/#app"},"breadcrumb":{"@id":"https://artofmenu.com/fr/calcul-food-cost/#crumbs"},"image":["https://artofmenu.com/assets/web/og-share.jpg","https://artofmenu.com/assets/web/mino-wave.webp"]},{"@type":"BreadcrumbList","@id":"https://artofmenu.com/fr/calcul-food-cost/#crumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://artofmenu.com/fr/"},{"@type":"ListItem","position":2,"name":"Menu QR code pour restaurant, café et bar","item":"https://artofmenu.com/fr/menu-qr-code/"},{"@type":"ListItem","position":3,"name":"Calcul du food cost : calculateur et formule","item":"https://artofmenu.com/fr/calcul-food-cost/"}]},{"@type":"FAQPage","@id":"https://artofmenu.com/fr/calcul-food-cost/#faq","mainEntity":[{"@type":"Question","name":"Comment calculer le food cost d'un plat ?","acceptedAnswer":{"@type":"Answer","text":"Additionnez le coût des ingrédients d'une portion, pertes comprises, divisez par le prix de vente HT et multipliez par 100. Avec 4,50 € d'ingrédients et 15 € HT, le food cost est de 30 %."}},{"@type":"Question","name":"Faut-il utiliser le prix HT ou TTC ?","acceptedAnswer":{"@type":"Answer","text":"Le prix HT, avec des prix d'achat HT aussi. La TVA ne vous appartient pas. La laisser dans le calcul fait paraître le food cost plus bas qu'il ne l'est."}},{"@type":"Question","name":"Quel coefficient multiplicateur appliquer en restauration ?","acceptedAnswer":{"@type":"Answer","text":"Il dépend de votre objectif. Pour 30 % de food cost, le coefficient est de 3,33 sur le HT et de 3,67 sur le TTC avec 10 % de TVA. Ajustez-le plat par plat."}},{"@type":"Question","name":"Quelle différence entre food cost et coût de revient ?","acceptedAnswer":{"@type":"Answer","text":"Le food cost ne compte que les ingrédients. Le coût de revient complet ajoute le personnel, le loyer, l'énergie et les autres charges."}},{"@type":"Question","name":"Puis-je calculer une boisson ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Saisissez les millilitres et le prix au litre, et passez la TVA à 20 % pour une boisson alcoolisée."}}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="top-logo" href="/fr/" aria-label="ArtOfMenu"><img src="/assets/brand/logo-aom.webp" alt="ArtOfMenu" width="900" height="391"></a>
+    <nav class="top-nav" aria-label="ArtOfMenu">
+      <a class="hide-s" href="/fr/">Accueil</a>
+      <a class="hide-s" href="#plans">Tarifs</a>
+      <details class="langs">
+        <summary aria-label="Langues"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 12h18M12 3c2.6 2.8 2.6 15.2 0 18M12 3c-2.6 2.8-2.6 15.2 0 18" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>FR</span></summary>
+        <ul><li><a href="/tr/porsiyon-maliyeti-hesaplama/" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="/en/food-cost-calculator/" hreflang="en" lang="en">English</a></li><li><a href="/de/wareneinsatz-berechnen/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/es/escandallo/" hreflang="es" lang="es">Español</a></li><li><a href="/it/calcolo-food-cost/" hreflang="it" lang="it">Italiano</a></li><li><a href="/fr/calcul-food-cost/" hreflang="fr" lang="fr" aria-current="page">Français</a></li></ul>
+      </details>
+      <a class="cta small" href="https://app.artofmenu.com/#/signup"><span class="l">Commencer</span><span class="cta-arrow"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <nav class="wrap crumbs" aria-label="Breadcrumb"><ol><li><a href="/fr/">Accueil</a></li><li><a href="/fr/menu-qr-code/">Menu QR code pour restaurant, café et bar</a></li><li aria-current="page">Calcul du food cost : calculateur et formule</li></ol></nav>
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Calculateur gratuit</p>
+        <h1>Calcul du food cost d'un plat au restaurant</h1>
+        <p class="lead">Le food cost d'un plat est son coût matière divisé par son prix de vente hors taxes, multiplié par 100. Saisissez votre fiche technique ci-dessous pour l'obtenir, avec le prix carte qui correspond à votre objectif.</p>
+        <div class="hero-actions">
+          <a class="cta" href="https://app.artofmenu.com/#/signup"><span class="l">Commencer</span><span class="cta-arrow"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+          <a class="ghost-link" href="/fr/">Voir comment ça marche</a>
+        </div>
+      </div>
+      <div class="hero-art"><img src="/assets/web/mino-wave.webp" alt="" width="367" height="760" fetchpriority="high"></div>
+    </div>
+  </section>
+
+  <section class="answer read" aria-label="En bref">
+    <div class="answer-card"><b>En bref</b><p>Food cost = coût matière d'une portion ÷ prix de vente HT × 100. Un magret qui coûte 5,36 € en ingrédients et se vend 19 € TTC rapporte 17,27 € HT avec une TVA à 10 %. Son food cost est de 31,0 %. Avec le prix TTC, on trouverait 28,2 %, un chiffre trop flatteur.</p></div>
+  </section>
+
+
+  <section class="kcal" id="maliyet" aria-labelledby="cost-title">
+    <div class="read" data-reveal>
+      <h2 id="cost-title">Calculateur de food cost</h2>
+      <p>Le tableau contient un magret, pommes sautées et salade. Remplacez les lignes par votre fiche technique et vos prix d'achat HT. Pour un montant fixe par portion, laissez la quantité vide et saisissez seulement le prix.</p>
+      <form class="kcal-form" data-cost='{"h2":"Calculateur de food cost","lead":"Le tableau contient un magret, pommes sautées et salade. Remplacez les lignes par votre fiche technique et vos prix d&#39;achat HT. Pour un montant fixe par portion, laissez la quantité vide et saisissez seulement le prix.","currency":"EUR","name":"Ingrédient","amount":"Grammes / ml","price":"Prix au kg / litre (€ HT)","sum":"Coût","remove":"Supprimer la ligne","add":"Ajouter un ingrédient","waste":"Pertes et parures (%)","target":"Food cost visé (%)","vat":"TVA (%)","total":"Coût matière d&#39;une portion","sell":"Prix carte TTC pour cet objectif","now":"Votre prix carte actuel (€ TTC)","share":"Votre food cost réel","left":"Marge brute par portion","note":"Les prix d&#39;achat sont des exemples inventés : mettez ceux de vos factures. Le loyer, les salaires et l&#39;énergie ne sont pas compris. Vos saisies restent dans votre navigateur.","rows":[["Magret de canard",200,19],["Pommes de terre",250,1.5],["Salade",40,8],["Sauce au poivre","",0.6]],"wasteValue":5,"targetValue":28,"vatValue":10,"nowValue":19}'>
+        
+        <table><thead><tr><th scope="col">Ingrédient</th><th scope="col" data-h="amount">Grammes / ml</th><th scope="col" data-h="price">Prix au kg / litre (€ HT)</th><th scope="col">Coût</th><th><span class="kcal-sr">Supprimer la ligne</span></th></tr></thead><tbody></tbody></table>
+        <button type="button" class="kcal-add">Ajouter un ingrédient</button>
+        <label class="kcal-portions">Pertes et parures (%) <input type="number" min="0" max="90" step="1" value="5" inputmode="numeric" data-waste></label>
+        <label class="kcal-portions">Food cost visé (%) <input type="number" min="1" max="100" step="1" value="28" inputmode="numeric" data-target></label>
+        <label class="kcal-portions">TVA (%) <input type="number" min="0" max="50" step="1" value="10" inputmode="numeric" data-vat></label>
+        <p class="kcal-total" aria-live="polite"><span>Coût matière d'une portion</span> <output data-out="cost">0 €</output></p>
+        <p class="kcal-total" aria-live="polite"><span>Prix carte TTC pour cet objectif</span> <output data-out="sell">0 €</output></p>
+        <label class="kcal-portions kcal-now">Votre prix carte actuel (€ TTC) <input type="number" min="0" step="any" value="19" inputmode="decimal" data-now></label>
+        <p class="kcal-total" aria-live="polite"><span>Votre food cost réel</span> <output data-out="share">–</output></p>
+        <p class="kcal-total" aria-live="polite"><span>Marge brute par portion</span> <output data-out="left">–</output></p>
+      </form>
+      <p class="kcal-note">Les prix d'achat sont des exemples inventés : mettez ceux de vos factures. Le loyer, les salaires et l'énergie ne sont pas compris. Vos saisies restent dans votre navigateur.</p>
+    </div>
+  </section>
+  <article class="body read">
+      <section data-reveal>
+        <h2>La formule, étape par étape</h2>
+        <p>Partez du prix de la carte et retirez la TVA. La restauration sur place est à 10 %, les boissons alcoolisées à 20 %. 19 € TTC donnent donc 17,27 € HT.</p>
+        <p>Divisez ensuite le coût matière par ce montant : 5,36 ÷ 17,27 = 31,0 %. Il reste 11,91 € par assiette pour payer l'équipe, le loyer, l'énergie et votre bénéfice.</p>
+        
+        
+      </section>
+      <section data-reveal>
+        <h2>Food cost et coefficient multiplicateur</h2>
+        <p>Beaucoup de restaurateurs raisonnent en coefficient. C'est le même calcul vu dans l'autre sens : 1 divisé par le food cost visé. Un objectif de 28 % correspond à un coefficient de 3,57 sur le HT, soit 3,93 sur le TTC avec 10 % de TVA.</p>
+        <p>Pour le magret, le calcul donne 21,07 € TTC. À 19 €, le coefficient réel est de 3,54 sur le TTC. Un coefficient unique pour toute la carte pénalise les produits chers : appliqué à une belle pièce de bœuf, il mène vite à un prix que personne ne commande.</p>
+        
+        
+      </section>
+      <section data-reveal>
+        <h2>Remplir une fiche technique fiable</h2>
+        <p>Pesez une assiette telle qu'elle part en salle, un jour ordinaire. Notez ensuite ce que l'on oublie facilement :</p>
+        
+        <ul><li>les parures, car un kilo acheté ne donne pas un kilo servi</li><li>le beurre, l'huile de friture et les épices, en montant fixe par portion</li><li>le pain et l'amuse-bouche offerts</li><li>la date des prix d'achat, pour savoir quand refaire le calcul</li></ul>
+      </section>
+      <section data-reveal>
+        <h2>Quel food cost viser ?</h2>
+        <p>Les guides professionnels citent souvent 28 à 35 % pour un restaurant traditionnel. Une crêperie peut rester en dessous, une table de produits de la mer dépasse facilement.</p>
+        <p>Regardez aussi la marge en euros. Un plat à 36 % qui laisse 16 € rapporte plus, à chaque vente, qu'un plat à 22 % qui en laisse 9.</p>
+        
+        
+      </section>
+      <section data-reveal>
+        <h2>Du plat au mois : le ratio matière réel</h2>
+        <p>Pour l'ensemble du restaurant, prenez le stock de début de mois, ajoutez les achats, retirez le stock de fin de mois, puis divisez par le chiffre d'affaires HT. Si ce ratio dépasse nettement celui de vos fiches, contrôlez les grammages, les pertes et les écarts de livraison.</p>
+        
+        
+      </section>
+      <section data-reveal>
+        <h2>Mettre la carte à jour</h2>
+        <p>Avec un menu QR code ArtOfMenu, vous modifiez le prix dans votre espace et le QR code posé sur la table ne change pas. Si vous gardez aussi une carte imprimée, changez les deux le même jour.</p>
+        
+        
+      </section>
+      
+      <p class="updated" style="margin-top:40px;font-size:14px;color:var(--muted)">Mis à jour: <time datetime="2026-12-23">23 décembre 2026</time> · L'équipe ArtOfMenu</p>
+  </article>
+
+  <section class="feats" aria-labelledby="feats-title">
+    <div class="wrap">
+      <h2 id="feats-title" data-reveal>Dans ArtOfMenu, pour ce sujet</h2>
+      <div class="feat-grid">
+        <article class="feat" data-reveal><img src="/assets/web/f-reports.webp" alt="" width="447" height="391" loading="lazy" decoding="async"><h3>Rapports de ventes</h3><p>Avec la formule Smart, voyez ce qui se vend, article par article, dans chaque établissement.</p></article>
+        <article class="feat" data-reveal><img src="/assets/web/f-stock.webp" alt="" width="332" height="469" loading="lazy" decoding="async"><h3>Stock par recette</h3><p>Quand un ingrédient est épuisé, chaque plat qui l'utilise s'affiche comme épuisé, sans intervention.</p></article>
+        <article class="feat" data-reveal><img src="/assets/web/f-pdf.webp" alt="" width="421" height="433" loading="lazy" decoding="async"><h3>Votre PDF en ligne aujourd'hui</h3><p>Déposez la carte PDF que vous avez déjà, sur toutes les formules : le QR de l'établissement l'ouvre dès le jour même.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="plans" id="plans" aria-labelledby="plans-title">
+    <div class="wrap">
+      <h2 id="plans-title" data-reveal>Formules</h2>
+      <p class="sub">Prix par entreprise et par mois : votre formule couvre le premier établissement, chaque établissement supplémentaire s'ajoute au prix de la formule Menu. En annuel, 12 mois pour le prix de 10.</p>
+      <div class="billing" role="radiogroup" aria-label="Période de facturation">
+        <span class="billing-bg" aria-hidden="true"></span>
+        <button type="button" role="radio" data-billing="monthly" aria-checked="true">Mensuel</button>
+        <button type="button" role="radio" data-billing="yearly" aria-checked="false"><span>Annuel</span> <span class="billing-save">2 mois offerts</span></button>
+      </div>
+      <div class="plan-grid">
+        <article class="plan" data-reveal>
+          <h3>Menu</h3>
+          <p class="tag">Pour présenter votre carte</p>
+          <p class="price" data-price="menu"><span class="price-amount">9 €</span><span class="price-per">/mois</span></p>
+          <ul><li>Menu QR code avec photos</li><li>Allergènes par article</li><li>Langue du client, automatiquement</li><li>Votre propre nom de domaine</li><li>Carte PDF en ligne le jour même</li><li>Formules et tailles</li></ul>
+        </article>
+        <article class="plan" data-reveal>
+          <h3>Order</h3>
+          <p class="tag">Pour prendre les commandes</p>
+          <p class="price" data-price="order"><span class="price-amount">29 €</span><span class="price-per">/mois</span></p>
+          <ul><li>Tout ce que contient Menu</li><li>Commande à table</li><li>Écran serveur et notifications</li><li>Appel du serveur, de l'eau ou de l'addition</li></ul>
+        </article>
+        <article class="plan hl" data-reveal>
+          <h3>Smart</h3>
+          <p class="tag">Pour piloter prix et stock</p>
+          <p class="price" data-price="smart"><span class="price-amount">59 €</span><span class="price-per">/mois</span></p>
+          <ul><li>Tout ce que contient Order</li><li>Prix quotidiens et calendrier des jours spéciaux</li><li>Commande en direct et « va bien avec »</li><li>Rapports de ventes</li><li>Stock par recette</li></ul>
+        </article>
+      </div>
+      <p class="note">Prix par entreprise : votre formule couvre votre premier établissement, chaque établissement supplémentaire est un abonnement distinct au prix de la formule Menu, et tous vos établissements profitent de votre formule. Si l'abonnement principal est mensuel, les établissements supplémentaires sont mensuels ; s'il est annuel, chacun peut être mensuel ou annuel. En paiement annuel, 12 mois pour le prix de 10.</p>
+    </div>
+  </section>
+
+  <section class="faq" aria-labelledby="faq-title">
+    <div class="read">
+      <h2 id="faq-title" data-reveal>Questions fréquentes</h2>
+      <div class="faq-list">
+        <details open><summary>Comment calculer le food cost d'un plat ?</summary><p>Additionnez le coût des ingrédients d'une portion, pertes comprises, divisez par le prix de vente HT et multipliez par 100. Avec 4,50 € d'ingrédients et 15 € HT, le food cost est de 30 %.</p></details>
+        <details><summary>Faut-il utiliser le prix HT ou TTC ?</summary><p>Le prix HT, avec des prix d'achat HT aussi. La TVA ne vous appartient pas. La laisser dans le calcul fait paraître le food cost plus bas qu'il ne l'est.</p></details>
+        <details><summary>Quel coefficient multiplicateur appliquer en restauration ?</summary><p>Il dépend de votre objectif. Pour 30 % de food cost, le coefficient est de 3,33 sur le HT et de 3,67 sur le TTC avec 10 % de TVA. Ajustez-le plat par plat.</p></details>
+        <details><summary>Quelle différence entre food cost et coût de revient ?</summary><p>Le food cost ne compte que les ingrédients. Le coût de revient complet ajoute le personnel, le loyer, l'énergie et les autres charges.</p></details>
+        <details><summary>Puis-je calculer une boisson ?</summary><p>Oui. Saisissez les millilitres et le prix au litre, et passez la TVA à 20 % pour une boisson alcoolisée.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="closing">
+    <div class="wrap closing-in" data-reveal>
+      <div>
+        <h2>Vos nouveaux prix, à toutes les tables.</h2>
+        <p>Inscrivez-vous dans l'espace et créez votre carte dès aujourd'hui.</p>
+        <a class="cta" href="https://app.artofmenu.com/#/signup" data-hl-play><span class="l">Commencer</span><span class="cta-arrow"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+      </div>
+      <div class="figure"><span class="figure-read" data-hl-read data-word="Table" aria-hidden="true"></span><div data-hl-stage data-label="Calculateur gratuit"></div></div>
+    </div>
+  </section>
+
+  <section class="related" aria-labelledby="rel-title">
+    <div class="wrap">
+      <h2 id="rel-title" data-reveal>À lire aussi</h2>
+      <div class="rel-grid"><a class="rel" href="/fr/ingenierie-de-menu/"><b>Ingénierie de menu : la méthode pas à pas</b><span>L'ingénierie de menu expliquée : marge, popularité, matrice étoiles, chevaux de labour, énigmes et poids morts, méthode Omnes et mise en page.</span><i>→</i></a><a class="rel" href="/fr/gestion-des-stocks-restaurant/"><b>Gestion des stocks en restaurant : la méthode</b><span>Inventaire, fiches techniques, stock minimum et cible, premier entré premier sorti, pertes : un guide concret pour tenir les stocks de votre restaurant.</span><i>→</i></a><a class="rel" href="/fr/augmenter-chiffre-affaires-restaurant/"><b>Augmenter le chiffre d'affaires d'un restaurant</b><span>Guide pratique pour augmenter le chiffre d'affaires de votre restaurant : carte, prix, ticket moyen, rotation des tables, pertes et équipe en salle.</span><i>→</i></a><a class="rel" href="/fr/prix-menu-qr-code/"><b>Prix d'un menu QR code : formules dès 9 €</b><span>Combien coûte un menu QR code ? Menu 9 €, Order 29 €, Smart 59 € par mois, établissements supplémentaires au prix Menu. En annuel, 12 mois au prix de 10.</span><i>→</i></a></div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><a class="foot-logo" href="/fr/" aria-label="ArtOfMenu"><picture><source srcset="/assets/brand/logo-white.webp" type="image/webp"><img src="/assets/brand/logo-white.png" alt="ArtOfMenu" width="900" height="682" decoding="async"></picture></a><p class="tag">Menu QR code, commande à table et prix intelligents pour cafés, restaurants, bars et boulangeries.</p></div>
+      <nav class="foot-pages" aria-label="Toutes les pages"><h2>Toutes les pages</h2><ul><li><a href="/fr/menu-qr-code/">Menu QR code pour restaurant, café et bar</a></li><li><a href="/fr/prix-menu-qr-code/">Prix d'un menu QR code : formules dès 9 €</a></li><li><a href="/fr/menu-qr-code-restaurant/">Menu QR code restaurant : carte et allergènes</a></li><li><a href="/fr/menu-qr-code-cafe/">Menu QR code pour café et coffee shop</a></li><li><a href="/fr/menu-qr-code-bar/">Menu QR code pour bar et pub</a></li><li><a href="/fr/design-menu-qr-code/">Design de menu QR code : une carte soignée</a></li><li><a href="/fr/menu-qr-code-intelligent/">Menu QR code intelligent : météo et prix</a></li><li><a href="/fr/commande-a-table/">Logiciel de prise de commande restaurant par QR</a></li><li><a href="/fr/menu-multilingue-restaurant/">Menu multilingue pour restaurant</a></li><li><a href="/fr/augmenter-chiffre-affaires-restaurant/">Augmenter le chiffre d'affaires d'un restaurant</a></li><li><a href="/fr/augmenter-chiffre-affaires-bar/">Augmenter le chiffre d'affaires d'un bar</a></li><li><a href="/fr/augmenter-chiffre-affaires-cafe/">Augmenter le chiffre d'affaires d'un café</a></li><li><a href="/fr/ingenierie-de-menu/">Ingénierie de menu : la méthode pas à pas</a></li><li><a href="/fr/gestion-des-stocks-restaurant/">Gestion des stocks en restaurant : la méthode</a></li><li><a href="/fr/creer-menu-qr-code/">Créer un menu QR code pour son restaurant</a></li><li><a href="/fr/calcul-food-cost/">Calcul du food cost : calculateur et formule</a></li></ul></nav>
+      <nav aria-label="Langues"><h2>Langues</h2><ul><li><a href="/tr/porsiyon-maliyeti-hesaplama/" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="/en/food-cost-calculator/" hreflang="en" lang="en">English</a></li><li><a href="/de/wareneinsatz-berechnen/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/es/escandallo/" hreflang="es" lang="es">Español</a></li><li><a href="/it/calcolo-food-cost/" hreflang="it" lang="it">Italiano</a></li><li><a href="/fr/calcul-food-cost/" hreflang="fr" lang="fr">Français</a></li></ul></nav>
+    </div>
+    <nav class="foot-legal" aria-label="Informations légales"><a href="/legal/about/?lang=fr">À propos</a><a href="/legal/privacy-business/?lang=fr">Confidentialité</a><a href="/legal/distance-sales/?lang=fr">Contrat de vente à distance</a><a href="/legal/delivery-returns/?lang=fr">Livraison et remboursements</a></nav>
+    <div class="foot-pay"><img src="/assets/payments/iyzico-logo-band-white.svg" alt="iyzico ile Öde · Mastercard · Visa · American Express · Troy" width="456" height="32" loading="lazy" decoding="async"></div>
+    <p class="foot-copy">© 2026 <a href="https://goktigin.com" target="_blank" rel="noopener">Göktigin</a> · <a href="/legal/?lang=fr">Informations légales</a></p>
+  </div>
+</footer>
+
+
+<script src="/i18n.js?v=b9460026"></script>
+<script src="/gun-i18n.js?v=84cc27d9"></script>
+<script src="/pricing.js?v=bf134261"></script>
+<script src="/assets/seo/seo.js?v=b3754054"></script>
+<script src="/assets/seo/cost.js?v=58b031f6"></script>
+<script src="/assets/hairline/kernel.js?v=534c7fdd"></script>
+<script type="module" src="/assets/hairline/stands.js?v=534f7d29"></script>
+</body>
+</html>

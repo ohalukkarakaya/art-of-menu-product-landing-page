@@ -1017,6 +1017,7 @@
       },
       "related": [
         "menu-engineering",
+        "food-cost",
         "inventory",
         "restaurant",
         "smart"
@@ -1232,6 +1233,7 @@
       },
       "related": [
         "cafe",
+        "food-cost",
         "smart",
         "inventory",
         "menu-engineering"
@@ -1374,6 +1376,7 @@
       },
       "related": [
         "restaurant-sales",
+        "food-cost",
         "smart",
         "inventory",
         "pricing"
@@ -1523,6 +1526,7 @@
       },
       "related": [
         "menu-engineering",
+        "food-cost",
         "restaurant-sales",
         "ordering",
         "smart"
@@ -1653,6 +1657,153 @@
         "pricing",
         "design",
         "multilingual"
+      ]
+    },
+    "food-cost": {
+      "slug": "calcolo-food-cost",
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "cost": {
+        "h2": "Calcolatore di food cost",
+        "lead": "La tabella parte da una pizza margherita. Sostituisca le righe con la Sua ricetta e i Suoi prezzi d'acquisto senza IVA. Per un costo fisso a porzione lasci vuota la quantità e scriva solo l'importo.",
+        "currency": "EUR",
+        "name": "Ingrediente",
+        "amount": "Grammi / ml",
+        "price": "Prezzo al kg / litro (€)",
+        "sum": "Costo",
+        "remove": "Elimina riga",
+        "add": "Aggiungi ingrediente",
+        "waste": "Scarto (%)",
+        "target": "Food cost obiettivo (%)",
+        "vat": "IVA (%)",
+        "total": "Costo ingredienti a porzione",
+        "sell": "Prezzo a menu, IVA inclusa",
+        "now": "Il Suo prezzo attuale a menu (€)",
+        "share": "Il Suo food cost reale",
+        "left": "Margine lordo a porzione",
+        "note": "I prezzi d'acquisto sono esempi inventati: inserisca quelli delle Sue fatture. Affitto, personale ed energia non sono compresi. Quello che scrive resta nel Suo browser.",
+        "rows": [
+          [
+            "Farina",
+            160,
+            0.9
+          ],
+          [
+            "Mozzarella",
+            100,
+            8
+          ],
+          [
+            "Pomodoro",
+            80,
+            2
+          ],
+          [
+            "Olio extravergine",
+            8,
+            9
+          ],
+          [
+            "Basilico, sale, lievito",
+            "",
+            0.08
+          ]
+        ],
+        "wasteValue": 5,
+        "targetValue": 20,
+        "vatValue": 10,
+        "nowValue": 7
+      },
+      "title": "Calcolo food cost: calcolatore online gratis | ArtOfMenu",
+      "description": "Calcolo del food cost online e gratis: costo per porzione, percentuale e prezzo di vendita IVA inclusa, con l'esempio di una pizza margherita.",
+      "eyebrow": "Calcolatore gratuito",
+      "h1": "Calcolo del food cost: calcolatore, formula ed esempio",
+      "lead": "Il food cost di un piatto è il costo dei suoi ingredienti diviso per il prezzo di vendita senza IVA, moltiplicato per 100. Inserisca la ricetta qui sotto e vedrà la percentuale e il prezzo da mettere a menu.",
+      "answer": "Food cost = costo degli ingredienti ÷ prezzo senza IVA × 100. Una margherita con 1,32 € di ingredienti, venduta a 7 € IVA inclusa, incassa 6,36 € netti: il food cost è del 20,8 %. Se si divide per il prezzo con IVA si ottiene 18,9 %, un valore più basso di quello vero.",
+      "sections": [
+        {
+          "h2": "Formula ed esempio: il food cost della pizza",
+          "body": [
+            "Con i prezzi della tabella una margherita costa 1,32 €, scarto compreso. Tolga il 10 % di IVA dai 7 € del menu e restano 6,36 €. Il rapporto tra i due numeri dà 20,8 %.",
+            "La mozzarella da sola vale quasi due terzi del costo. Se nell'impasto risparmia dieci centesimi al chilo sulla farina cambia poco, mentre 20 grammi di mozzarella in più per pizza si sentono a fine mese."
+          ]
+        },
+        {
+          "h2": "Perché una pizza e un branzino hanno obiettivi diversi",
+          "body": [
+            "La pizza ha ingredienti economici e richiede molto lavoro, forno e tempo. Per questo un food cost del 20 % può essere normale in pizzeria, mentre le guide di settore indicano spesso dal 28 al 35 % per un ristorante tradizionale.",
+            "Con il pesce fresco la percentuale sale ancora, e può andare bene se il margine in euro è alto. Nel calcolatore guardi entrambe le righe, la percentuale e il margine a porzione."
+          ]
+        },
+        {
+          "h2": "Dal costo al prezzo di vendita",
+          "body": [
+            "Divida il costo per l'obiettivo e aggiunga l'IVA. Per la margherita con un obiettivo del 20 % si arriva a 6,61 € netti e 7,27 € a menu.",
+            "Poi confronti il risultato con la Sua zona. Se la margherita del quartiere costa 6,50 €, può convenire tenere il prezzo della margherita e lavorare sulle pizze speciali, dove il cliente confronta meno."
+          ]
+        },
+        {
+          "h2": "Gli ingredienti che si dimenticano",
+          "body": [
+            "Pesi una porzione vera durante il servizio, senza avvisare chi la prepara. Controlli poi queste voci:"
+          ],
+          "bullets": [
+            "l'olio a crudo e quello di frittura",
+            "il pane e il coperto, se non lo fa pagare",
+            "lo scarto di pulizia di carne, pesce e verdure",
+            "il cartone, se calcola il prezzo dell'asporto"
+          ]
+        },
+        {
+          "h2": "Food cost teorico e food cost reale",
+          "body": [
+            "Il calcolatore dà il valore teorico della ricetta. Quello reale del mese si ottiene con rimanenze iniziali più acquisti meno rimanenze finali, diviso per i ricavi senza IVA.",
+            "Se il reale è molto più alto, le cause vanno cercate nelle porzioni, negli sprechi e nella merce arrivata in quantità diversa dalla bolla."
+          ]
+        },
+        {
+          "h2": "Aggiornare il menu",
+          "body": [
+            "Con il menu QR di ArtOfMenu modifica il prezzo nel pannello e il codice sul tavolo resta lo stesso. Se usa anche un menu stampato, li aggiorni nello stesso giorno."
+          ]
+        }
+      ],
+      "features": [
+        "reports",
+        "stock",
+        "pdf"
+      ],
+      "faq": [
+        {
+          "q": "Come si calcola il food cost di un piatto?",
+          "a": "Sommi il costo degli ingredienti di una porzione, aggiunga lo scarto e divida per il prezzo di vendita senza IVA. Moltiplichi per 100 per avere la percentuale."
+        },
+        {
+          "q": "Il food cost si calcola con o senza IVA?",
+          "a": "Senza IVA, sia sugli acquisti sia sul prezzo di vendita. In Italia l'aliquota per la somministrazione è del 10 %, quindi basta dividere il prezzo a menu per 1,10."
+        },
+        {
+          "q": "Qual è il food cost ideale di una pizzeria?",
+          "a": "Non esiste un numero valido per tutti. La pizza ha ingredienti economici, quindi la percentuale è di solito più bassa che in un ristorante. Conta che il margine copra personale, forno e affitto."
+        },
+        {
+          "q": "Posso calcolare anche i cocktail?",
+          "a": "Sì. Inserisca i millilitri e il prezzo al litro di ogni bottiglia, poi aggiunga ghiaccio e guarnizione come costo fisso."
+        },
+        {
+          "q": "Il food cost comprende il personale?",
+          "a": "No, riguarda solo le materie prime. Il costo del personale si calcola a parte e si paga con il margine lordo."
+        }
+      ],
+      "cta": {
+        "h2": "Prezzi giusti, menu aggiornato",
+        "lead": "Si registri nel pannello e crei oggi il Suo menu."
+      },
+      "related": [
+        "menu-engineering",
+        "inventory",
+        "restaurant-sales",
+        "pricing"
       ]
     }
   }

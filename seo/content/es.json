@@ -1028,6 +1028,7 @@
       },
       "related": [
         "menu-engineering",
+        "food-cost",
         "inventory",
         "smart",
         "restaurant"
@@ -1242,6 +1243,7 @@
       },
       "related": [
         "cafe",
+        "food-cost",
         "smart",
         "inventory",
         "menu-engineering"
@@ -1394,6 +1396,7 @@
       },
       "related": [
         "restaurant-sales",
+        "food-cost",
         "smart",
         "inventory",
         "design"
@@ -1545,6 +1548,7 @@
       },
       "related": [
         "menu-engineering",
+        "food-cost",
         "restaurant-sales",
         "bar-sales",
         "smart"
@@ -1672,6 +1676,152 @@
         "multilingual"
       ],
       "updated": "2026-12-23"
+    },
+    "food-cost": {
+      "slug": "escandallo",
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "cost": {
+        "h2": "Calculadora de escandallo",
+        "lead": "La tabla empieza con una ración de arroz con gambas. Cambie las líneas por su receta y sus precios de compra sin IVA. Si un ingrediente tiene un coste fijo por ración, deje la cantidad vacía y escriba solo el importe.",
+        "currency": "EUR",
+        "name": "Ingrediente",
+        "amount": "Gramos / ml",
+        "price": "Precio por kg / litro (€)",
+        "sum": "Coste",
+        "remove": "Eliminar línea",
+        "add": "Añadir ingrediente",
+        "waste": "Merma (%)",
+        "target": "Food cost objetivo (%)",
+        "vat": "IVA (%)",
+        "total": "Coste de una ración",
+        "sell": "Precio en carta con IVA",
+        "now": "Su precio actual en carta (€)",
+        "share": "Su food cost real",
+        "left": "Margen bruto por ración",
+        "note": "Los precios de compra son ejemplos inventados. Ponga los de sus facturas. El cálculo no incluye alquiler, personal ni energía. Lo que escribe se queda en su navegador.",
+        "rows": [
+          [
+            "Arroz",
+            100,
+            2
+          ],
+          [
+            "Gambas",
+            120,
+            14
+          ],
+          [
+            "Caldo de pescado",
+            300,
+            1.2
+          ],
+          [
+            "Sofrito y aceite",
+            40,
+            7
+          ],
+          [
+            "Azafrán y limón",
+            "",
+            0.35
+          ]
+        ],
+        "wasteValue": 8,
+        "targetValue": 28,
+        "vatValue": 10,
+        "nowValue": 14
+      },
+      "title": "Escandallo: calculadora, fórmula y ejemplo | ArtOfMenu",
+      "description": "Haga el escandallo de un plato con esta calculadora gratuita: coste por ración, merma, food cost y precio de venta con IVA, con un ejemplo resuelto.",
+      "eyebrow": "Calculadora gratuita",
+      "h1": "Escandallo de un plato: calculadora y ejemplo",
+      "lead": "Un escandallo es la lista de ingredientes de un plato con la cantidad, la merma y el coste de cada uno. Sirve para saber cuánto le cuesta una ración y a qué precio debe venderla.",
+      "answer": "Para hacer un escandallo, multiplique la cantidad de cada ingrediente por su precio de compra, sume la merma y compare el total con el precio de venta sin IVA. Un arroz con gambas que cuesta 3,12 € y se vende a 14 € con IVA ingresa 12,73 €, así que su food cost es del 24,5 %.",
+      "sections": [
+        {
+          "h2": "Cómo hacer un escandallo paso a paso",
+          "body": [
+            "Pese los ingredientes de una ración y apunte el precio de compra por kilo o por litro, sin IVA. Multiplique cada cantidad por su precio y sume las líneas.",
+            "Después añada la merma. En el ejemplo es del 8 %, y por eso la suma se divide entre 0,92. El resultado, 3,12 €, es lo que cuesta de verdad poner ese arroz en la mesa."
+          ]
+        },
+        {
+          "h2": "La merma, donde fallan muchos escandallos",
+          "body": [
+            "Una gamba entera pierde la cabeza y la cáscara, y un pescado limpio pesa bastante menos que el que llegó en la caja. Si apunta el peso de compra como si fuera el del plato, el coste sale más bajo de lo que es.",
+            "Haga la prueba una vez con cada producto caro: pese antes y después de limpiarlo. Si de un kilo quedan 600 gramos, el kilo útil le cuesta un 67 % más que el precio de la factura."
+          ]
+        },
+        {
+          "h2": "Del escandallo al precio de venta",
+          "body": [
+            "Divida el coste de la ración entre el food cost que busca y sume el IVA. Con un objetivo del 28 %, el arroz sale a 11,14 € sin IVA y a 12,26 € en carta con el 10 %.",
+            "A 14 € el plato está mejor que ese objetivo y deja 9,61 € por ración. Con ese margen puede aguantar una subida de la gamba o mejorar el caldo."
+          ]
+        },
+        {
+          "h2": "¿Qué food cost es razonable?",
+          "body": [
+            "Las guías del sector suelen hablar de un 28 a un 35 % para el conjunto de la carta. Una marisquería lo supera con facilidad y una cafetería puede quedarse por debajo.",
+            "Mire también los euros. En un menú del día, un segundo con un food cost alto puede compensarse con un primero de cuchara, así que calcule el menú completo además de cada plato."
+          ]
+        },
+        {
+          "h2": "Cuándo repetirlo",
+          "body": [
+            "Un escandallo caduca cuando cambia el precio de compra. Ponga la fecha en cada ficha y revise primero los platos que más vende."
+          ],
+          "bullets": [
+            "Al cambiar de proveedor o de formato de compra",
+            "Al empezar la temporada de un producto fresco",
+            "Cuando el gasto del mes no cuadra con lo que dicen las fichas"
+          ]
+        },
+        {
+          "h2": "Llevar el precio nuevo a la carta",
+          "body": [
+            "En una carta QR de ArtOfMenu cambia el precio en el panel y el código de la mesa sigue siendo el mismo. Si también tiene carta impresa, actualice las dos el mismo día."
+          ]
+        }
+      ],
+      "features": [
+        "reports",
+        "stock",
+        "pdf"
+      ],
+      "faq": [
+        {
+          "q": "¿Qué es un escandallo de cocina?",
+          "a": "Es la ficha que desglosa el coste de un plato: ingredientes, cantidades, merma y precio de compra. Con ella se calcula el coste por ración y el precio de venta."
+        },
+        {
+          "q": "¿Cómo se calcula el food cost a partir del escandallo?",
+          "a": "Divida el coste de la ración entre el precio de venta sin IVA y multiplique por 100. Con 3 € de coste y 10 € sin IVA, el food cost es del 30 %."
+        },
+        {
+          "q": "¿Se calcula con IVA o sin IVA?",
+          "a": "Sin IVA en los dos lados, compra y venta. Si usa el precio de la carta con IVA, el food cost parece más bajo de lo que es."
+        },
+        {
+          "q": "¿Necesito una plantilla de Excel?",
+          "a": "Para unos pocos platos basta esta calculadora. Si quiere guardar todas las fichas, copie las mismas columnas en una hoja de cálculo: ingrediente, cantidad, precio, coste y merma."
+        },
+        {
+          "q": "¿El escandallo incluye el personal?",
+          "a": "Normalmente no. Recoge la materia prima. El personal, el alquiler y la energía se pagan con el margen bruto que deja cada plato."
+        }
+      ],
+      "cta": {
+        "h2": "Su carta, con los precios al día.",
+        "lead": "Regístrese en el panel y monte hoy su carta."
+      },
+      "related": [
+        "menu-engineering",
+        "inventory",
+        "restaurant-sales",
+        "pricing"
+      ]
     }
   }
 }

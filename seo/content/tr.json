@@ -870,7 +870,8 @@
         "restaurant",
         "bar",
         "pricing",
-        "smart"
+        "smart",
+        "commission"
       ],
       "updated": "2026-12-23"
     },
@@ -1088,6 +1089,7 @@
       },
       "related": [
         "menu-engineering",
+        "food-cost",
         "inventory",
         "restaurant",
         "smart"
@@ -1351,6 +1353,7 @@
       },
       "related": [
         "cafe",
+        "food-cost",
         "menu-engineering",
         "inventory",
         "smart",
@@ -1504,6 +1507,7 @@
       },
       "related": [
         "restaurant-sales",
+        "food-cost",
         "inventory",
         "smart",
         "design",
@@ -1647,6 +1651,7 @@
       },
       "related": [
         "menu-engineering",
+        "food-cost",
         "restaurant-sales",
         "bar-sales",
         "ordering",
@@ -2357,6 +2362,8 @@
       },
       "related": [
         "opening-docs",
+        "commission",
+        "food-cost",
         "cafe",
         "open-waffle",
         "cafe-sales",
@@ -2561,6 +2568,8 @@
       },
       "related": [
         "opening-docs",
+        "commission",
+        "food-cost",
         "open-burger",
         "inventory",
         "restaurant",
@@ -2782,6 +2791,8 @@
       },
       "related": [
         "opening-docs",
+        "commission",
+        "food-cost",
         "open-cafe",
         "cafe",
         "cafe-sales",
@@ -3026,6 +3037,8 @@
       },
       "related": [
         "opening-docs",
+        "commission",
+        "food-cost",
         "open-burger",
         "menu-engineering",
         "restaurant",
@@ -3254,10 +3267,331 @@
       },
       "related": [
         "opening-docs",
+        "commission",
+        "food-cost",
         "open-doner",
         "open-pizza",
         "menu-engineering",
         "ordering"
+      ]
+    },
+    "food-cost": {
+      "slug": "porsiyon-maliyeti-hesaplama",
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "cost": {
+        "h2": "Porsiyon maliyeti hesaplama aracı",
+        "lead": "Tabloda örnek olarak ızgara köfte porsiyonu var. Satırları kendi reçeteniz ve alış fiyatlarınızla değiştirin. Yağ, baharat ya da adetle aldığınız bir ürün için gramı boş bırakıp yalnızca porsiyona düşen tutarı yazın.",
+        "currency": "TRY",
+        "name": "Malzeme",
+        "amount": "Gram / ml",
+        "price": "Kg / litre fiyatı (₺)",
+        "sum": "Tutar",
+        "remove": "Satırı sil",
+        "add": "Malzeme ekle",
+        "waste": "Fire (%)",
+        "target": "Hedef malzeme oranı (%)",
+        "vat": "KDV (%)",
+        "total": "Bir porsiyonun malzeme maliyeti",
+        "sell": "Hedefe göre menü fiyatı (KDV dahil)",
+        "now": "Menüdeki fiyatınız (₺)",
+        "share": "Gerçek malzeme oranınız",
+        "left": "Malzemeden sonra kalan",
+        "note": "Kıyma, patates, domates ve ekmek fiyatları 23 Aralık 2026'da marketfiyati.org.tr'de gördüğümüz perakende raf fiyatlarından seçilip tam liraya yuvarlandı. Gramajlar örnek reçetedir. Toptan alışta rakam değişir. Hesap kira, personel, enerji ve komisyonu içermez. Yazdıklarınız tarayıcınızda kalır, bize gönderilmez.",
+        "rows": [
+          [
+            "Dana kıyma",
+            180,
+            825
+          ],
+          [
+            "Patates",
+            150,
+            110
+          ],
+          [
+            "Domates, biber",
+            60,
+            89
+          ],
+          [
+            "Ekmek",
+            85,
+            293
+          ]
+        ],
+        "wasteValue": 5,
+        "targetValue": 35,
+        "vatValue": 10,
+        "nowValue": 480
+      },
+      "title": "Porsiyon Maliyeti Hesaplama (Food Cost) | ArtOfMenu",
+      "description": "Yemek maliyeti hesaplama aracı: malzemeleri yazın, porsiyon maliyetini, food cost oranını ve KDV dahil menü fiyatını hemen görün.",
+      "eyebrow": "Ücretsiz hesaplayıcı",
+      "h1": "Porsiyon maliyeti hesaplama: yemeğiniz size kaça geliyor?",
+      "lead": "Porsiyon maliyeti, bir tabağa giren malzemelerin fire dahil toplam tutarıdır. Bu tutarı KDV'siz satış fiyatına bölünce malzeme oranını, yani food cost'u bulursunuz.",
+      "answer": "Food cost = porsiyonun malzeme maliyeti ÷ KDV hariç satış fiyatı × 100. Malzemesi 205,52 TL tutan bir köfte porsiyonu menüde 480 TL ise size KDV'den sonra 436,36 TL kalır, malzeme oranı yüzde 47,1 olur. Yüzde 35 hedefleyen bir işletme için aynı porsiyonun menü fiyatı 646 TL çıkar.",
+      "sections": [
+        {
+          "h2": "Yemek maliyeti nasıl hesaplanır?",
+          "body": [
+            "Her malzemenin gramını kilo fiyatıyla çarpıp toplayın. Fire için toplamı büyütün: yüzde 5 firede toplamı 0,95'e bölersiniz. Örnekteki köftenin malzemesi böyle 205,52 TL çıkıyor.",
+            "Menü fiyatından KDV'yi ayırmak için 1,10'a bölün. 480 TL'lik porsiyonda elinize geçen 436,36 TL. Malzemeyi ödedikten sonra 230,84 TL kalıyor; kira, maaş, enerji ve kâr bu paradan çıkıyor."
+          ]
+        },
+        {
+          "h2": "KDV'yi ayırmayınca ne olur?",
+          "body": [
+            "Aynı porsiyonda maliyeti 480 TL'ye bölerseniz yüzde 42,8 bulursunuz. Gerçek oran yüzde 47,1. Aradaki fark, kârlı sandığınız bir ürünün aslında sınırda olduğunu gözden kaçırmanıza yol açabilir.",
+            "Alış fiyatlarını da KDV'siz yazın. Örnekteki raf fiyatları KDV dahil olduğu için sonuç biraz yüksek tarafta kalıyor."
+          ]
+        },
+        {
+          "h2": "Malzeme oranı yüzde kaç olmalı?",
+          "body": [
+            "Sektör rehberlerinde genel menü için çoğunlukla yüzde 28 ile 35 arası geçiyor. Etin pahalı olduğu bir ızgara menüsünde bu aralığı tutturmak zor, çayda ve kahvede ise kolay.",
+            "Bu yüzden orana tek başına bakmayın. Yüzde 40 oranla 250 TL bırakan bir tabak, yüzde 20 oranla 80 TL bırakan bir üründen daha çok kazandırabilir."
+          ]
+        },
+        {
+          "h2": "Hesapta unutulan kalemler",
+          "body": [
+            "Reçeteyi ezberden yazmayın, normal bir serviste çıkan tabağı tartın. En sık şunlar atlanır:"
+          ],
+          "bullets": [
+            "Kızartma yağı, tereyağı ve baharat",
+            "Masaya ücretsiz giden ekmek, turşu, salata ve çay",
+            "Etin pişerken ve ayıklanırken verdiği fire",
+            "Pakette kutu, poşet ve platform komisyonu"
+          ]
+        },
+        {
+          "h2": "Zam gelince hangi ürüne bakmalı?",
+          "body": [
+            "Örnek köftede maliyetin büyük kısmı kıyma. Kıymanın kilosu 100 TL artarsa porsiyon yaklaşık 19 TL pahalanır, patatesteki aynı oranda bir artış ise tabağa yaklaşık 2 TL ekler.",
+            "Tedarikçi fiyat değiştirdiğinde önce en çok satan on ürününüzü yeniden hesaplayın. Sonra porsiyonu mu, fiyatı mı, yoksa yanında verdiğinizi mi değiştireceğinize karar verin."
+          ]
+        },
+        {
+          "h2": "Yeni fiyatı menüye geçirmek",
+          "body": [
+            "ArtOfMenu'de fiyatı panelden değiştirirsiniz, masadaki karekod aynı kalır. Kapı önündeki ve varsa basılı listenizi de aynı gün güncelleyin ki müşterinin gördüğü fiyatla hesap birbirini tutsun."
+          ]
+        }
+      ],
+      "features": [
+        "reports",
+        "stock",
+        "pdf"
+      ],
+      "faq": [
+        {
+          "q": "Food cost nedir?",
+          "a": "Bir üründe malzemeye giden paranın KDV hariç satış fiyatına oranıdır. 100 TL malzemesi olan ve KDV hariç 300 TL'ye satılan bir yemeğin food cost'u yüzde 33'tür."
+        },
+        {
+          "q": "Maliyeti bilinen yemeğin satış fiyatı nasıl bulunur?",
+          "a": "Malzeme maliyetini hedef orana bölün, çıkan sayıya KDV ekleyin. 100 TL maliyet ve yüzde 30 hedefte KDV hariç fiyat 333 TL, yüzde 10 KDV ile 367 TL olur."
+        },
+        {
+          "q": "Personel ve kira bu hesaba girer mi?",
+          "a": "Girmez. Porsiyon maliyeti yalnızca malzemeyi gösterir. Personel, kira ve faturaları malzemeden sonra kalan parayla ödersiniz, bu yüzden o tutarı da takip edin."
+        },
+        {
+          "q": "Excel tablosu gerekir mi?",
+          "a": "Tek tek ürün hesaplamak için bu sayfa yeter. Bütün menüyü saklamak isterseniz aynı sütunları bir tabloya taşıyın: malzeme, gram, kilo fiyatı, tutar ve fire."
+        },
+        {
+          "q": "Paket serviste maliyet nasıl değişir?",
+          "a": "Kutu, kurye ve platform komisyonu eklenir. Komisyonun etkisini platform komisyonu hesaplama sayfamızda görebilirsiniz."
+        }
+      ],
+      "sourcesLabel": "Kaynak",
+      "sources": [
+        {
+          "t": "TÜBİTAK Market Fiyatı, malzeme raf fiyatları (23.12.2026)",
+          "url": "https://marketfiyati.org.tr/"
+        }
+      ],
+      "cta": {
+        "h2": "Yeni fiyatlarınız masada görünsün",
+        "lead": "Ürünleri ve fiyatları panelde girin, karekodu masalara koyun."
+      },
+      "related": [
+        "commission",
+        "menu-engineering",
+        "inventory",
+        "open-burger",
+        "pricing"
+      ]
+    },
+    "commission": {
+      "slug": "yemek-platformu-komisyon-hesaplama",
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "title": "Yemeksepeti, Trendyol, Getir Komisyon Hesaplama | ArtOfMenu",
+      "description": "Yemek platformu komisyonunu kendi oranınızla hesaplayın: kesinti, hesabınıza yatan tutar, malzemeden sonra kalan ve platformda yazmanız gereken fiyat.",
+      "eyebrow": "Ücretsiz hesaplayıcı",
+      "h1": "Yemeksepeti, Trendyol Yemek ve Getir Yemek komisyon hesaplama",
+      "lead": "Platform kesintisi, sipariş tutarının sözleşmenizdeki oranla çarpılması ve üstüne KDV eklenmesiyle bulunur. Yüzde 30 oranla 400 TL'lik bir siparişten 144 TL kesilir, hesabınıza 256 TL yatar.",
+      "answer": "Yemek platformları komisyonu sipariş tutarı üzerinden alır, komisyona yüzde 20 KDV eklenir. Yüzde 30 oranla 400 TL'lik siparişte kesinti 144 TL olur. Malzemesi 100 TL olan bu sipariş masada satılsa 264 TL, platformda ise 134 TL bırakır. Kesin oran sözleşmenizde yazar, platforma ve kurye modeline göre değişir.",
+      "commission": {
+        "h2": "Komisyon hesaplama aracı",
+        "lead": "Oranı sözleşmenizden ya da platformun satıcı panelinden alıp yazın. Komisyon ve hizmet bedeli ayrı görünüyorsa ikisini toplayın.",
+        "inputs": [
+          {
+            "k": "order",
+            "t": "Sipariş tutarı, KDV dahil (₺)",
+            "v": 400
+          },
+          {
+            "k": "discount",
+            "t": "Sizin karşıladığınız indirim (₺)",
+            "v": 0
+          },
+          {
+            "k": "rate",
+            "t": "Komisyon ve hizmet bedeli, KDV hariç (%)",
+            "v": 30
+          },
+          {
+            "k": "feeVat",
+            "t": "Komisyonun KDV'si (%)",
+            "v": 20
+          },
+          {
+            "k": "vat",
+            "t": "Yemeğin KDV'si (%)",
+            "v": 10
+          },
+          {
+            "k": "food",
+            "t": "Malzeme maliyeti (₺)",
+            "v": 100
+          },
+          {
+            "k": "pack",
+            "t": "Kutu, poşet (₺)",
+            "v": 10
+          },
+          {
+            "k": "courier",
+            "t": "Kendi kuryenizin sipariş başı maliyeti (₺)",
+            "v": 0
+          }
+        ],
+        "outputs": [
+          {
+            "k": "cut",
+            "t": "Platformun kestiği, KDV dahil"
+          },
+          {
+            "k": "paid",
+            "t": "Hesabınıza yatan"
+          },
+          {
+            "k": "left",
+            "t": "Bu siparişten size kalan"
+          },
+          {
+            "k": "table",
+            "t": "Aynı sipariş masada satılsa kalan"
+          },
+          {
+            "k": "equal",
+            "t": "Masadaki kadar kazanmak için platform fiyatı"
+          }
+        ],
+        "note": "Yüzde 30 ve diğer rakamlar örnektir, hiçbir platformun resmî oranı değildir. Malzeme, kutu ve kurye tutarlarını KDV'siz yazın. Kalan tutardan kira, maaş ve faturalar henüz düşülmedi. Komisyonun KDV'sini indirim konusu yaptığınız varsayıldı. Yazdıklarınız tarayıcınızda kalır."
+      },
+      "sections": [
+        {
+          "h2": "2026 komisyon oranları neden burada tek tablo olarak yok?",
+          "body": [
+            "Yemeksepeti, Trendyol Yemek ve Getir Yemek için herkese uyan, resmî ve güncel bir oran tablosu bulamadık. İnternetteki listeler aynı platform için birbirinden çok farklı rakamlar veriyor. Oran; şehre, kuryenin kime ait olduğuna ve yaptığınız anlaşmaya göre değişiyor.",
+            "Kendi oranınızı görmenin yolu satıcı paneli. Ticaret Bakanlığı'nın Nisan 2026 duyurusuna göre platformlar, restorandan aldıkları bütün bedelleri kalem kalem panelde göstermek zorunda."
+          ]
+        },
+        {
+          "h2": "Komisyon hangi tutar üzerinden hesaplanır?",
+          "body": [
+            "Bakanlığın duyurusu indirimli siparişleri açıkça anlatıyor. İndirimi yalnızca siz yaptıysanız komisyon, müşterinin ödediği tutardan hesaplanır. İndirimi platformla paylaştıysanız platformun karşıladığı kısım bu tutara eklenir.",
+            "İki durumda da sonuç aynı yere çıkar: sipariş tutarından sizin karşıladığınız indirimi düşersiniz, komisyon kalan tutardan alınır. Hesaplayıcı da böyle çalışıyor."
+          ]
+        },
+        {
+          "h2": "Kampanyanın size maliyeti",
+          "body": [
+            "400 TL'lik siparişte 80 TL indirimi siz karşılarsanız, yüzde 30 oranla elinizde 85 TL kalır. İndirimsiz siparişte bu rakam 134 TL idi. Aynı parayı kazanmak için kampanya süresince siparişlerin yaklaşık yüzde 57 artması gerekir.",
+            "Kampanyaya, reklama ve indirime katılmak gönüllü. Duyuruda, katılmayan restorana yaptırım uygulanamayacağı da yazıyor."
+          ]
+        },
+        {
+          "h2": "Kendi kuryeniz mi, platformun kuryesi mi?",
+          "body": [
+            "İki teklif arasındaki oran farkını sipariş tutarıyla çarpın. Oranlar yüzde 30 ve yüzde 12 ise 400 TL'lik siparişte fark 72 TL eder. Kendi kuryeniz sipariş başına bunun altına mal oluyorsa kendi kuryeniz daha çok bırakır.",
+            "Kurye maliyetine maaş, sigorta, yakıt ve boş geçen saatleri katın. Günde 10 sipariş taşıyan bir kuryenin sipariş başı maliyeti, 30 sipariş taşıyanın neredeyse üç katıdır. Küçük tutarlı siparişlerde fark azaldığı için platform kuryesi öne geçebilir."
+          ]
+        },
+        {
+          "h2": "Platformda fiyatı ne kadar yüksek yazmalı?",
+          "body": [
+            "Yüzde 30 komisyon için fiyatı yüzde 30 artırmak yetmez, çünkü komisyon artırdığınız fiyattan da alınır. Örnekte masadaki 400 TL'lik ürünün aynı parayı bırakması için platformda 613 TL olması gerekiyor.",
+            "Bu kadar farkı müşteri kabul etmeyebilir. Çoğu işletme için daha gerçekçi yol, pakette iyi giden ve malzemesi ucuz ürünlerden kısa bir platform menüsü çıkarmak. Farklı fiyat yazmadan önce sözleşmenizde fiyatla ilgili bir madde olup olmadığına bakın."
+          ]
+        },
+        {
+          "h2": "Masadaki satışta komisyon yok",
+          "body": [
+            "Salonda oturan müşterinin siparişi için platforma ihtiyacınız yok. ArtOfMenu'de müşteri masadaki karekodu okutup sipariş verir, garson telefonunda görür. Bunun için Order paketi ayda 999 TL, ücret sipariş sayısına göre değişmez.",
+            "ArtOfMenu eve teslimat yapmaz ve bu platformların yerini tutmaz. Paket müşterisini platformdan, masadaki müşteriyi kendi menünüzden karşılarsınız."
+          ]
+        }
+      ],
+      "features": [
+        "ordering",
+        "reports",
+        "stock"
+      ],
+      "faq": [
+        {
+          "q": "Yemeksepeti komisyon oranı 2026'da yüzde kaç?",
+          "a": "Herkes için geçerli resmî bir oran bulamadık. Oran sözleşmenize ve kuryeyi kimin sağladığına göre değişiyor. Satıcı panelinizdeki kesinti kalemlerini toplayıp hesaplayıcıya yazarsanız kendi sonucunuzu görürsünüz."
+        },
+        {
+          "q": "Platformlar ödeme işlemi için ayrıca ücret alabilir mi?",
+          "a": "Ticaret Bakanlığı'nın 13 Nisan 2026 duyurusuna göre siparişin alınması, restorana iletilmesi, ödeme işlemleri ve temel altyapı için ek bedel istenemez. Panelinizde böyle bir kalem görürseniz platforma yazılı olarak sorun."
+        },
+        {
+          "q": "Trendyol Yemek ve Getir Yemek için hesap farklı mı?",
+          "a": "Hesap aynı, değişen yalnızca oran. Her platformun oranını sırayla yazıp size kalan tutarları karşılaştırabilirsiniz."
+        },
+        {
+          "q": "Komisyonun KDV'sini geri alır mıyım?",
+          "a": "KDV mükellefiyseniz komisyon faturasındaki KDV'yi genel kurallara göre indirim konusu yaparsınız. Bu yüzden hesaplayıcı size kalan tutarda komisyonun KDV'sini gider saymıyor. Durumunuzu mali müşavirinize teyit ettirin."
+        },
+        {
+          "q": "Yemek kartı komisyonunu da bununla hesaplayabilir miyim?",
+          "a": "Yaklaşık olarak evet. Orana kart şirketiyle anlaşmanızdaki yüzdeyi yazın, kurye ve kutu alanlarını sıfır yapın. Sabit bir ücret varsa kutu alanına ekleyebilirsiniz."
+        }
+      ],
+      "sourcesLabel": "Kaynak",
+      "sources": [
+        {
+          "t": "Ticaret Bakanlığı, yemek sipariş hizmetlerine yönelik yeni düzenleme (13.04.2026)",
+          "url": "https://ticaret.gov.tr/haberler/elektronik-ticarette-yemek-siparis-hizmetlerine-yonelik-yeni-duzenleme"
+        }
+      ],
+      "cta": {
+        "h2": "Masadaki sipariş sizde kalsın",
+        "lead": "Menünüzü panelde kurun, müşteriniz masadan sipariş versin."
+      },
+      "related": [
+        "food-cost",
+        "ordering",
+        "restaurant-sales",
+        "open-doner",
+        "pricing"
       ]
     }
   }

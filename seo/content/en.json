@@ -792,7 +792,7 @@
         "h2": "Put these levers on your menu.",
         "lead": "Sign up in the panel and start with your menu today."
       },
-      "related": ["menu-engineering", "inventory", "ordering", "smart", "restaurant"]
+      "related": ["menu-engineering", "food-cost", "inventory", "ordering", "smart", "restaurant"]
     },
     "bar-sales": {
       "slug": "how-to-increase-bar-sales",
@@ -963,7 +963,7 @@
         "h2": "Turn one coffee into a bigger ticket.",
         "lead": "Sign up in the panel and put your menu online today."
       },
-      "related": ["cafe", "smart", "inventory", "menu-engineering"]
+      "related": ["cafe", "food-cost", "smart", "inventory", "menu-engineering"]
     },
     "menu-engineering": {
       "slug": "menu-engineering",
@@ -1064,7 +1064,7 @@
         "h2": "See what your menu is telling you.",
         "lead": "Sign up in the panel and build your menu today."
       },
-      "related": ["restaurant-sales", "smart", "design", "inventory"]
+      "related": ["restaurant-sales", "food-cost", "smart", "design", "inventory"]
     },
     "inventory": {
       "slug": "restaurant-inventory-management",
@@ -1154,7 +1154,172 @@
         "h2": "Stop selling what the kitchen has run out of.",
         "lead": "Sign up in the panel and choose the Smart plan."
       },
-      "related": ["menu-engineering", "restaurant-sales", "bar-sales", "ordering"]
+      "related": ["menu-engineering", "food-cost", "restaurant-sales", "bar-sales", "ordering"]
+    },
+    "food-cost": {
+      "slug": "food-cost-calculator",
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "cost": {
+        "h2": "Food cost calculator",
+        "lead": "The table starts with a cheeseburger and fries. Type over it with your own recipe and supplier prices. For something you buy by the piece, such as a bun, leave the amount empty and enter what one costs.",
+        "currency": "USD",
+        "unitLabel": "Units",
+        "units": [
+          {
+            "label": "oz and lb",
+            "amount": "Amount (oz)",
+            "price": "Price per lb",
+            "per": 16,
+            "grams": 28.3495
+          },
+          {
+            "label": "g and kg",
+            "amount": "Amount (g)",
+            "price": "Price per kg",
+            "per": 1000,
+            "grams": 1
+          }
+        ],
+        "name": "Ingredient",
+        "amount": "Amount (oz)",
+        "price": "Price per lb",
+        "sum": "Cost",
+        "remove": "Remove row",
+        "add": "Add ingredient",
+        "waste": "Trim and waste (%)",
+        "target": "Target food cost (%)",
+        "vat": "VAT included in menu price (%)",
+        "total": "Food cost of one portion",
+        "sell": "Menu price at your target",
+        "now": "Price on your menu now ($)",
+        "share": "Your real food cost",
+        "left": "Left after ingredients",
+        "note": "The ingredient prices are made-up examples, so replace them with the ones on your invoices. Leave VAT at 0 in the US, where sales tax is added at the till. The result excludes rent, wages and card fees. What you type stays in your browser.",
+        "rows": [
+          [
+            "Ground beef",
+            6,
+            7
+          ],
+          [
+            "Cheddar",
+            1,
+            6
+          ],
+          [
+            "Bun",
+            "",
+            0.6
+          ],
+          [
+            "Lettuce, tomato, sauce",
+            2,
+            3
+          ],
+          [
+            "Potatoes for fries",
+            6,
+            1.5
+          ]
+        ],
+        "wasteValue": 5,
+        "targetValue": 30,
+        "vatValue": 0,
+        "nowValue": 15
+      },
+      "title": "Food Cost Calculator: Price a Menu Item | ArtOfMenu",
+      "description": "Free food cost calculator for restaurants. Enter a recipe to get cost per portion, food cost percentage and the menu price that meets your target.",
+      "eyebrow": "Free calculator",
+      "h1": "Food cost calculator for restaurants and cafés",
+      "lead": "Food cost percentage is what the ingredients in a dish cost, divided by its menu price before tax, times 100. Enter a recipe below to see it for your own dish, along with the price that would hit your target.",
+      "answer": "To calculate food cost, add up the ingredients in one portion, allow for trim and waste, and divide by the menu price before tax. A burger with $4.78 of ingredients on the menu at $15 has a food cost of 31.8%. To price a dish from a target, divide its ingredient cost by the target: $4.78 at 30% gives $15.92.",
+      "sections": [
+        {
+          "h2": "The food cost formula",
+          "body": [
+            "Food cost % = ingredient cost per portion ÷ menu price before tax × 100. For the burger in the calculator that is $4.78 ÷ $15, or 31.8%.",
+            "Turn it around to find a price: ingredient cost ÷ target food cost. With a 30% target, $4.78 ÷ 0.30 = $15.92. You would probably print $15.95 or $16."
+          ]
+        },
+        {
+          "h2": "Plate cost and period food cost are different numbers",
+          "body": [
+            "The calculator gives the plate cost: what a dish should cost if every portion follows the recipe. Your accounts show the actual figure for a month, which is opening stock plus purchases minus closing stock, divided by food sales.",
+            "Compare the two. If your recipes say 30% and the month closes at 35%, the missing five points went somewhere between the delivery door and the plate. Portions that have crept up and food thrown away are the first places to look."
+          ]
+        },
+        {
+          "h2": "What to include in a recipe cost",
+          "body": [
+            "Weigh what goes on the plate once, on a normal day, with the cook who normally makes it. Recipes written from memory tend to miss the small items.",
+            "Include these too:"
+          ],
+          "bullets": [
+            "Frying oil, butter and seasoning, as one flat amount per portion",
+            "Bread, dips and garnishes you serve without charging",
+            "Takeaway boxes, if you price takeaway separately",
+            "Trim: a fish bought whole costs far more per edible ounce than its invoice price"
+          ]
+        },
+        {
+          "h2": "What is a good food cost percentage?",
+          "body": [
+            "Many restaurant guides quote a range of roughly 28% to 35% for the menu as a whole. Treat it as a starting point, because a steakhouse and a coffee bar have very different kitchens and wage bills.",
+            "A single dish can sit outside the range and still be worth selling. A $40 steak at 40% leaves $24 after ingredients. A $12 pasta at 20% leaves $9.60. Look at the dollars left as well as the percentage before you cut or reprice anything."
+          ]
+        },
+        {
+          "h2": "When a dish costs too much",
+          "body": [
+            "Check the portion before the price. In the example, the beef is more than half of the ingredient cost, so going from 6 oz to 5 oz saves about 46 cents a plate. Guests may notice that, so cook both and put them side by side first.",
+            "If the portion is right, raise the price or change what comes with the dish. Recalculate your ten best sellers whenever a main supplier changes prices, since those dishes carry most of the effect."
+          ]
+        },
+        {
+          "h2": "Putting the new price on the menu",
+          "body": [
+            "A price you worked out today only helps once guests see it. With an ArtOfMenu QR menu you change the price in the panel and the code on the table stays the same. If you also keep printed menus, update both on the same day so the bill never disagrees with the menu."
+          ]
+        }
+      ],
+      "features": [
+        "reports",
+        "stock",
+        "pdf"
+      ],
+      "faq": [
+        {
+          "q": "How do I calculate food cost percentage?",
+          "a": "Divide the ingredient cost of one portion by its menu price before tax, then multiply by 100. A dish with $4.50 of ingredients that sells for $15 has a food cost of 30%."
+        },
+        {
+          "q": "How do I price a menu item from food cost?",
+          "a": "Divide the ingredient cost by your target as a decimal. At a 30% target, $4.50 ÷ 0.30 = $15. In countries where menu prices include VAT, add the VAT afterwards."
+        },
+        {
+          "q": "Should I use the price with or without tax?",
+          "a": "Without. Tax is not your income, so leaving it in makes the food cost look lower than it is. US menu prices usually exclude sales tax already. In the UK and Europe, take the VAT out first."
+        },
+        {
+          "q": "Does food cost include labor?",
+          "a": "No. Food cost covers ingredients only. Food and labor together are often called prime cost, and it is worth tracking that figure too."
+        },
+        {
+          "q": "Can I calculate drinks with this?",
+          "a": "Yes. Enter each pour as an amount with its price per unit, or work out the cost of one pour and add it as a flat amount."
+        }
+      ],
+      "cta": {
+        "h2": "Your prices, on every table.",
+        "lead": "Sign up in the panel and build your menu today."
+      },
+      "related": [
+        "menu-engineering",
+        "inventory",
+        "restaurant-sales",
+        "pricing"
+      ]
     }
   }
 }

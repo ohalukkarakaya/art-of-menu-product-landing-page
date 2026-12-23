@@ -1,7 +1,7 @@
 # ArtOfMenu SEO pages: content brief
 
-Every language gets the same 15 pages, one per search intent. Turkish has a 16th, `labelling` (calorie and
-allergen rules), because the law it explains is Turkish; `ONLY` in `tools/build.mjs` keeps it to that language. Pages are linked to each other across
+Every language gets the same 16 pages, one per search intent. Turkish also has `labelling` (calorie and
+allergen rules), `commission` and the shop-opening guides, because the rules they explain are Turkish; `ONLY` in `tools/build.mjs` keeps it to that language. Pages are linked to each other across
 languages with hreflang, so the **intent key** is fixed and the **slug** is localized.
 The generator (`tools/build.mjs`) turns `seo/content/<lang>.json` into `/<lang>/<slug>/index.html`
 using the Apple-style design of `classic.html`.
@@ -197,3 +197,9 @@ Six pages: `opening-docs`, `open-cafe` (also covers butik cafe), `open-doner`, `
 - `pg.cost` drives the calculator (`assets/seo/cost.js`). Figures in the copy come from the same rows, so change both together.
 - Ingredient prices are retail shelf prices from marketfiyati.org.tr. Refresh them, the equipment prices and `updated` about every three months.
 - Do not cite other QR menu or POS vendors as a source.
+
+## Calculators (added 2026-12-23)
+
+- `food-cost` (all languages): `pg.cost` with `currency`, `now` (checks a price already on the menu) and, in English, `units` (oz/lb or g/kg). A row with an empty amount is a flat cost. Each language has its own dish and VAT rate; it is written for that market, not translated.
+- `commission` (Turkish): `pg.commission` and `assets/seo/commission.js`. No platform publishes one rate for everyone and published lists conflict, so the owner types their own. Never print a platform's rate. The commission base follows the Ministry of Trade notice of 13 April 2026.
+- Figures in the copy come from the calculator's default rows. Change both together.
